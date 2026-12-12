@@ -1,0 +1,460 @@
+[
+  {
+    "pair_id": "swc_SWC-100_visibility_not_set",
+    "project_id": "proj_v2_088",
+    "target_swc": "SWC-100",
+    "in_security_scope": true,
+    "vuln_raw_nodes": 6,
+    "vuln_sliced_nodes": 1,
+    "fixed_raw_nodes": 6,
+    "fixed_sliced_nodes": 1,
+    "sliced_tcpg_changed": false,
+    "vuln_slither": [
+      "arbitrary-send-eth"
+    ],
+    "fixed_slither": [
+      "arbitrary-send-eth"
+    ],
+    "slither_changed": false
+  },
+  {
+    "pair_id": "swc_SWC-101_integer_overflow_mapping_sym_1",
+    "project_id": "proj_v2_018",
+    "target_swc": "SWC-101",
+    "in_security_scope": true,
+    "vuln_raw_nodes": 4,
+    "vuln_sliced_nodes": 3,
+    "fixed_raw_nodes": 12,
+    "fixed_sliced_nodes": 5,
+    "sliced_tcpg_changed": true,
+    "vuln_slither": [],
+    "fixed_slither": [],
+    "slither_changed": false
+  },
+  {
+    "pair_id": "swc_SWC-101_integer_overflow_minimal",
+    "project_id": "proj_v2_017",
+    "target_swc": "SWC-101",
+    "in_security_scope": true,
+    "vuln_raw_nodes": 2,
+    "vuln_sliced_nodes": 2,
+    "fixed_raw_nodes": 9,
+    "fixed_sliced_nodes": 3,
+    "sliced_tcpg_changed": true,
+    "vuln_slither": [],
+    "fixed_slither": [],
+    "slither_changed": false
+  },
+  {
+    "pair_id": "swc_SWC-101_integer_overflow_mul",
+    "project_id": "proj_v2_017",
+    "target_swc": "SWC-101",
+    "in_security_scope": true,
+    "vuln_raw_nodes": 2,
+    "vuln_sliced_nodes": 2,
+    "fixed_raw_nodes": 14,
+    "fixed_sliced_nodes": 3,
+    "sliced_tcpg_changed": true,
+    "vuln_slither": [],
+    "fixed_slither": [],
+    "slither_changed": false
+  },
+  {
+    "pair_id": "swc_SWC-101_integer_overflow_multitx_multifunc_feasible",
+    "project_id": "proj_v2_017",
+    "target_swc": "SWC-101",
+    "in_security_scope": true,
+    "vuln_raw_nodes": 6,
+    "vuln_sliced_nodes": 4,
+    "fixed_raw_nodes": 13,
+    "fixed_sliced_nodes": 5,
+    "sliced_tcpg_changed": true,
+    "vuln_slither": [],
+    "fixed_slither": [],
+    "slither_changed": false
+  },
+  {
+    "pair_id": "swc_SWC-101_integer_overflow_multitx_onefunc_feasible",
+    "project_id": "proj_v2_017",
+    "target_swc": "SWC-101",
+    "in_security_scope": true,
+    "vuln_raw_nodes": 6,
+    "vuln_sliced_nodes": 6,
+    "fixed_raw_nodes": 13,
+    "fixed_sliced_nodes": 7,
+    "sliced_tcpg_changed": true,
+    "vuln_slither": [],
+    "fixed_slither": [],
+    "slither_changed": false
+  },
+  {
+    "pair_id": "swc_SWC-101_overflow_simple_add",
+    "project_id": "proj_v2_019",
+    "target_swc": "SWC-101",
+    "in_security_scope": true,
+    "vuln_raw_nodes": 2,
+    "vuln_sliced_nodes": 2,
+    "fixed_raw_nodes": 10,
+    "fixed_sliced_nodes": 3,
+    "sliced_tcpg_changed": true,
+    "vuln_slither": [],
+    "fixed_slither": [],
+    "slither_changed": false
+  },
+  {
+    "pair_id": "swc_SWC-103_floating_pragma",
+    "project_id": "proj_v2_089",
+    "target_swc": "SWC-103",
+    "in_security_scope": false,
+    "vuln_raw_nodes": 0,
+    "vuln_sliced_nodes": 0,
+    "fixed_raw_nodes": 0,
+    "fixed_sliced_nodes": 0,
+    "sliced_tcpg_changed": false,
+    "vuln_slither": [],
+    "fixed_slither": [],
+    "slither_changed": false
+  },
+  {
+    "pair_id": "swc_SWC-103_semver_floating_pragma",
+    "project_id": "proj_v2_090",
+    "target_swc": "SWC-103",
+    "in_security_scope": false,
+    "vuln_raw_nodes": 0,
+    "vuln_sliced_nodes": 0,
+    "fixed_raw_nodes": 0,
+    "fixed_sliced_nodes": 0,
+    "sliced_tcpg_changed": false,
+    "vuln_slither": [],
+    "fixed_slither": [],
+    "slither_changed": false
+  },
+  {
+    "pair_id": "swc_SWC-107_modifier_reentrancy",
+    "project_id": "proj_v2_048",
+    "target_swc": "SWC-107",
+    "in_security_scope": true,
+    "vuln_raw_nodes": 23,
+    "vuln_sliced_nodes": 7,
+    "fixed_raw_nodes": 23,
+    "fixed_sliced_nodes": 7,
+    "sliced_tcpg_changed": true,
+    "vuln_slither": [
+      "reentrancy-no-eth"
+    ],
+    "fixed_slither": [],
+    "slither_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-107_simple_dao",
+    "project_id": "proj_v2_053",
+    "target_swc": "SWC-107",
+    "in_security_scope": true,
+    "vuln_raw_nodes": 17,
+    "vuln_sliced_nodes": 13,
+    "fixed_raw_nodes": 16,
+    "fixed_sliced_nodes": 12,
+    "sliced_tcpg_changed": true,
+    "vuln_slither": [
+      "reentrancy-eth"
+    ],
+    "fixed_slither": [],
+    "slither_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-109_crypto_roulette",
+    "project_id": "proj_v2_041",
+    "target_swc": "SWC-109",
+    "in_security_scope": false,
+    "vuln_raw_nodes": 44,
+    "vuln_sliced_nodes": 28,
+    "fixed_raw_nodes": 44,
+    "fixed_sliced_nodes": 28,
+    "sliced_tcpg_changed": false,
+    "vuln_slither": [
+      "incorrect-equality",
+      "timestamp",
+      "uninitialized-storage",
+      "weak-prng"
+    ],
+    "fixed_slither": [
+      "incorrect-equality",
+      "timestamp",
+      "weak-prng"
+    ],
+    "slither_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-110_gas_model",
+    "project_id": "proj_v2_091",
+    "target_swc": "SWC-110",
+    "in_security_scope": false,
+    "vuln_raw_nodes": 9,
+    "vuln_sliced_nodes": 5,
+    "fixed_raw_nodes": 9,
+    "fixed_sliced_nodes": 5,
+    "sliced_tcpg_changed": false,
+    "vuln_slither": [],
+    "fixed_slither": [],
+    "slither_changed": false
+  },
+  {
+    "pair_id": "swc_SWC-111_deprecated_simple",
+    "project_id": "proj_v2_092",
+    "target_swc": "SWC-111",
+    "in_security_scope": false,
+    "vuln_raw_nodes": 15,
+    "vuln_sliced_nodes": 2,
+    "fixed_raw_nodes": 17,
+    "fixed_sliced_nodes": 2,
+    "sliced_tcpg_changed": false,
+    "vuln_slither": [
+      "suicidal",
+      "unchecked-lowlevel"
+    ],
+    "fixed_slither": [
+      "suicidal",
+      "unchecked-lowlevel"
+    ],
+    "slither_changed": false
+  },
+  {
+    "pair_id": "swc_SWC-112_proxy",
+    "project_id": "proj_v2_009",
+    "target_swc": "SWC-112",
+    "in_security_scope": true,
+    "vuln_raw_nodes": 3,
+    "vuln_sliced_nodes": 1,
+    "fixed_raw_nodes": 12,
+    "fixed_sliced_nodes": 2,
+    "sliced_tcpg_changed": true,
+    "vuln_slither": [
+      "controlled-delegatecall"
+    ],
+    "fixed_slither": [
+      "controlled-delegatecall"
+    ],
+    "slither_changed": false
+  },
+  {
+    "pair_id": "swc_SWC-115_mycontract",
+    "project_id": "proj_v2_006",
+    "target_swc": "SWC-115",
+    "in_security_scope": true,
+    "vuln_raw_nodes": 5,
+    "vuln_sliced_nodes": 5,
+    "fixed_raw_nodes": 5,
+    "fixed_sliced_nodes": 5,
+    "sliced_tcpg_changed": false,
+    "vuln_slither": [
+      "arbitrary-send-eth",
+      "tx-origin"
+    ],
+    "fixed_slither": [],
+    "slither_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-117_transaction_malleablity",
+    "project_id": "proj_v2_093",
+    "target_swc": "SWC-117",
+    "in_security_scope": false,
+    "vuln_raw_nodes": 78,
+    "vuln_sliced_nodes": 38,
+    "fixed_raw_nodes": 76,
+    "fixed_sliced_nodes": 36,
+    "sliced_tcpg_changed": true,
+    "vuln_slither": [],
+    "fixed_slither": [],
+    "slither_changed": false
+  },
+  {
+    "pair_id": "swc_SWC-118_incorrect_constructor_name1",
+    "project_id": "proj_v2_003",
+    "target_swc": "SWC-118",
+    "in_security_scope": true,
+    "vuln_raw_nodes": 8,
+    "vuln_sliced_nodes": 6,
+    "fixed_raw_nodes": 8,
+    "fixed_sliced_nodes": 6,
+    "sliced_tcpg_changed": false,
+    "vuln_slither": [],
+    "fixed_slither": [],
+    "slither_changed": false
+  },
+  {
+    "pair_id": "swc_SWC-118_incorrect_constructor_name2",
+    "project_id": "proj_v2_003",
+    "target_swc": "SWC-118",
+    "in_security_scope": true,
+    "vuln_raw_nodes": 8,
+    "vuln_sliced_nodes": 6,
+    "fixed_raw_nodes": 8,
+    "fixed_sliced_nodes": 6,
+    "sliced_tcpg_changed": false,
+    "vuln_slither": [],
+    "fixed_slither": [],
+    "slither_changed": false
+  },
+  {
+    "pair_id": "swc_SWC-119_TokenSale",
+    "project_id": "proj_v2_094",
+    "target_swc": "SWC-119",
+    "in_security_scope": true,
+    "vuln_raw_nodes": 3,
+    "vuln_sliced_nodes": 1,
+    "fixed_raw_nodes": 4,
+    "fixed_sliced_nodes": 1,
+    "sliced_tcpg_changed": false,
+    "vuln_slither": [
+      "shadowing-state"
+    ],
+    "fixed_slither": [],
+    "slither_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-120_guess_the_random_number",
+    "project_id": "proj_v2_026",
+    "target_swc": "SWC-120",
+    "in_security_scope": true,
+    "vuln_raw_nodes": 17,
+    "vuln_sliced_nodes": 13,
+    "fixed_raw_nodes": 29,
+    "fixed_sliced_nodes": 23,
+    "sliced_tcpg_changed": true,
+    "vuln_slither": [
+      "arbitrary-send-eth",
+      "incorrect-equality",
+      "timestamp"
+    ],
+    "fixed_slither": [
+      "incorrect-equality"
+    ],
+    "slither_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-120_old_blockhash",
+    "project_id": "proj_v2_029",
+    "target_swc": "SWC-120",
+    "in_security_scope": true,
+    "vuln_raw_nodes": 36,
+    "vuln_sliced_nodes": 33,
+    "fixed_raw_nodes": 43,
+    "fixed_sliced_nodes": 39,
+    "sliced_tcpg_changed": true,
+    "vuln_slither": [],
+    "fixed_slither": [],
+    "slither_changed": false
+  },
+  {
+    "pair_id": "swc_SWC-123_requirement_simple",
+    "project_id": "proj_v2_095",
+    "target_swc": "SWC-123",
+    "in_security_scope": false,
+    "vuln_raw_nodes": 8,
+    "vuln_sliced_nodes": 3,
+    "fixed_raw_nodes": 8,
+    "fixed_sliced_nodes": 3,
+    "sliced_tcpg_changed": false,
+    "vuln_slither": [],
+    "fixed_slither": [],
+    "slither_changed": false
+  },
+  {
+    "pair_id": "swc_SWC-124_arbitrary_location_write_simple",
+    "project_id": "proj_v2_002",
+    "target_swc": "SWC-124",
+    "in_security_scope": true,
+    "vuln_raw_nodes": 31,
+    "vuln_sliced_nodes": 2,
+    "fixed_raw_nodes": 31,
+    "fixed_sliced_nodes": 2,
+    "sliced_tcpg_changed": false,
+    "vuln_slither": [],
+    "fixed_slither": [],
+    "slither_changed": false
+  },
+  {
+    "pair_id": "swc_SWC-126_relayer",
+    "project_id": "proj_v2_096",
+    "target_swc": "SWC-126",
+    "in_security_scope": false,
+    "vuln_raw_nodes": 20,
+    "vuln_sliced_nodes": 15,
+    "fixed_raw_nodes": 21,
+    "fixed_sliced_nodes": 18,
+    "sliced_tcpg_changed": true,
+    "vuln_slither": [],
+    "fixed_slither": [
+      "unchecked-lowlevel"
+    ],
+    "slither_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-131_unused_variables",
+    "project_id": "proj_v2_098",
+    "target_swc": "SWC-131",
+    "in_security_scope": false,
+    "vuln_raw_nodes": 22,
+    "vuln_sliced_nodes": 1,
+    "fixed_raw_nodes": 20,
+    "fixed_sliced_nodes": 1,
+    "sliced_tcpg_changed": false,
+    "vuln_slither": [],
+    "fixed_slither": [],
+    "slither_changed": false
+  },
+  {
+    "pair_id": "swc_SWC-135_deposit_box",
+    "project_id": "proj_v2_099",
+    "target_swc": "SWC-135",
+    "in_security_scope": false,
+    "vuln_raw_nodes": 5,
+    "vuln_sliced_nodes": 1,
+    "fixed_raw_nodes": 5,
+    "fixed_sliced_nodes": 4,
+    "sliced_tcpg_changed": true,
+    "vuln_slither": [
+      "locked-ether",
+      "uninitialized-state"
+    ],
+    "fixed_slither": [
+      "locked-ether"
+    ],
+    "slither_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-135_wallet",
+    "project_id": "proj_v2_100",
+    "target_swc": "SWC-135",
+    "in_security_scope": false,
+    "vuln_raw_nodes": 17,
+    "vuln_sliced_nodes": 13,
+    "fixed_raw_nodes": 18,
+    "fixed_sliced_nodes": 14,
+    "sliced_tcpg_changed": true,
+    "vuln_slither": [
+      "locked-ether"
+    ],
+    "fixed_slither": [],
+    "slither_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-136_odd_even",
+    "project_id": "proj_v2_101",
+    "target_swc": "SWC-136",
+    "in_security_scope": false,
+    "vuln_raw_nodes": 30,
+    "vuln_sliced_nodes": 27,
+    "fixed_raw_nodes": 98,
+    "fixed_sliced_nodes": 91,
+    "sliced_tcpg_changed": true,
+    "vuln_slither": [
+      "reentrancy-eth"
+    ],
+    "fixed_slither": [
+      "reentrancy-eth",
+      "unchecked-lowlevel"
+    ],
+    "slither_changed": true
+  }
+]

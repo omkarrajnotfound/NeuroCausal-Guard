@@ -1,0 +1,73 @@
+% TikZ System Architecture Diagram for NeuroCausal-Guard v2 Study
+\begin{tikzpicture}[
+    node distance=0.7cm and 0.55cm,
+    font=\sffamily\scriptsize,
+    >=Stealth,
+    stagebox/.style={
+        draw=blue!80!black,
+        thick,
+        fill=blue!5,
+        rounded corners=3pt,
+        inner sep=5pt,
+        align=center
+    },
+    arrow/.style={
+        ->,
+        thick,
+        draw=black!80
+    },
+    causalarrow/.style={
+        ->,
+        very thick,
+        draw=teal!80!black
+    }
+]
+
+\node[stagebox, fill=orange!10, draw=orange!80!black] (input) {
+    \textbf{1. Zero-Leakage Corpora}\\
+    \tiny SmartBugs+SWC (100 proj.)\\
+    \tiny DAppSCAN (261 contracts, 158 proj.)
+};
+
+\node[stagebox, fill=cyan!10, draw=cyan!80!black, right=0.55cm of input] (stage1) {
+    \textbf{2. Compiler SlithIR}\\
+    \tiny \texttt{solc} (0.4.24--0.8.20)\\
+    \tiny + \texttt{slither-analyzer} (0.11.6)\\
+    \tiny \textit{20-dim SSA IR Features}
+};
+
+\node[stagebox, fill=blue!10, draw=blue!80!black, right=0.55cm of stage1] (stage2) {
+    \textbf{3. Multi-Relational CPG}\\
+    \tiny $\mathcal{E}_{cfg}$, $\mathcal{E}_{dfg}$ (SSA), $\mathcal{E}_{sd}$ (Storage)\\
+    \tiny + Guard-to-Sink Edges\\
+    \tiny + \texttt{selfdestruct} Sinks
+};
+
+\node[stagebox, fill=teal!10, draw=teal!80!black, below=0.95cm of stage2] (stage3) {
+    \textbf{4. Causal Taint Slicing}\\
+    \tiny $\text{Fwd}(\mathcal{S}_{src}) \cap \text{Bwd}(\mathcal{S}_{snk})$\\
+    \tiny 93.23\% Strict IR Line Recall\\
+    \tiny 16/17 SWC Pair Separation
+};
+
+\node[stagebox, fill=purple!10, draw=purple!70!black, left=0.55cm of stage3] (stage4) {
+    \textbf{5. Verified Mutations}\\
+    \tiny Foundry (\texttt{forge 1.10.1})\\
+    \tiny 81 Bytecode-Equiv $\mathcal{T}_{ren}$\\
+    \tiny 251 Compile-Verified $\mathcal{T}_{ded}$
+};
+
+\node[stagebox, fill=green!10, draw=green!60!black, left=0.55cm of stage4] (stage5) {
+    \textbf{6. 5-Fold Evaluation}\\
+    \tiny 4-Head RGAT + SupCon/BCE\\
+    \tiny vs.\ Slither \& TF-IDF\\
+    \tiny + McNemar Significance
+};
+
+\draw[arrow] (input) -- (stage1);
+\draw[arrow] (stage1) -- (stage2);
+\draw[arrow] (stage2) -- (stage3);
+\draw[causalarrow] (stage3) -- (stage4);
+\draw[arrow] (stage4) -- (stage5);
+
+\end{tikzpicture}

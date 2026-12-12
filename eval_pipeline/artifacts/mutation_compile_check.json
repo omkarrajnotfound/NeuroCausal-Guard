@@ -1,0 +1,8 @@
+{
+  "scope": "fold_0 syntactic deadcode compilation check",
+  "behavioral_equivalence_verified": false,
+  "status_label": "behaviorally_unverified_excluded_from_robustness_claims",
+  "tested_count": 40,
+  "compiled_ok": 38,
+  "compiled_fail": 2
+}

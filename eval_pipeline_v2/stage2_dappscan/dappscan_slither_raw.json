@@ -1,0 +1,2010 @@
+{
+  "dappscan_0000": {
+    "project_id": "dapp_proj_001",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0001": {
+    "project_id": "dapp_proj_002",
+    "y_true": 1,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "incorrect-equality",
+      "reentrancy-balance",
+      "reentrancy-no-eth",
+      "suicidal",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0002": {
+    "project_id": "dapp_proj_003",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0003": {
+    "project_id": "dapp_proj_004",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0004": {
+    "project_id": "dapp_proj_005",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0005": {
+    "project_id": "dapp_proj_006",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0006": {
+    "project_id": "dapp_proj_007",
+    "y_true": 0,
+    "triggered_checks": [
+      "locked-ether"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0008": {
+    "project_id": "dapp_proj_008",
+    "y_true": 0,
+    "triggered_checks": [
+      "reentrancy-eth",
+      "timestamp",
+      "uninitialized-state"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0009": {
+    "project_id": "dapp_proj_009",
+    "y_true": 1,
+    "triggered_checks": [
+      "timestamp",
+      "uninitialized-state"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0010": {
+    "project_id": "dapp_proj_010",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0011": {
+    "project_id": "dapp_proj_011",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0012": {
+    "project_id": "dapp_proj_012",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0013": {
+    "project_id": "dapp_proj_013",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0014": {
+    "project_id": "dapp_proj_014",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0015": {
+    "project_id": "dapp_proj_015",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0016": {
+    "project_id": "dapp_proj_008",
+    "y_true": 1,
+    "triggered_checks": [
+      "reentrancy-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0017": {
+    "project_id": "dapp_proj_016",
+    "y_true": 1,
+    "triggered_checks": [
+      "incorrect-equality",
+      "reentrancy-no-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0018": {
+    "project_id": "dapp_proj_016",
+    "y_true": 1,
+    "triggered_checks": [
+      "controlled-delegatecall",
+      "incorrect-equality",
+      "reentrancy-no-eth",
+      "timestamp",
+      "uninitialized-state"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0019": {
+    "project_id": "dapp_proj_017",
+    "y_true": 0,
+    "triggered_checks": [
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0020": {
+    "project_id": "dapp_proj_018",
+    "y_true": 1,
+    "triggered_checks": [
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0021": {
+    "project_id": "dapp_proj_019",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0022": {
+    "project_id": "dapp_proj_020",
+    "y_true": 1,
+    "triggered_checks": [
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0023": {
+    "project_id": "dapp_proj_020",
+    "y_true": 1,
+    "triggered_checks": [
+      "reentrancy-no-eth",
+      "shadowing-state",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0024": {
+    "project_id": "dapp_proj_020",
+    "y_true": 1,
+    "triggered_checks": [
+      "reentrancy-no-eth",
+      "shadowing-state",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0025": {
+    "project_id": "dapp_proj_021",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0026": {
+    "project_id": "dapp_proj_022",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0027": {
+    "project_id": "dapp_proj_023",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0028": {
+    "project_id": "dapp_proj_022",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0029": {
+    "project_id": "dapp_proj_019",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0030": {
+    "project_id": "dapp_proj_024",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0031": {
+    "project_id": "dapp_proj_022",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0032": {
+    "project_id": "dapp_proj_025",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0033": {
+    "project_id": "dapp_proj_021",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0034": {
+    "project_id": "dapp_proj_022",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0035": {
+    "project_id": "dapp_proj_026",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0036": {
+    "project_id": "dapp_proj_027",
+    "y_true": 1,
+    "triggered_checks": [
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0037": {
+    "project_id": "dapp_proj_028",
+    "y_true": 0,
+    "triggered_checks": [
+      "incorrect-equality",
+      "timestamp",
+      "uninitialized-state"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0038": {
+    "project_id": "dapp_proj_029",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0039": {
+    "project_id": "dapp_proj_027",
+    "y_true": 1,
+    "triggered_checks": [
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0040": {
+    "project_id": "dapp_proj_027",
+    "y_true": 1,
+    "triggered_checks": [
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0041": {
+    "project_id": "dapp_proj_027",
+    "y_true": 1,
+    "triggered_checks": [
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0042": {
+    "project_id": "dapp_proj_030",
+    "y_true": 1,
+    "triggered_checks": [
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0043": {
+    "project_id": "dapp_proj_031",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0044": {
+    "project_id": "dapp_proj_031",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0045": {
+    "project_id": "dapp_proj_031",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0046": {
+    "project_id": "dapp_proj_031",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0047": {
+    "project_id": "dapp_proj_032",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0048": {
+    "project_id": "dapp_proj_033",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0049": {
+    "project_id": "dapp_proj_034",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0050": {
+    "project_id": "dapp_proj_035",
+    "y_true": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "divide-before-multiply",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0051": {
+    "project_id": "dapp_proj_036",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0052": {
+    "project_id": "dapp_proj_037",
+    "y_true": 1,
+    "triggered_checks": [
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0053": {
+    "project_id": "dapp_proj_038",
+    "y_true": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0054": {
+    "project_id": "dapp_proj_006",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0055": {
+    "project_id": "dapp_proj_039",
+    "y_true": 1,
+    "triggered_checks": [
+      "incorrect-equality",
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0056": {
+    "project_id": "dapp_proj_040",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0058": {
+    "project_id": "dapp_proj_042",
+    "y_true": 0,
+    "triggered_checks": [
+      "reentrancy-no-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0059": {
+    "project_id": "dapp_proj_043",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0060": {
+    "project_id": "dapp_proj_043",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0061": {
+    "project_id": "dapp_proj_044",
+    "y_true": 0,
+    "triggered_checks": [
+      "reentrancy-no-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0062": {
+    "project_id": "dapp_proj_045",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0063": {
+    "project_id": "dapp_proj_046",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0064": {
+    "project_id": "dapp_proj_046",
+    "y_true": 1,
+    "triggered_checks": [
+      "controlled-delegatecall",
+      "divide-before-multiply",
+      "incorrect-equality",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0065": {
+    "project_id": "dapp_proj_046",
+    "y_true": 0,
+    "triggered_checks": [
+      "divide-before-multiply"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0066": {
+    "project_id": "dapp_proj_046",
+    "y_true": 1,
+    "triggered_checks": [
+      "controlled-delegatecall",
+      "divide-before-multiply",
+      "incorrect-equality",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0067": {
+    "project_id": "dapp_proj_047",
+    "y_true": 1,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "incorrect-equality",
+      "reentrancy-eth",
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0068": {
+    "project_id": "dapp_proj_047",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0069": {
+    "project_id": "dapp_proj_048",
+    "y_true": 0,
+    "triggered_checks": [
+      "reentrancy-no-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0070": {
+    "project_id": "dapp_proj_048",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0071": {
+    "project_id": "dapp_proj_049",
+    "y_true": 0,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "incorrect-equality",
+      "reentrancy-eth",
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0072": {
+    "project_id": "dapp_proj_050",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0073": {
+    "project_id": "dapp_proj_050",
+    "y_true": 1,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "locked-ether",
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0074": {
+    "project_id": "dapp_proj_050",
+    "y_true": 1,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "locked-ether",
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0075": {
+    "project_id": "dapp_proj_051",
+    "y_true": 1,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "incorrect-equality",
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0076": {
+    "project_id": "dapp_proj_006",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0077": {
+    "project_id": "dapp_proj_006",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0078": {
+    "project_id": "dapp_proj_052",
+    "y_true": 1,
+    "triggered_checks": [
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0079": {
+    "project_id": "dapp_proj_053",
+    "y_true": 1,
+    "triggered_checks": [
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0080": {
+    "project_id": "dapp_proj_054",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0081": {
+    "project_id": "dapp_proj_054",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0082": {
+    "project_id": "dapp_proj_055",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0083": {
+    "project_id": "dapp_proj_056",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0084": {
+    "project_id": "dapp_proj_050",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0085": {
+    "project_id": "dapp_proj_057",
+    "y_true": 0,
+    "triggered_checks": [
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0086": {
+    "project_id": "dapp_proj_058",
+    "y_true": 0,
+    "triggered_checks": [
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0087": {
+    "project_id": "dapp_proj_059",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0088": {
+    "project_id": "dapp_proj_060",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0089": {
+    "project_id": "dapp_proj_008",
+    "y_true": 0,
+    "triggered_checks": [
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0090": {
+    "project_id": "dapp_proj_061",
+    "y_true": 1,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0091": {
+    "project_id": "dapp_proj_062",
+    "y_true": 0,
+    "triggered_checks": [
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0092": {
+    "project_id": "dapp_proj_063",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0093": {
+    "project_id": "dapp_proj_064",
+    "y_true": 1,
+    "triggered_checks": [
+      "reentrancy-no-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0094": {
+    "project_id": "dapp_proj_064",
+    "y_true": 1,
+    "triggered_checks": [
+      "reentrancy-no-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0095": {
+    "project_id": "dapp_proj_065",
+    "y_true": 0,
+    "triggered_checks": [
+      "incorrect-equality",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0096": {
+    "project_id": "dapp_proj_065",
+    "y_true": 0,
+    "triggered_checks": [
+      "incorrect-equality",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0097": {
+    "project_id": "dapp_proj_065",
+    "y_true": 0,
+    "triggered_checks": [
+      "incorrect-equality",
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0098": {
+    "project_id": "dapp_proj_065",
+    "y_true": 0,
+    "triggered_checks": [
+      "incorrect-equality",
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0099": {
+    "project_id": "dapp_proj_066",
+    "y_true": 1,
+    "triggered_checks": [
+      "incorrect-equality",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0100": {
+    "project_id": "dapp_proj_066",
+    "y_true": 1,
+    "triggered_checks": [
+      "incorrect-equality",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0101": {
+    "project_id": "dapp_proj_067",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0102": {
+    "project_id": "dapp_proj_067",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0103": {
+    "project_id": "dapp_proj_068",
+    "y_true": 0,
+    "triggered_checks": [
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0104": {
+    "project_id": "dapp_proj_069",
+    "y_true": 0,
+    "triggered_checks": [
+      "incorrect-equality",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0105": {
+    "project_id": "dapp_proj_050",
+    "y_true": 0,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "incorrect-equality",
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0106": {
+    "project_id": "dapp_proj_050",
+    "y_true": 0,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0107": {
+    "project_id": "dapp_proj_050",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0108": {
+    "project_id": "dapp_proj_070",
+    "y_true": 1,
+    "triggered_checks": [
+      "reentrancy-no-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0109": {
+    "project_id": "dapp_proj_071",
+    "y_true": 0,
+    "triggered_checks": [
+      "reentrancy-no-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0110": {
+    "project_id": "dapp_proj_072",
+    "y_true": 0,
+    "triggered_checks": [
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0111": {
+    "project_id": "dapp_proj_073",
+    "y_true": 1,
+    "triggered_checks": [
+      "reentrancy-no-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0112": {
+    "project_id": "dapp_proj_074",
+    "y_true": 0,
+    "triggered_checks": [
+      "reentrancy-no-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0113": {
+    "project_id": "dapp_proj_075",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0114": {
+    "project_id": "dapp_proj_075",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0115": {
+    "project_id": "dapp_proj_075",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0118": {
+    "project_id": "dapp_proj_078",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0119": {
+    "project_id": "dapp_proj_075",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0120": {
+    "project_id": "dapp_proj_079",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0121": {
+    "project_id": "dapp_proj_080",
+    "y_true": 0,
+    "triggered_checks": [
+      "divide-before-multiply"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0122": {
+    "project_id": "dapp_proj_080",
+    "y_true": 1,
+    "triggered_checks": [
+      "divide-before-multiply"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0123": {
+    "project_id": "dapp_proj_081",
+    "y_true": 1,
+    "triggered_checks": [
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0124": {
+    "project_id": "dapp_proj_082",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0125": {
+    "project_id": "dapp_proj_082",
+    "y_true": 1,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "incorrect-equality",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0126": {
+    "project_id": "dapp_proj_082",
+    "y_true": 0,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "incorrect-equality",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0127": {
+    "project_id": "dapp_proj_083",
+    "y_true": 1,
+    "triggered_checks": [
+      "incorrect-equality",
+      "reentrancy-no-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0128": {
+    "project_id": "dapp_proj_084",
+    "y_true": 1,
+    "triggered_checks": [
+      "incorrect-equality",
+      "reentrancy-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0129": {
+    "project_id": "dapp_proj_085",
+    "y_true": 1,
+    "triggered_checks": [
+      "incorrect-equality",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0130": {
+    "project_id": "dapp_proj_083",
+    "y_true": 0,
+    "triggered_checks": [
+      "incorrect-equality",
+      "reentrancy-no-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0131": {
+    "project_id": "dapp_proj_086",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0132": {
+    "project_id": "dapp_proj_086",
+    "y_true": 1,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "incorrect-equality",
+      "reentrancy-eth",
+      "reentrancy-no-eth",
+      "uninitialized-state"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0133": {
+    "project_id": "dapp_proj_087",
+    "y_true": 0,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "reentrancy-balance",
+      "reentrancy-no-eth",
+      "unchecked-send"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0134": {
+    "project_id": "dapp_proj_087",
+    "y_true": 0,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "reentrancy-balance",
+      "reentrancy-no-eth",
+      "unchecked-send"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0135": {
+    "project_id": "dapp_proj_088",
+    "y_true": 0,
+    "triggered_checks": [
+      "reentrancy-no-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0136": {
+    "project_id": "dapp_proj_083",
+    "y_true": 1,
+    "triggered_checks": [
+      "incorrect-equality",
+      "reentrancy-no-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0137": {
+    "project_id": "dapp_proj_089",
+    "y_true": 1,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "reentrancy-no-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0138": {
+    "project_id": "dapp_proj_090",
+    "y_true": 1,
+    "triggered_checks": [
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0139": {
+    "project_id": "dapp_proj_091",
+    "y_true": 1,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0140": {
+    "project_id": "dapp_proj_091",
+    "y_true": 1,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0141": {
+    "project_id": "dapp_proj_083",
+    "y_true": 0,
+    "triggered_checks": [
+      "incorrect-equality",
+      "reentrancy-no-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0142": {
+    "project_id": "dapp_proj_092",
+    "y_true": 1,
+    "triggered_checks": [
+      "divide-before-multiply"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0143": {
+    "project_id": "dapp_proj_093",
+    "y_true": 1,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "incorrect-equality",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0144": {
+    "project_id": "dapp_proj_094",
+    "y_true": 1,
+    "triggered_checks": [
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0145": {
+    "project_id": "dapp_proj_095",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0146": {
+    "project_id": "dapp_proj_096",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0147": {
+    "project_id": "dapp_proj_097",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0148": {
+    "project_id": "dapp_proj_098",
+    "y_true": 1,
+    "triggered_checks": [
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0149": {
+    "project_id": "dapp_proj_099",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0150": {
+    "project_id": "dapp_proj_099",
+    "y_true": 1,
+    "triggered_checks": [
+      "incorrect-equality",
+      "reentrancy-balance"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0151": {
+    "project_id": "dapp_proj_100",
+    "y_true": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "reentrancy-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0152": {
+    "project_id": "dapp_proj_101",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0153": {
+    "project_id": "dapp_proj_102",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0154": {
+    "project_id": "dapp_proj_103",
+    "y_true": 0,
+    "triggered_checks": [
+      "arbitrary-send-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0155": {
+    "project_id": "dapp_proj_104",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0156": {
+    "project_id": "dapp_proj_006",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0157": {
+    "project_id": "dapp_proj_006",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0158": {
+    "project_id": "dapp_proj_050",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0159": {
+    "project_id": "dapp_proj_105",
+    "y_true": 1,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "incorrect-equality",
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0160": {
+    "project_id": "dapp_proj_006",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0161": {
+    "project_id": "dapp_proj_050",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0162": {
+    "project_id": "dapp_proj_050",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0163": {
+    "project_id": "dapp_proj_050",
+    "y_true": 1,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "incorrect-equality",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0164": {
+    "project_id": "dapp_proj_106",
+    "y_true": 1,
+    "triggered_checks": [
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0165": {
+    "project_id": "dapp_proj_058",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0166": {
+    "project_id": "dapp_proj_107",
+    "y_true": 1,
+    "triggered_checks": [
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0167": {
+    "project_id": "dapp_proj_108",
+    "y_true": 1,
+    "triggered_checks": [
+      "timestamp",
+      "uninitialized-state"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0168": {
+    "project_id": "dapp_proj_109",
+    "y_true": 1,
+    "triggered_checks": [
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0169": {
+    "project_id": "dapp_proj_050",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0170": {
+    "project_id": "dapp_proj_050",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0171": {
+    "project_id": "dapp_proj_110",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0172": {
+    "project_id": "dapp_proj_016",
+    "y_true": 0,
+    "triggered_checks": [
+      "incorrect-equality",
+      "reentrancy-balance",
+      "reentrancy-no-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0173": {
+    "project_id": "dapp_proj_016",
+    "y_true": 0,
+    "triggered_checks": [
+      "incorrect-equality",
+      "reentrancy-balance",
+      "reentrancy-no-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0175": {
+    "project_id": "dapp_proj_111",
+    "y_true": 1,
+    "triggered_checks": [
+      "incorrect-equality",
+      "reentrancy-balance",
+      "reentrancy-no-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0176": {
+    "project_id": "dapp_proj_112",
+    "y_true": 0,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "shadowing-state",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0177": {
+    "project_id": "dapp_proj_050",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0178": {
+    "project_id": "dapp_proj_113",
+    "y_true": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "reentrancy-eth",
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0179": {
+    "project_id": "dapp_proj_050",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0180": {
+    "project_id": "dapp_proj_104",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0181": {
+    "project_id": "dapp_proj_114",
+    "y_true": 1,
+    "triggered_checks": [
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0182": {
+    "project_id": "dapp_proj_085",
+    "y_true": 1,
+    "triggered_checks": [
+      "incorrect-equality",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0183": {
+    "project_id": "dapp_proj_104",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0184": {
+    "project_id": "dapp_proj_115",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0185": {
+    "project_id": "dapp_proj_116",
+    "y_true": 1,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0186": {
+    "project_id": "dapp_proj_117",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0187": {
+    "project_id": "dapp_proj_117",
+    "y_true": 1,
+    "triggered_checks": [
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0188": {
+    "project_id": "dapp_proj_117",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0189": {
+    "project_id": "dapp_proj_118",
+    "y_true": 0,
+    "triggered_checks": [
+      "reentrancy-no-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0190": {
+    "project_id": "dapp_proj_119",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0191": {
+    "project_id": "dapp_proj_119",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0192": {
+    "project_id": "dapp_proj_104",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0193": {
+    "project_id": "dapp_proj_120",
+    "y_true": 1,
+    "triggered_checks": [
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0194": {
+    "project_id": "dapp_proj_121",
+    "y_true": 1,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "locked-ether",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0195": {
+    "project_id": "dapp_proj_122",
+    "y_true": 1,
+    "triggered_checks": [
+      "locked-ether",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0196": {
+    "project_id": "dapp_proj_123",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0197": {
+    "project_id": "dapp_proj_124",
+    "y_true": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0198": {
+    "project_id": "dapp_proj_125",
+    "y_true": 1,
+    "triggered_checks": [
+      "incorrect-equality",
+      "timestamp",
+      "weak-prng"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0200": {
+    "project_id": "dapp_proj_126",
+    "y_true": 1,
+    "triggered_checks": [
+      "reentrancy-no-eth",
+      "shadowing-state",
+      "timestamp",
+      "tx-origin"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0201": {
+    "project_id": "dapp_proj_127",
+    "y_true": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "divide-before-multiply"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0202": {
+    "project_id": "dapp_proj_128",
+    "y_true": 1,
+    "triggered_checks": [
+      "divide-before-multiply"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0203": {
+    "project_id": "dapp_proj_073",
+    "y_true": 1,
+    "triggered_checks": [
+      "reentrancy-no-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0204": {
+    "project_id": "dapp_proj_129",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0205": {
+    "project_id": "dapp_proj_130",
+    "y_true": 1,
+    "triggered_checks": [
+      "locked-ether"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0207": {
+    "project_id": "dapp_proj_132",
+    "y_true": 1,
+    "triggered_checks": [
+      "locked-ether",
+      "reentrancy-no-eth",
+      "uninitialized-state"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0208": {
+    "project_id": "dapp_proj_133",
+    "y_true": 0,
+    "triggered_checks": [
+      "locked-ether"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0209": {
+    "project_id": "dapp_proj_130",
+    "y_true": 1,
+    "triggered_checks": [
+      "locked-ether"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0210": {
+    "project_id": "dapp_proj_130",
+    "y_true": 1,
+    "triggered_checks": [
+      "locked-ether"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0212": {
+    "project_id": "dapp_proj_135",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0213": {
+    "project_id": "dapp_proj_136",
+    "y_true": 0,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "reentrancy-no-eth",
+      "timestamp",
+      "uninitialized-state"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0214": {
+    "project_id": "dapp_proj_137",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0215": {
+    "project_id": "dapp_proj_137",
+    "y_true": 1,
+    "triggered_checks": [
+      "divide-before-multiply"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0216": {
+    "project_id": "dapp_proj_138",
+    "y_true": 1,
+    "triggered_checks": [
+      "controlled-delegatecall",
+      "uninitialized-state"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0217": {
+    "project_id": "dapp_proj_139",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0218": {
+    "project_id": "dapp_proj_139",
+    "y_true": 1,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0219": {
+    "project_id": "dapp_proj_130",
+    "y_true": 1,
+    "triggered_checks": [
+      "locked-ether"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0220": {
+    "project_id": "dapp_proj_140",
+    "y_true": 0,
+    "triggered_checks": [
+      "arbitrary-send-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0221": {
+    "project_id": "dapp_proj_140",
+    "y_true": 0,
+    "triggered_checks": [
+      "incorrect-equality",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0222": {
+    "project_id": "dapp_proj_140",
+    "y_true": 0,
+    "triggered_checks": [
+      "incorrect-equality",
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0223": {
+    "project_id": "dapp_proj_140",
+    "y_true": 0,
+    "triggered_checks": [
+      "arbitrary-send-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0224": {
+    "project_id": "dapp_proj_140",
+    "y_true": 0,
+    "triggered_checks": [
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0225": {
+    "project_id": "dapp_proj_140",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0226": {
+    "project_id": "dapp_proj_140",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0227": {
+    "project_id": "dapp_proj_140",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0228": {
+    "project_id": "dapp_proj_141",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0229": {
+    "project_id": "dapp_proj_141",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0231": {
+    "project_id": "dapp_proj_142",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0232": {
+    "project_id": "dapp_proj_143",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0233": {
+    "project_id": "dapp_proj_144",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0234": {
+    "project_id": "dapp_proj_145",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0235": {
+    "project_id": "dapp_proj_145",
+    "y_true": 1,
+    "triggered_checks": [
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0236": {
+    "project_id": "dapp_proj_145",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0237": {
+    "project_id": "dapp_proj_145",
+    "y_true": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "incorrect-equality",
+      "reentrancy-balance"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0238": {
+    "project_id": "dapp_proj_145",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0239": {
+    "project_id": "dapp_proj_146",
+    "y_true": 0,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0240": {
+    "project_id": "dapp_proj_147",
+    "y_true": 0,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0241": {
+    "project_id": "dapp_proj_147",
+    "y_true": 0,
+    "triggered_checks": [
+      "divide-before-multiply"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0242": {
+    "project_id": "dapp_proj_147",
+    "y_true": 1,
+    "triggered_checks": [
+      "divide-before-multiply"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0243": {
+    "project_id": "dapp_proj_147",
+    "y_true": 0,
+    "triggered_checks": [
+      "divide-before-multiply"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0244": {
+    "project_id": "dapp_proj_148",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0245": {
+    "project_id": "dapp_proj_148",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0246": {
+    "project_id": "dapp_proj_148",
+    "y_true": 1,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "incorrect-equality",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0247": {
+    "project_id": "dapp_proj_148",
+    "y_true": 0,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0248": {
+    "project_id": "dapp_proj_149",
+    "y_true": 0,
+    "triggered_checks": [
+      "locked-ether"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0249": {
+    "project_id": "dapp_proj_150",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0250": {
+    "project_id": "dapp_proj_151",
+    "y_true": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "reentrancy-eth",
+      "reentrancy-no-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0251": {
+    "project_id": "dapp_proj_151",
+    "y_true": 0,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "reentrancy-eth",
+      "reentrancy-no-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0252": {
+    "project_id": "dapp_proj_152",
+    "y_true": 1,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0253": {
+    "project_id": "dapp_proj_152",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0254": {
+    "project_id": "dapp_proj_153",
+    "y_true": 0,
+    "triggered_checks": [
+      "shadowing-state"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0255": {
+    "project_id": "dapp_proj_154",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0256": {
+    "project_id": "dapp_proj_155",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0257": {
+    "project_id": "dapp_proj_156",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0258": {
+    "project_id": "dapp_proj_157",
+    "y_true": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0259": {
+    "project_id": "dapp_proj_158",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0260": {
+    "project_id": "dapp_proj_146",
+    "y_true": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0261": {
+    "project_id": "dapp_proj_159",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0262": {
+    "project_id": "dapp_proj_159",
+    "y_true": 1,
+    "triggered_checks": [
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0263": {
+    "project_id": "dapp_proj_159",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0266": {
+    "project_id": "dapp_proj_161",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0267": {
+    "project_id": "dapp_proj_161",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0268": {
+    "project_id": "dapp_proj_161",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0269": {
+    "project_id": "dapp_proj_162",
+    "y_true": 1,
+    "triggered_checks": [
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "dappscan_0270": {
+    "project_id": "dapp_proj_163",
+    "y_true": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "dappscan_0271": {
+    "project_id": "dapp_proj_164",
+    "y_true": 1,
+    "triggered_checks": [
+      "timestamp",
+      "weak-prng"
+    ],
+    "pred_vulnerable": 1
+  }
+}

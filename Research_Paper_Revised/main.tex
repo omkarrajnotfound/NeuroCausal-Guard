@@ -1,0 +1,61 @@
+\documentclass[10pt,journal,compsoc]{IEEEtran}
+
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{amsthm}
+\usepackage{algorithmic}
+\usepackage{algorithm}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{listings}
+\usepackage{url}
+\usepackage{cite}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning, shapes.geometric, fit, backgrounds}
+
+\newtheorem{definition}{Definition}
+\newtheorem{theorem}{Theorem}
+
+\begin{document}
+
+\title{Evaluating Compiler-Backed SlithIR Causal Taint Slicing and Supervised Contrastive RGATs for Smart Contract Vulnerability Analysis (Working Draft)}
+
+\author{
+    Omkarraj Chirlekar,
+    P. Rajith,
+    Abhirup Dass, and
+    Dr. Saranya A
+    \IEEEcompsocitemizethanks{
+        \IEEEcompsocthanksitem The authors are with the Department of Computer Science and Engineering, Amity School of Engineering and Technology, Amity University Mumbai, Maharashtra, India. E-mail: \{omkarraj.chirlekar, p.rajith, abhirup.dass\}@s.amity.edu, saranya.a@mum.amity.edu.
+        \IEEEcompsocthanksitem \textbf{Document Status:} Working research draft reporting verified Stage 1 slicer diagnostics (\texttt{eval\_pipeline\_v2/results\_stage1/}) and Stage 2--4 leakage-free \texttt{DAppSCAN} evaluations (\texttt{eval\_pipeline\_v2/stage4\_results/}) with Foundry-verified mutations. Unsupported claims from earlier versions (PoC synthesis, LLM comparisons, mainnet replays, and general Lipschitz bounds) remain excluded.
+    }
+}
+
+\markboth{IEEE Transactions on Dependable and Secure Computing (Working Draft)}{Chirlekar \MakeLowercase{\textit{et al.}}: Evaluating SlithIR Causal Taint Slicing and Contrastive RGATs (Working Draft)}
+
+\IEEEtitleabstractindextext{
+\input{sections/abstract.tex}
+\begin{IEEEkeywords}
+Smart contract security, SlithIR, causal taint slicing, DAppSCAN, supervised contrastive learning, relational graph attention networks, adversarial robustness.
+\end{IEEEkeywords}
+}
+
+\maketitle
+\IEEEdisplaynontitleabstractindextext
+\IEEEpeerreviewmaketitle
+
+\input{sections/introduction.tex}
+\input{sections/problem_statement.tex}
+\input{sections/related_work.tex}
+\input{sections/methodology.tex}
+\input{sections/system_architecture.tex}
+\input{sections/experimental_results.tex}
+\input{sections/discussion.tex}
+\input{sections/conclusion.tex}
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

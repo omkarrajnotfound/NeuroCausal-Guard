@@ -1,0 +1,38 @@
+\section{Problem Statement and Threat Model}
+\label{sec:problem_statement}
+
+\subsection{EVM Execution Semantics}
+A smart contract executes within the deterministic Ethereum Virtual Machine (EVM) state-transition model $\sigma_{t+1} \leftarrow \Upsilon(\sigma_t, T)$, operating over an operand stack, volatile memory, and persistent 256-bit key-value storage. Persistent state writes are committed via \texttt{SSTORE}, while external message calls are dispatched via \texttt{CALL}, \texttt{DELEGATECALL}, or \texttt{STATICCALL}.
+
+\subsection{Syntactic Camouflage Threat Model}
+\begin{definition}[\textbf{Semantics-Preserving Transformation Ball}]
+Let $\mathbb{C}$ denote the space of compilable Solidity contracts, and let $\text{Eval}(\mathcal{C}, \mathbf{u})$ denote the observable execution trace and state transition of $\mathcal{C}$ under transaction context $\mathbf{u}$. A transformation $\mathcal{T}: \mathbb{C} \to \mathbb{C}$ belongs to $\mathcal{B}_k(\mathcal{C})$ if:
+\begin{equation}
+\forall \mathbf{u} \in \mathbf{U}, \quad \text{Eval}(\mathcal{C}, \mathbf{u}) \equiv \text{Eval}(\mathcal{T}(\mathcal{C}), \mathbf{u}) \;\wedge\; \text{TED}(\text{AST}(\mathcal{C}), \text{AST}(\mathcal{T}(\mathcal{C}))) \le k
+\end{equation}
+where $\text{TED}$ denotes Tree Edit Distance on Abstract Syntax Trees.
+\end{definition}
+
+We consider three transformation classes applied to a vulnerable contract $\mathcal{C}$ to evade a learned detector $f_\theta$:
+\begin{itemize}
+    \item \textbf{Identifier Renaming ($\mathcal{T}_{ren}$):} Bijective substitution of local/state identifiers (e.g., mapping variable names to \texttt{\_0x} tokens), altering lexical tokens without changing control or data flow.
+    \item \textbf{Opaque-Predicate Dead-Code Insertion ($\mathcal{T}_{ded}$):} Injecting unreachable branches guarded by unsatisfiable predicates, adding extraneous AST/CFG nodes that can distract neural attention.
+    \item \textbf{Composite Transformation ($\mathcal{T}_{comp} = \mathcal{T}_{ren} \circ \mathcal{T}_{ded}$):} Combining identifier renaming and dead-code insertion simultaneously.
+\end{itemize}
+In the current prototype, transformations are generated syntactically without automated \texttt{solc} compilation or differential execution checks; verifying compilation and behavioral equivalence is part of the external-evaluation protocol.
+
+\subsection{Structural Causal Model (SCM) Abstraction}
+Following Pearl's SCM formalism~\cite{pearl2009causality} and causal representation learning~\cite{scholkopf2021toward}, we abstract contract execution as $\mathcal{M}_{EVM} = \langle \mathbf{U}, \mathbf{V}, \mathcal{F}, P(\mathbf{U}) \rangle$, where:
+\begin{enumerate}
+    \item $\mathbf{U} = \{ u_{\text{caller}}, u_{\text{val}}, u_{\text{data}}, u_{\text{blk}}, u_{\text{oracle}} \}$ denotes exogenous caller and blockchain inputs (\texttt{msg.sender}, \texttt{msg.value}, calldata, block context, oracle feeds).
+    \item $\mathbf{V}$ denotes endogenous program states (control predicates, stack/memory values, storage slots, external call sites).
+    \item $\mathcal{F}$ denotes deterministic structural assignments $v_i \leftarrow f_i(\mathbf{PA}_i, \mathbf{U}_i)$.
+\end{enumerate}
+
+\subsection{Security Sources and Sinks}
+We partition program entities into:
+\begin{itemize}
+    \item \textbf{Security Sources ($\mathcal{S}_{src}$):} Untrusted or exogenous inputs ($u_{\text{caller}}, u_{\text{val}}, u_{\text{data}}, u_{\text{oracle}}$).
+    \item \textbf{Security Sinks ($\mathcal{S}_{snk}$):} State-modifying or value-transferring operations (\texttt{CALL}, \texttt{SSTORE}, \texttt{DELEGATECALL}, \texttt{SELFDESTRUCT}).
+\end{itemize}
+Our objective is to learn a graph representation $f_\theta(\mathcal{C})$ whose predictions remain stable across $\mathcal{T}_{ren}$, $\mathcal{T}_{ded}$, and $\mathcal{T}_{comp}$ while preserving discriminative power on held-out contracts.

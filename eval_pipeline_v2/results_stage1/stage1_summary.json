@@ -1,0 +1,268 @@
+{
+  "stage": "stage1_upgraded_slithir_slicer_20d",
+  "environment": {
+    "python": "3.14.7",
+    "slither": "0.11.6"
+  },
+  "extraction": {
+    "compiled": 200,
+    "succeeded": 197,
+    "failed": 3
+  },
+  "rq1_smartbugs_slice_preservation": {
+    "contracts": 139,
+    "independent_projects": 85,
+    "per_contract_raw_line_recall_pct": 94.66,
+    "per_contract_sliced_line_recall_pct": 93.23,
+    "per_contract_sliced_line_recall_with_header_pct": 98.26,
+    "per_project_sliced_line_recall_pct": {
+      "mean": 91.67,
+      "ci95_lo": 86.57,
+      "ci95_hi": 96.27
+    },
+    "per_project_sliced_line_recall_with_header_pct": {
+      "mean": 97.16,
+      "ci95_lo": 93.82,
+      "ci95_hi": 99.41
+    },
+    "per_project_node_reduction_pct": {
+      "mean": 15.16,
+      "ci95_lo": 11.36,
+      "ci95_hi": 18.9
+    },
+    "per_contract_node_reduction_pct": 20.47,
+    "per_category": {
+      "access_control": {
+        "contracts": 17,
+        "independent_projects": 13,
+        "per_contract_raw_line_recall_pct": 61.76,
+        "per_contract_sliced_line_recall_pct": 58.82,
+        "per_contract_sliced_line_recall_with_header_pct": 97.06,
+        "per_project_sliced_line_recall_pct": {
+          "mean": 64.1,
+          "ci95": [
+            42.31,
+            83.33
+          ]
+        },
+        "per_project_sliced_line_recall_with_header_pct": {
+          "mean": 96.15,
+          "ci95": [
+            88.46,
+            100.0
+          ]
+        },
+        "per_project_node_reduction_pct": 15.31
+      },
+      "arithmetic": {
+        "contracts": 15,
+        "independent_projects": 10,
+        "per_contract_raw_line_recall_pct": 100.0,
+        "per_contract_sliced_line_recall_pct": 100.0,
+        "per_contract_sliced_line_recall_with_header_pct": 100.0,
+        "per_project_sliced_line_recall_pct": {
+          "mean": 100.0,
+          "ci95": [
+            100.0,
+            100.0
+          ]
+        },
+        "per_project_sliced_line_recall_with_header_pct": {
+          "mean": 100.0,
+          "ci95": [
+            100.0,
+            100.0
+          ]
+        },
+        "per_project_node_reduction_pct": 11.48
+      },
+      "bad_randomness": {
+        "contracts": 8,
+        "independent_projects": 8,
+        "per_contract_raw_line_recall_pct": 94.79,
+        "per_contract_sliced_line_recall_pct": 82.29,
+        "per_contract_sliced_line_recall_with_header_pct": 82.29,
+        "per_project_sliced_line_recall_pct": {
+          "mean": 82.29,
+          "ci95": [
+            59.38,
+            100.0
+          ]
+        },
+        "per_project_sliced_line_recall_with_header_pct": {
+          "mean": 82.29,
+          "ci95": [
+            59.38,
+            100.0
+          ]
+        },
+        "per_project_node_reduction_pct": 25.46
+      },
+      "denial_of_service": {
+        "contracts": 6,
+        "independent_projects": 5,
+        "per_contract_raw_line_recall_pct": 100.0,
+        "per_contract_sliced_line_recall_pct": 100.0,
+        "per_contract_sliced_line_recall_with_header_pct": 100.0,
+        "per_project_sliced_line_recall_pct": {
+          "mean": 100.0,
+          "ci95": [
+            100.0,
+            100.0
+          ]
+        },
+        "per_project_sliced_line_recall_with_header_pct": {
+          "mean": 100.0,
+          "ci95": [
+            100.0,
+            100.0
+          ]
+        },
+        "per_project_node_reduction_pct": 4.4
+      },
+      "front_running": {
+        "contracts": 4,
+        "independent_projects": 4,
+        "per_contract_raw_line_recall_pct": 87.5,
+        "per_contract_sliced_line_recall_pct": 87.5,
+        "per_contract_sliced_line_recall_with_header_pct": 100.0,
+        "per_project_sliced_line_recall_pct": {
+          "mean": 87.5,
+          "ci95": [
+            62.5,
+            100.0
+          ]
+        },
+        "per_project_sliced_line_recall_with_header_pct": {
+          "mean": 100.0,
+          "ci95": [
+            100.0,
+            100.0
+          ]
+        },
+        "per_project_node_reduction_pct": 13.77
+      },
+      "other": {
+        "contracts": 3,
+        "independent_projects": 3,
+        "per_contract_raw_line_recall_pct": 100.0,
+        "per_contract_sliced_line_recall_pct": 100.0,
+        "per_contract_sliced_line_recall_with_header_pct": 100.0,
+        "per_project_sliced_line_recall_pct": {
+          "mean": 100.0,
+          "ci95": [
+            100.0,
+            100.0
+          ]
+        },
+        "per_project_sliced_line_recall_with_header_pct": {
+          "mean": 100.0,
+          "ci95": [
+            100.0,
+            100.0
+          ]
+        },
+        "per_project_node_reduction_pct": 27.63
+      },
+      "reentrancy": {
+        "contracts": 29,
+        "independent_projects": 10,
+        "per_contract_raw_line_recall_pct": 100.0,
+        "per_contract_sliced_line_recall_pct": 100.0,
+        "per_contract_sliced_line_recall_with_header_pct": 100.0,
+        "per_project_sliced_line_recall_pct": {
+          "mean": 100.0,
+          "ci95": [
+            100.0,
+            100.0
+          ]
+        },
+        "per_project_sliced_line_recall_with_header_pct": {
+          "mean": 100.0,
+          "ci95": [
+            100.0,
+            100.0
+          ]
+        },
+        "per_project_node_reduction_pct": 9.32
+      },
+      "short_addresses": {
+        "contracts": 1,
+        "independent_projects": 1,
+        "per_contract_raw_line_recall_pct": 100.0,
+        "per_contract_sliced_line_recall_pct": 100.0,
+        "per_contract_sliced_line_recall_with_header_pct": 100.0,
+        "per_project_sliced_line_recall_pct": {
+          "mean": 100.0,
+          "ci95": [
+            100.0,
+            100.0
+          ]
+        },
+        "per_project_sliced_line_recall_with_header_pct": {
+          "mean": 100.0,
+          "ci95": [
+            100.0,
+            100.0
+          ]
+        },
+        "per_project_node_reduction_pct": 21.05
+      },
+      "time_manipulation": {
+        "contracts": 5,
+        "independent_projects": 5,
+        "per_contract_raw_line_recall_pct": 100.0,
+        "per_contract_sliced_line_recall_pct": 90.0,
+        "per_contract_sliced_line_recall_with_header_pct": 90.0,
+        "per_project_sliced_line_recall_pct": {
+          "mean": 90.0,
+          "ci95": [
+            70.0,
+            100.0
+          ]
+        },
+        "per_project_sliced_line_recall_with_header_pct": {
+          "mean": 90.0,
+          "ci95": [
+            70.0,
+            100.0
+          ]
+        },
+        "per_project_node_reduction_pct": 6.14
+      },
+      "unchecked_low_level_calls": {
+        "contracts": 51,
+        "independent_projects": 27,
+        "per_contract_raw_line_recall_pct": 100.0,
+        "per_contract_sliced_line_recall_pct": 100.0,
+        "per_contract_sliced_line_recall_with_header_pct": 100.0,
+        "per_project_sliced_line_recall_pct": {
+          "mean": 100.0,
+          "ci95": [
+            100.0,
+            100.0
+          ]
+        },
+        "per_project_sliced_line_recall_with_header_pct": {
+          "mean": 100.0,
+          "ci95": [
+            100.0,
+            100.0
+          ]
+        },
+        "per_project_node_reduction_pct": 17.79
+      }
+    }
+  },
+  "rq2_swc_pair_sensitivity": {
+    "total_pairs": 29,
+    "security_scope_pairs": 17,
+    "security_scope_slice_changed": 16,
+    "security_scope_collapsed": [
+      "swc_SWC-124_arbitrary_location_write_simple"
+    ],
+    "non_security_pairs": 12,
+    "non_security_slice_changed": 6
+  },
+  "wall_clock_seconds": 316.92
+}

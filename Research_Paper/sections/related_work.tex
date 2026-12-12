@@ -1,0 +1,22 @@
+\section{Related Work}
+\label{sec:related_work}
+
+Smart contract security analysis spans three primary paradigms: static/symbolic analysis, deep graph representation learning, and foundation code language models.
+
+\subsection{Static Analysis, Symbolic Execution, and Fuzzing}
+Foundational auditing tools rely on formal logic or rule matching. Oyente~\cite{luu2016making} and Mythril pioneered symbolic execution on EVM bytecode to identify reentrancy and transaction ordering flaws. Securify~\cite{tsankov2018securify} extracts semantic dependency graphs and evaluates Datalog compliance rules. Slither~\cite{feist2019slither} introduced SlithIR, converting Solidity ASTs into Static Single Assignment (SSA) form to trace dataflow, while ConFuzzius~\cite{torres2021confuzzius} introduced hybrid constraint-guided greybox fuzzing.
+
+\textit{Limitations:} Static analyzers produce high false-positive rates (15\%--35\%) due to over-approximated control flow. Conversely, pure symbolic execution engines suffer from path explosion on complex loops, nested mappings, and external callbacks. Neither paradigm natively learns statistical patterns across historical vulnerability corpora.
+
+\subsection{Deep Learning and Graph Neural Networks for Smart Contracts}
+To overcome manual rule curation, researchers applied deep learning to source code sequences~\cite{feng2020codebert,guo2021graphcodebert,fu2022linevul} and Graph Neural Networks (GNNs) to Abstract Syntax Trees (ASTs) and Control Flow Graphs (CFGs)~\cite{zhuang2020smart,liu2021combining}. Zhuang et al.~\cite{zhuang2020smart} and Liu et al.~\cite{liu2021combining} trained GCNs over AST and dataflow graphs to classify vulnerabilities.
+
+\textit{Limitations:} Existing graph detectors construct graphs directly from raw AST tokens without compiler-level SSA register canonicalization. Furthermore, standard GNN message passing aggregates representations across all nodes indiscriminately, allowing non-causal dead code and opaque predicate branches to hijack attention weights.
+
+\subsection{Adversarial Code Camouflage and Defensive Ensembles}
+Adversarial attacks on code models~\cite{yefet2020adversarial,bielik2020adversarial} demonstrate that gradient-guided variable renaming and dead code readily deceive neural detectors. In blockchain security, Wu et al.~\cite{wu2024voterd} proposed \textbf{VoteRD} (IEEE TDSC 2024), an ensemble defense combining AST-GNNs, positional embeddings, and expert rules.
+
+\textit{Limitations of VoteRD:} While VoteRD resists isolated variable renaming via voting consensus, its defense fractures under \textbf{composite camouflage} ($\mathcal{T}_{ren} \circ \mathcal{T}_{ded}$). As our empirical evaluations show, when renaming is paired with opaque dead code, multiple voting branches are deceived simultaneously, causing VoteRD's Attack Success Rate to surge to 25.0\%.
+
+\subsection{Foundation Models and Code LLMs in Security Auditing}
+Recent work explores prompt-based auditing using Code LLMs such as GPT-4o, Claude 3.5 Sonnet, and DeepSeek-Coder-V2~\cite{sun2024evaluating}. While LLMs identify common syntax patterns, they rely on subword Byte-Pair Encoding (BPE). When domain variables (\texttt{balances}) are replaced with hex tokens (\texttt{\_0x00\_v}), BPE tokenizers fragment the identifier into arbitrary sub-tokens, disrupting self-attention heads. Moreover, injected opaque predicates exhaust context attention budgets, inducing hallucinations on dead code while missing true reentrancy flaws (75.0\% ASR).

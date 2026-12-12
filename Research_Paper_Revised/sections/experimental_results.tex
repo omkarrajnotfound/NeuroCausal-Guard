@@ -1,0 +1,67 @@
+\section{Empirical Results}
+\label{sec:experiments}
+
+\subsection{Part I: SmartBugs + SWC-Registry Adequacy and Slicer Diagnostics}
+From 203 candidate contracts (143 SmartBugs Curated + 60 matched SWC-Registry pair contracts), \textbf{3} failed compilation (\texttt{parity\_wallet\_bug\_1.sol} requiring \texttt{solc 0.4.9}, plus \texttt{unused\_state\_variables.sol} and \texttt{unused\_state\_variables\_fixed.sol} missing relative imports). Clustering the \textbf{200} compiled contracts by SHA-256, normalized SHA-256, SWC pair ID, and token Jaccard $J \ge 0.70$ produced \textbf{100} independent \texttt{project\_id} groups with \textbf{0} cross-fold leakage (\texttt{splits\_v2.json}), and SlithIR extraction succeeded on \textbf{197/200} contracts. Reviewing all \textbf{29} compiled SWC pairs confirmed that only \textbf{14/17} security-scope \texttt{*\_fixed.sol} files are free of secondary Slither findings, with 100\% source-dataset confounding against SmartBugs—invalidating supervised global-FPR training on SmartBugs+SWC alone.
+
+Across the \textbf{139} extracted SmartBugs Curated contracts (\textbf{85} independent projects), Table~\ref{tab:rq1_rq3} reports the initial v2 slicer baseline alongside Slither (\texttt{0.11.6}, 18 security detectors, \textbf{76.98\%} per-contract and \textbf{74.12\%} per-project recall).
+
+\begin{table*}[t]
+\centering
+\caption{SmartBugs Curated Baseline Diagnostics (139 Contracts, 85 Independent Projects; 1,000-Resample Cluster Bootstrap 95\% CIs).}
+\label{tab:rq1_rq3}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccccc}
+\toprule
+\textbf{Category} & \textbf{Contracts} & \textbf{Projects} & \textbf{Raw IR Line Rec.\ (\%)} & \textbf{Baseline Sliced Rec.\ (\%)} & \textbf{Proj.\ Sliced Rec.\ (\% [CI])} & \textbf{Proj.\ Node Red.\ (\%)} & \textbf{Proj.\ Slither Any / Matched (\%)} \\
+\midrule
+\texttt{unchecked\_low\_level\_calls} & 51 & 27 & 100.00 & 79.74 & 72.38 [56.94, 87.65] & 39.76 & 100.00 / 100.00 \\
+\texttt{reentrancy} & 29 & 10 & 100.00 & 100.00 & 100.00 [100.00, 100.00] & 25.37 & 100.00 / 100.00 \\
+\texttt{access\_control} & 17 & 13 & 61.76 & 38.24 & 37.18 [14.10, 60.26] & 40.88 & 61.54 / 46.15 \\
+\texttt{arithmetic} & 15 & 10 & 100.00 & 100.00 & 100.00 [100.00, 100.00] & 19.55 & 10.00 / 0.00 \\
+\texttt{bad\_randomness} & 8 & 8 & 94.79 & 69.79 & 69.79 [42.71, 96.88] & 41.53 & 75.00 / 50.00 \\
+\texttt{denial\_of\_service} & 6 & 5 & 100.00 & 100.00 & 100.00 [100.00, 100.00] & 11.54 & 40.00 / -- \\
+\texttt{time\_manipulation} & 5 & 5 & 100.00 & 90.00 & 90.00 [70.00, 100.00] & 17.82 & 100.00 / 100.00 \\
+\texttt{front\_running} & 4 & 4 & 87.50 & 62.50 & 62.50 [25.00, 100.00] & 38.91 & 50.00 / -- \\
+\texttt{other} & 3 & 3 & 100.00 & 66.67 & 66.67 [0.00, 100.00] & 64.11 & 100.00 / -- \\
+\texttt{short\_addresses} & 1 & 1 & 100.00 & 100.00 & 100.00 [100.00, 100.00] & 52.63 & 0.00 / -- \\
+\midrule
+\textbf{Overall (Baseline Slicer)} & \textbf{139} & \textbf{85} & \textbf{94.66} & \textbf{81.12} & \textbf{75.39 [67.06, 83.33]} & \textbf{34.13} & \textbf{74.12} / -- \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}
+
+Applying our Stage 1 slicer upgrades (\texttt{run\_v2\_stage1\_upgrade.py}; \texttt{stage1\_summary.json}) directly resolves the observed pruning bottlenecks:
+\begin{itemize}
+    \item \textbf{Vulnerable-Line Recall:} Overall strict IR sliced line recall rises from \textbf{81.12\%} to \textbf{93.23\%} (\textbf{98.26\%} when including function/contract declaration headers). Notably, \texttt{unchecked\_low\_level\_calls} increases from \textbf{79.74\%} to \textbf{100.0\%}, and \texttt{access\_control} increases from \textbf{38.24\%} to \textbf{58.82\%} strict IR (\textbf{97.06\%} with declaration headers).
+    \item \textbf{SWC Patch-Pair Separation (RQ2):} Across the 17 security-scope SWC Registry pairs, structural slice separation improves from \textbf{11/17} to \textbf{16/17} pairs.
+\end{itemize}
+
+\subsection{Part II: Zero-Leakage DAppSCAN Evaluation and Verified Mutations}
+To evaluate supervised detection and adversarial robustness without source confounding, we built a 5-fold project-level benchmark from \textbf{DAppSCAN}~\cite{zheng2024dappscan} (\texttt{dappscan\_splits.json}): after excluding \textbf{49} \texttt{UNLICENSED} files, \textbf{480} compile failures, and \textbf{147} missing-\texttt{solc} files, \textbf{262} binary contracts across \textbf{159} independent projects were partitioned into 5 zero-leakage folds. SlithIR extraction succeeded on \textbf{261/262} contracts across \textbf{158} projects (\textbf{142} security-SWC vulnerable, \textbf{119} informational-only audited; 1 path-encoding failure on \texttt{ISendToken.sol}). Using \texttt{solc} and Foundry (\texttt{forge 1.10.1}), \textbf{106/261} $\mathcal{T}_{ren}$ variants compiled, \textbf{81} passed strict CBOR-stripped runtime-bytecode equivalence and SlithIR extraction, and \textbf{251/261} $\mathcal{T}_{ded}$ variants compiled and passed SlithIR extraction (\texttt{dappscan\_mutants\_stats.json}).
+
+\begin{table*}[t]
+\centering
+\caption{5-Fold Cross-Project DAppSCAN Evaluation (261 Contracts, 158 Projects; Neural Models Averaged Over Seeds 42, 43, 44; Foundry/Compiler-Verified $\mathcal{T}_{ren}$ and $\mathcal{T}_{ded}$ Robustness).}
+\label{tab:dappscan_main}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccccc}
+\toprule
+\textbf{Model} & \textbf{Macro-F1 (\%)} & \textbf{Bal.\ Acc.\ (\%)} & \textbf{FPR (\%)} & \textbf{ROC-AUC} & \textbf{PR-AUC} & \textbf{$\mathcal{T}_{ren}$ ASR (\%)} & \textbf{$\mathcal{T}_{ded}$ ASR (\%)} \\
+\midrule
+\texttt{Slither\_Static} (18 det.) & \textbf{60.25} & \textbf{60.26} & \textbf{42.86} & \textbf{0.6026} & \textbf{0.6038} & -- & -- \\
+\texttt{TFIDF\_LogReg} & 54.53 & 54.81 & 57.98 & 0.5417 & 0.5529 & 0.00 ($n{=}30$) & 1.06 ($n{=}94$) \\
+\texttt{Unsliced\_MH\_RGAT} (BCE) & 53.49 $\pm$ 2.10 & 54.44 $\pm$ 1.49 & 50.98 $\pm$ 13.10 & 0.56 $\pm$ 0.02 & 0.59 $\pm$ 0.03 & 0.00 $\pm$ 0.00 & 1.90 $\pm$ 1.27 \\
+\texttt{Sliced\_MH\_RGAT\_BCE} & 54.86 $\pm$ 1.20 & 55.05 $\pm$ 1.15 & 50.70 $\pm$ 6.34 & 0.56 $\pm$ 0.02 & 0.60 $\pm$ 0.02 & 0.00 $\pm$ 0.00 & \textbf{0.79 $\pm$ 1.12} \\
+\texttt{NeuroCausal\_Guard\_SupCon} & 53.05 $\pm$ 2.44 & 53.46 $\pm$ 2.18 & 52.94 $\pm$ 8.76 & 0.54 $\pm$ 0.04 & 0.58 $\pm$ 0.04 & 0.00 $\pm$ 0.00 & 1.09 $\pm$ 0.92 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}
+
+Table~\ref{tab:dappscan_main} (\texttt{dappscan\_experiment\_results.json}) reveals two clear empirical findings:
+\begin{enumerate}
+    \item \textbf{Causal Slicing \& SupCon Improve Representation Invariance:} All graph models achieve \textbf{0.0\%} $\mathcal{T}_{ren}$ ASR (embedding cosine similarity $0.9999$--$1.0000$). Under dead-code insertion ($\mathcal{T}_{ded}$), embedding cosine similarity increases monotonically from \texttt{Unsliced\_MH\_RGAT} ($0.9314$--$0.9612$) to \texttt{Sliced\_MH\_RGAT\_BCE} ($0.9643$--$0.9755$) to \texttt{NeuroCausal\_Guard\_SupCon} ($0.9856$--$0.9905$), with low label-flip ASR (\textbf{0.79\%} for Sliced BCE; \textbf{1.09\%} for SupCon).
+    \item \textbf{No Cross-Project Classification Advantage Over Static/Lexical Baselines:} On held-out DAppSCAN projects, \texttt{Slither\_Static} achieves the highest Macro-F1 (\textbf{60.25\%}; $\text{TN}=68, \text{FP}=51, \text{FN}=52, \text{TP}=90$) and lowest FPR (\textbf{42.86\%}). McNemar's tests at seed 42 confirm that \texttt{NeuroCausal\_Guard\_SupCon} does not differ significantly from \texttt{Unsliced\_MH\_RGAT} ($p=0.380$), \texttt{TFIDF\_LogReg} ($p=0.714$), or \texttt{Slither\_Static} ($p=0.0527$).
+\end{enumerate}

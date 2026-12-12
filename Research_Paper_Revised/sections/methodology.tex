@@ -1,0 +1,33 @@
+\section{Methodology}
+\label{sec:methodology}
+
+\subsection{Conceptual Intervention Model}
+Following Pearl's $do(\cdot)$ formalism~\cite{pearl2009causality} and causal representation learning~\cite{scholkopf2021toward}, security remediations (such as adding an authorization guard, enforcing Checks-Effects-Interactions, or introducing a reentrancy mutex) can be framed conceptually as structural interventions that sever or alter source-to-sink dependency paths. In this study, we test this premise empirically on real compiler SlithIR rather than relying on synthetic toy SCMs or unverified counterfactual losses.
+
+\subsection{Conditional Representation Invariance}
+\begin{definition}[\textbf{Causal Slice and Equivalence Class}]
+Let $\mathcal{G}_{\mathcal{C}}$ be the multi-relational Code Property Graph derived from normalized SSA SlithIR $\text{IR}(\mathcal{C})$, and let $\mathcal{S}_{src}, \mathcal{S}_{snk}$ be designated Security Sources and Sinks. The \textbf{Causal Slice} is:
+\begin{equation}
+\text{CS}(\mathcal{C}) = \text{Fwd}(\mathcal{G}_{\mathcal{C}}, \mathcal{S}_{src}) \cap \text{Bwd}(\mathcal{G}_{\mathcal{C}}, \mathcal{S}_{snk})
+\end{equation}
+Two contracts $\mathcal{C}_1, \mathcal{C}_2$ are slice-equivalent ($\mathcal{C}_1 \sim_{\text{causal}} \mathcal{C}_2$) if $\text{CS}(\mathcal{C}_1) \cong \text{CS}(\mathcal{C}_2)$.
+\end{definition}
+
+\begin{theorem}[\textbf{Conditional Invariance under Idealized Slicing}]
+\label{thm:conditional_invariance}
+Assume (A1) $\text{IR}(\cdot)$ performs compiler-level SSA lowering invariant to identifier renaming ($\text{IR}(\mathcal{T}_{ren}(\mathcal{C})) = \text{IR}(\mathcal{C})$), (A2) $\mathcal{T}_{ded}$ introduces only nodes $\mathcal{V}_{dummy}$ with no directed path to any sink $t \in \mathcal{S}_{snk}$ ($\mathcal{V}_{dummy} \cap \text{Bwd}(\mathcal{G}_{\mathcal{C}}, \mathcal{S}_{snk}) = \emptyset$), and (A3) a downstream deterministic graph encoder $f_\theta$ is permutation-invariant over isomorphic graphs. Then $\| f_{\theta}(\text{CS}(\mathcal{C})) - f_{\theta}(\text{CS}(\mathcal{C}')) \|_2 = 0$.
+\end{theorem}
+
+\begin{IEEEproof}
+Under (A1), identifier renaming preserves SSA IR opcodes and dependency edges. Under (A2), backward reachability from $\mathcal{S}_{snk}$ excludes $\mathcal{V}_{dummy}$, preserving graph isomorphism $\text{CS}(\mathcal{C}') \cong \text{CS}(\mathcal{C})$. Under (A3), evaluating $f_\theta$ on isomorphic slices yields identical embeddings.
+\end{IEEEproof}
+
+\textbf{Scope Limitation:} Theorem~\ref{thm:conditional_invariance} is strictly conditional on (A1)--(A3) and does not imply general Lipschitz robustness under arbitrary graph perturbations, nor does it guarantee that $\text{CS}(\mathcal{C})$ retains all security-relevant lines if $\mathcal{S}_{src}$ or $\mathcal{S}_{snk}$ are incomplete. Measuring that line retention empirically is the goal of Section~\ref{sec:experiments}.
+
+\subsection{Multi-Head RGAT and Supervised Contrastive Encoder}
+To evaluate whether causal slicing improves downstream vulnerability detection and syntactic robustness, we encode $\mathcal{G}_{\text{T-CPG}} = (\mathcal{V}, \mathcal{E}, \mathcal{R})$ with $\mathcal{R} = \{ \text{CFG}, \text{DFG}, \text{STORAGE\_DEP} \}$ and 20-dimensional semantic node features via a two-layer, 4-head Relational Graph Attention Network (MH-RGAT, hidden dimension $d=32$)~\cite{schlichtkrull2018modeling,velickovic2018graph} with gated attention pooling and L2-normalized projection. We compare three neural configurations trained over identical project-level splits:
+\begin{enumerate}
+    \item \textbf{Unsliced MH-RGAT:} Trained with binary cross-entropy (BCE) on the full SlithIR CPG without causal slicing.
+    \item \textbf{Sliced MH-RGAT (BCE):} Trained with BCE on the upgraded causal slice $\text{CS}(\mathcal{C})$.
+    \item \textbf{NeuroCausal-Guard (SupCon):} Trained jointly with BCE and Supervised Contrastive Loss~\cite{khosla2020supervised,oord2018representation}, where positive pairs are formed strictly from same-class training contracts and compiler/bytecode-verified $\mathcal{T}_{ren}$ semantic twins—eliminating the unverified random edge-dropping augmentation flagged in our earlier audit (\texttt{eval\_pipeline/RESULTS\_AUDIT.md}).
+\end{enumerate}

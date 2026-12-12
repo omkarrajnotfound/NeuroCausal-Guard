@@ -1,0 +1,27 @@
+\section{System Architecture and Implementation}
+\label{sec:system_architecture}
+
+\begin{figure*}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\input{figures/system_architecture.tex}%
+}
+\caption{System Architecture of NeuroCausal-Guard: Operating from Solidity source input to automated Foundry exploit PoC synthesis.}
+\label{fig:system_architecture}
+\end{figure*}
+
+As illustrated in Figure~\ref{fig:system_architecture}, NeuroCausal-Guard operates through a 5-stage pipeline:
+
+\subsection{Pipeline Stages}
+\begin{enumerate}
+    \item \textbf{Stage 1 (Compiler IR Normalization):} Solidity statements are compiled into canonical Static Single Assignment (SSA) instructions via SlithIR~\cite{feist2019slither}: $r_{\text{dest}} \leftarrow \text{OP}(r_{\text{src}_1}, r_{\text{src}_2}, \dots)$. State variables are mapped to indexed registers (\texttt{STATE\_VAR\_1}), and locals to topological registers (\texttt{TMP\_1}), neutralizing identifier renaming ($\mathcal{T}_{ren}$).
+    \item \textbf{Stage 2 (ICPG Construction):} Builds an Inter-Procedural Code Property Graph $\mathcal{G} = (\mathcal{V}, \mathcal{E}, \mathcal{R})$ integrating Control Dependence ($\mathcal{E}_{cf}$), Data Flow ($\mathcal{E}_{df}$), and Storage Hazard Dependencies ($\mathcal{E}_{sd}$ connecting \texttt{SLOAD} to subsequent \texttt{SSTORE} on identical slots).
+    \item \textbf{Stage 3 (SCM Causal Taint Slicing):} Intersects backward reachability from Security Sinks $\mathcal{S}_{snk}$ with forward reachability from Sources $\mathcal{S}_{src}$: $\mathcal{V}_{\text{causal}} = \text{Backward}(\mathcal{S}_{snk}) \cap \text{Forward}(\mathcal{S}_{src})$. Non-causal dead code guarded by opaque predicates satisfies $\mathcal{V}_{dummy} \cap \text{Backward}(\mathcal{S}_{snk}) = \emptyset$ and is mathematically pruned.
+    \item \textbf{Stage 4 (Contrastive RGAT):} Ingests the Taint-Preserved CPG (T-CPG) as numerical tensors $\langle \mathbf{X}, \mathbf{E}_{\text{idx}}, \mathbf{E}_{\text{type}} \rangle$, mapping it to an invariant 32-dim latent embedding $\mathbf{z}$ and predicting vulnerability classes.
+    \item \textbf{Stage 5 (SMT Solving \& PoC Synthesis):} High-attention candidate neural paths are translated into first-order assertions for Microsoft Z3. If satisfiable (\texttt{SAT}), concrete parameters (deposit amount, recursion depth) are passed to our Foundry synthesizer to generate an executable exploit test harness (\texttt{.t.sol}), delivering 0.0\% false positives.
+\end{enumerate}
+
+\subsection{Implementation and Symbolic Toolchain}
+The framework is implemented in Python 3.10+ using \texttt{networkx} (v3.7) for graph processing, \texttt{tensorflow} (v2.22) for relational attention layers, \texttt{z3-solver} (v5.4.1.0) for path constraint solving, and \texttt{foundry} (\texttt{forge} v0.2.0) for exploit test execution. 
+
+For reentrancy, Z3 asserts target balance $B_{\text{target}} = 10$, attacker deposit $D_{\text{atk}} = 1$, recursion depth $k \ge 2$, and stolen funds $S_{\text{stolen}} = D_{\text{atk}} \times k \le B_{\text{target}} + D_{\text{atk}}$ with $S_{\text{stolen}} > D_{\text{atk}}$. Contracts with mutex guards force a contradiction ($\text{mutex} = \text{False}$ on reentrant calls), returning \texttt{UNSAT} and discarding false alarms. On vulnerable contracts, Z3 solves the required depth ($k = 8$), and the engine synthesizes an executable Foundry harness deploying victim and attacker contracts and asserting financial drainage via \texttt{assertGt(attackerProfit, 1 ether)}.

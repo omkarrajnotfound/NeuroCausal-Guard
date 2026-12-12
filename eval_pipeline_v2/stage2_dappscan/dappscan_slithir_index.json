@@ -1,0 +1,12 @@
+{
+  "succeeded": 261,
+  "failed": 1,
+  "wall_clock_seconds": 422.18,
+  "failures": [
+    {
+      "contract_id": "dappscan_0057",
+      "rel_path": "DAppSCAN-source/contracts/Coinfabrik-Security Audit \u2013 Send (SDT) Token Sale ICO Smart Contract/sdt-contracts-master/contracts/ISendToken.sol",
+      "error": "Invalid compilation: \nUnknown file: d:\\bc research paper\\external_benchmarks\\DAppSCAN\\DAppSCAN-source\\contracts\\Coinfabrik-Security Audit \u05a0Send (SDT) Token Sale ICO Smart Contract\\sdt-contracts-master\\contracts\\ISendToken.sol\n  - Verify the path exists (e.g. `ls d:\\bc research paper\\external_benchmarks\\DAppSCAN\\DAppSCAN-source\\contracts\\Coinfabrik-Security Audit \u05a0Send (SDT) Token Sale ICO Smart Contract\\sdt-contracts-master\\contracts\\ISendToken.sol`)."
+    }
+  ]
+}

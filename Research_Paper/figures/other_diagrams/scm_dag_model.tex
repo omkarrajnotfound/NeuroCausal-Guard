@@ -1,0 +1,83 @@
+% TikZ Diagram: EVM Structural Causal Model (SCM) and Causal Intervention do(X = x)
+\begin{tikzpicture}[
+    node distance=1.0cm and 1.2cm,
+    font=\sffamily\footnotesize,
+    >=Stealth,
+    exogenous/.style={
+        rectangle,
+        draw=orange!80!black,
+        very thick,
+        fill=orange!15,
+        rounded corners=3pt,
+        inner sep=4pt,
+        align=center
+    },
+    endogenous/.style={
+        circle,
+        draw=blue!80!black,
+        thick,
+        fill=blue!10,
+        inner sep=3pt,
+        align=center
+    },
+    intervened/.style={
+        circle,
+        draw=red!80!black,
+        very thick,
+        fill=red!15,
+        inner sep=3pt,
+        align=center
+    },
+    outcome/.style={
+        double,
+        circle,
+        draw=purple!80!black,
+        very thick,
+        fill=purple!15,
+        inner sep=3pt,
+        align=center
+    },
+    arrow/.style={
+        ->,
+        thick,
+        draw=black!75
+    },
+    cutarrow/.style={
+        ->,
+        thick,
+        dashed,
+        draw=gray!50
+    }
+]
+
+% Exogenous inputs
+\node[exogenous] (u_caller) {$U_{\text{caller}}$\\\tiny\texttt{msg.sender}};
+\node[exogenous, right=1.2cm of u_caller] (u_val) {$U_{\text{val}}$\\\tiny\texttt{msg.value}};
+\node[exogenous, right=1.2cm of u_val] (u_oracle) {$U_{\text{oracle}}$\\\tiny\texttt{reserves}};
+
+% Endogenous state variables
+\node[endogenous, below=1.0cm of u_caller] (v_auth) {$V_{\text{auth}}$\\\tiny Auth Guard};
+\node[intervened, below=1.0cm of u_val] (v_lock) {$V_{\text{lock}}$\\\tiny $do(\text{Mutex})$};
+\node[endogenous, below=1.0cm of u_oracle] (v_price) {$V_{\text{price}}$\\\tiny Spot Price};
+
+% Security sink / outcome
+\node[endogenous, below=1.0cm of v_auth] (v_store) {$V_{\text{store}}$\\\tiny\texttt{balances}};
+\node[outcome, below=1.0cm of v_lock] (v_sink) {$Y$\\\tiny Asset Drain};
+
+% Edges
+\draw[arrow] (u_caller) -- (v_auth);
+\draw[arrow] (u_val) -- (v_store);
+\draw[arrow] (u_oracle) -- (v_price);
+
+\draw[arrow] (v_auth) -- (v_sink);
+\draw[arrow] (v_price) -- (v_sink);
+\draw[arrow] (v_store) -- (v_sink);
+
+% Intervened node cut edge
+\draw[cutarrow] (u_val) -- node[left, font=\tiny, text=red!80!black] {Cut $\mathbf{PA}_{lock}$} (v_lock);
+\draw[arrow, very thick, draw=red!80!black] (v_lock) -- node[right, font=\tiny] {Enforces Invariant} (v_sink);
+
+% Submodel annotation
+\node[draw=red!70!black, thick, dashed, rounded corners=4pt, fit=(v_lock), inner sep=5pt, label=above:\textcolor{red!80!black}{\textbf{Sub-model }$\mathcal{M}_{do(V_{lock}=1)}$}] (lockbox) {};
+
+\end{tikzpicture}

@@ -1,0 +1,11 @@
+\section{Threats to Validity and Limitations}
+\label{sec:discussion}
+
+\subsection{Benchmark Label Granularity and Negative-Control Assumptions}
+On SmartBugs + SWC Registry, only 14 clean security-scope negatives exist, precluding supervised FPR evaluation. On DAppSCAN, using informational-only audited contracts as negatives provides 119 real-world controls without source-dataset confounding, yet audit reports are not formal proofs of bug absence: undetected vulnerabilities may still exist in informational-only files, contributing to label noise and high baseline FPRs across both Slither (42.86\%) and neural models (50.70\%--52.94\%).
+
+\subsection{Why Multi-Head RGAT + SupCon Did Not Outperform Slither}
+Although causal slicing and SupCon achieved near-perfect syntactic invariance ($\mathcal{T}_{ren}$ ASR 0.0\%, $\mathcal{T}_{ded}$ cosine similarity up to $0.9905$), neither Sliced MH-RGAT (54.86\% Macro-F1) nor NeuroCausal-Guard SupCon (53.05\% Macro-F1) beat Slither (60.25\%, McNemar $p=0.0527$) on DAppSCAN. We attribute this to three factors: (1) real-world DAppSCAN vulnerabilities span multi-contract DeFi logic and business-logic flaws beyond single-file SlithIR taint patterns, (2) 261 contracts (158 projects) remain modest for training a 4-head RGAT from scratch across 12 epochs without pretraining, and (3) aggressive SupCon alignment across heterogeneous SWC classes can compress class-discriminative variance relative to BCE alone.
+
+\subsection{Mutation Verification Scope and Excluded Claims}
+Of 261 parent contracts, 81 $\mathcal{T}_{ren}$ variants passed strict CBOR-stripped runtime bytecode equivalence (others failed compilation due to inherited/library identifier collisions), while $\mathcal{T}_{ded}$ variants were compile-verified (251/261) rather than fuzzed with contract-specific deployment harnesses. Finally, exploit PoC synthesis, LLM comparisons, mainnet fork replays, and general Lipschitz bounds remain outside the verified scope of this study.

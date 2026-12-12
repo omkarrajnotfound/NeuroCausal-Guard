@@ -1,0 +1,402 @@
+[
+  {
+    "pair_id": "swc_SWC-100_visibility_not_set",
+    "project_id": "proj_v2_088",
+    "target_swc": "SWC-100",
+    "in_security_scope": true,
+    "vuln_path": "extracted_swc/SWC-100/visibility_not_set.sol",
+    "fixed_path": "extracted_swc/SWC-100/visibility_not_set_fixed.sol",
+    "vuln_slither_checks": [
+      "arbitrary-send-eth"
+    ],
+    "fixed_slither_checks": [
+      "arbitrary-send-eth"
+    ],
+    "fixed_has_secondary_slither_findings": true,
+    "recommended_negative_label": "patched_for_SWC-100_only"
+  },
+  {
+    "pair_id": "swc_SWC-101_integer_overflow_mapping_sym_1",
+    "project_id": "proj_v2_018",
+    "target_swc": "SWC-101",
+    "in_security_scope": true,
+    "vuln_path": "extracted_swc/SWC-101/integer_overflow_mapping_sym_1.sol",
+    "fixed_path": "extracted_swc/SWC-101/integer_overflow_mapping_sym_1_fixed.sol",
+    "vuln_slither_checks": [],
+    "fixed_slither_checks": [],
+    "fixed_has_secondary_slither_findings": false,
+    "recommended_negative_label": "patched_for_SWC-101_only"
+  },
+  {
+    "pair_id": "swc_SWC-101_integer_overflow_minimal",
+    "project_id": "proj_v2_017",
+    "target_swc": "SWC-101",
+    "in_security_scope": true,
+    "vuln_path": "extracted_swc/SWC-101/integer_overflow_minimal.sol",
+    "fixed_path": "extracted_swc/SWC-101/integer_overflow_minimal_fixed.sol",
+    "vuln_slither_checks": [],
+    "fixed_slither_checks": [],
+    "fixed_has_secondary_slither_findings": false,
+    "recommended_negative_label": "patched_for_SWC-101_only"
+  },
+  {
+    "pair_id": "swc_SWC-101_integer_overflow_mul",
+    "project_id": "proj_v2_017",
+    "target_swc": "SWC-101",
+    "in_security_scope": true,
+    "vuln_path": "extracted_swc/SWC-101/integer_overflow_mul.sol",
+    "fixed_path": "extracted_swc/SWC-101/integer_overflow_mul_fixed.sol",
+    "vuln_slither_checks": [],
+    "fixed_slither_checks": [],
+    "fixed_has_secondary_slither_findings": false,
+    "recommended_negative_label": "patched_for_SWC-101_only"
+  },
+  {
+    "pair_id": "swc_SWC-101_integer_overflow_multitx_multifunc_feasible",
+    "project_id": "proj_v2_017",
+    "target_swc": "SWC-101",
+    "in_security_scope": true,
+    "vuln_path": "extracted_swc/SWC-101/integer_overflow_multitx_multifunc_feasible.sol",
+    "fixed_path": "extracted_swc/SWC-101/integer_overflow_multitx_multifunc_feasible_fixed.sol",
+    "vuln_slither_checks": [],
+    "fixed_slither_checks": [],
+    "fixed_has_secondary_slither_findings": false,
+    "recommended_negative_label": "patched_for_SWC-101_only"
+  },
+  {
+    "pair_id": "swc_SWC-101_integer_overflow_multitx_onefunc_feasible",
+    "project_id": "proj_v2_017",
+    "target_swc": "SWC-101",
+    "in_security_scope": true,
+    "vuln_path": "extracted_swc/SWC-101/integer_overflow_multitx_onefunc_feasible.sol",
+    "fixed_path": "extracted_swc/SWC-101/integer_overflow_multitx_onefunc_feasible_fixed.sol",
+    "vuln_slither_checks": [],
+    "fixed_slither_checks": [],
+    "fixed_has_secondary_slither_findings": false,
+    "recommended_negative_label": "patched_for_SWC-101_only"
+  },
+  {
+    "pair_id": "swc_SWC-101_overflow_simple_add",
+    "project_id": "proj_v2_019",
+    "target_swc": "SWC-101",
+    "in_security_scope": true,
+    "vuln_path": "extracted_swc/SWC-101/overflow_simple_add.sol",
+    "fixed_path": "extracted_swc/SWC-101/overflow_simple_add_fixed.sol",
+    "vuln_slither_checks": [],
+    "fixed_slither_checks": [],
+    "fixed_has_secondary_slither_findings": false,
+    "recommended_negative_label": "patched_for_SWC-101_only"
+  },
+  {
+    "pair_id": "swc_SWC-103_floating_pragma",
+    "project_id": "proj_v2_089",
+    "target_swc": "SWC-103",
+    "in_security_scope": false,
+    "vuln_path": "extracted_swc/SWC-103/floating_pragma.sol",
+    "fixed_path": "extracted_swc/SWC-103/floating_pragma_fixed.sol",
+    "vuln_slither_checks": [],
+    "fixed_slither_checks": [],
+    "fixed_has_secondary_slither_findings": false,
+    "recommended_negative_label": "patched_for_SWC-103_only"
+  },
+  {
+    "pair_id": "swc_SWC-103_semver_floating_pragma",
+    "project_id": "proj_v2_090",
+    "target_swc": "SWC-103",
+    "in_security_scope": false,
+    "vuln_path": "extracted_swc/SWC-103/semver_floating_pragma.sol",
+    "fixed_path": "extracted_swc/SWC-103/semver_floating_pragma_fixed.sol",
+    "vuln_slither_checks": [],
+    "fixed_slither_checks": [],
+    "fixed_has_secondary_slither_findings": false,
+    "recommended_negative_label": "patched_for_SWC-103_only"
+  },
+  {
+    "pair_id": "swc_SWC-107_modifier_reentrancy",
+    "project_id": "proj_v2_048",
+    "target_swc": "SWC-107",
+    "in_security_scope": true,
+    "vuln_path": "extracted_swc/SWC-107/modifier_reentrancy.sol",
+    "fixed_path": "extracted_swc/SWC-107/modifier_reentrancy_fixed.sol",
+    "vuln_slither_checks": [
+      "reentrancy-no-eth"
+    ],
+    "fixed_slither_checks": [],
+    "fixed_has_secondary_slither_findings": false,
+    "recommended_negative_label": "patched_for_SWC-107_only"
+  },
+  {
+    "pair_id": "swc_SWC-107_simple_dao",
+    "project_id": "proj_v2_053",
+    "target_swc": "SWC-107",
+    "in_security_scope": true,
+    "vuln_path": "extracted_swc/SWC-107/simple_dao.sol",
+    "fixed_path": "extracted_swc/SWC-107/simple_dao_fixed.sol",
+    "vuln_slither_checks": [
+      "reentrancy-eth"
+    ],
+    "fixed_slither_checks": [],
+    "fixed_has_secondary_slither_findings": false,
+    "recommended_negative_label": "patched_for_SWC-107_only"
+  },
+  {
+    "pair_id": "swc_SWC-109_crypto_roulette",
+    "project_id": "proj_v2_041",
+    "target_swc": "SWC-109",
+    "in_security_scope": false,
+    "vuln_path": "extracted_swc/SWC-109/crypto_roulette.sol",
+    "fixed_path": "extracted_swc/SWC-109/crypto_roulette_fixed.sol",
+    "vuln_slither_checks": [
+      "incorrect-equality",
+      "timestamp",
+      "uninitialized-storage",
+      "weak-prng"
+    ],
+    "fixed_slither_checks": [
+      "incorrect-equality",
+      "timestamp",
+      "weak-prng"
+    ],
+    "fixed_has_secondary_slither_findings": true,
+    "recommended_negative_label": "patched_for_SWC-109_only"
+  },
+  {
+    "pair_id": "swc_SWC-110_gas_model",
+    "project_id": "proj_v2_091",
+    "target_swc": "SWC-110",
+    "in_security_scope": false,
+    "vuln_path": "extracted_swc/SWC-110/gas_model.sol",
+    "fixed_path": "extracted_swc/SWC-110/gas_model_fixed.sol",
+    "vuln_slither_checks": [],
+    "fixed_slither_checks": [],
+    "fixed_has_secondary_slither_findings": false,
+    "recommended_negative_label": "patched_for_SWC-110_only"
+  },
+  {
+    "pair_id": "swc_SWC-111_deprecated_simple",
+    "project_id": "proj_v2_092",
+    "target_swc": "SWC-111",
+    "in_security_scope": false,
+    "vuln_path": "extracted_swc/SWC-111/deprecated_simple.sol",
+    "fixed_path": "extracted_swc/SWC-111/deprecated_simple_fixed.sol",
+    "vuln_slither_checks": [
+      "suicidal",
+      "unchecked-lowlevel"
+    ],
+    "fixed_slither_checks": [
+      "suicidal",
+      "unchecked-lowlevel"
+    ],
+    "fixed_has_secondary_slither_findings": true,
+    "recommended_negative_label": "patched_for_SWC-111_only"
+  },
+  {
+    "pair_id": "swc_SWC-112_proxy",
+    "project_id": "proj_v2_009",
+    "target_swc": "SWC-112",
+    "in_security_scope": true,
+    "vuln_path": "extracted_swc/SWC-112/proxy.sol",
+    "fixed_path": "extracted_swc/SWC-112/proxy_fixed.sol",
+    "vuln_slither_checks": [
+      "controlled-delegatecall"
+    ],
+    "fixed_slither_checks": [
+      "controlled-delegatecall"
+    ],
+    "fixed_has_secondary_slither_findings": true,
+    "recommended_negative_label": "patched_for_SWC-112_only"
+  },
+  {
+    "pair_id": "swc_SWC-115_mycontract",
+    "project_id": "proj_v2_006",
+    "target_swc": "SWC-115",
+    "in_security_scope": true,
+    "vuln_path": "extracted_swc/SWC-115/mycontract.sol",
+    "fixed_path": "extracted_swc/SWC-115/mycontract_fixed.sol",
+    "vuln_slither_checks": [
+      "arbitrary-send-eth",
+      "tx-origin"
+    ],
+    "fixed_slither_checks": [],
+    "fixed_has_secondary_slither_findings": false,
+    "recommended_negative_label": "patched_for_SWC-115_only"
+  },
+  {
+    "pair_id": "swc_SWC-117_transaction_malleablity",
+    "project_id": "proj_v2_093",
+    "target_swc": "SWC-117",
+    "in_security_scope": false,
+    "vuln_path": "extracted_swc/SWC-117/transaction_malleablity.sol",
+    "fixed_path": "extracted_swc/SWC-117/transaction_malleablity_fixed.sol",
+    "vuln_slither_checks": [],
+    "fixed_slither_checks": [],
+    "fixed_has_secondary_slither_findings": false,
+    "recommended_negative_label": "patched_for_SWC-117_only"
+  },
+  {
+    "pair_id": "swc_SWC-118_incorrect_constructor_name1",
+    "project_id": "proj_v2_003",
+    "target_swc": "SWC-118",
+    "in_security_scope": true,
+    "vuln_path": "extracted_swc/SWC-118/incorrect_constructor_name1.sol",
+    "fixed_path": "extracted_swc/SWC-118/incorrect_constructor_name1_fixed.sol",
+    "vuln_slither_checks": [],
+    "fixed_slither_checks": [],
+    "fixed_has_secondary_slither_findings": false,
+    "recommended_negative_label": "patched_for_SWC-118_only"
+  },
+  {
+    "pair_id": "swc_SWC-118_incorrect_constructor_name2",
+    "project_id": "proj_v2_003",
+    "target_swc": "SWC-118",
+    "in_security_scope": true,
+    "vuln_path": "extracted_swc/SWC-118/incorrect_constructor_name2.sol",
+    "fixed_path": "extracted_swc/SWC-118/incorrect_constructor_name2_fixed.sol",
+    "vuln_slither_checks": [],
+    "fixed_slither_checks": [],
+    "fixed_has_secondary_slither_findings": false,
+    "recommended_negative_label": "patched_for_SWC-118_only"
+  },
+  {
+    "pair_id": "swc_SWC-119_TokenSale",
+    "project_id": "proj_v2_094",
+    "target_swc": "SWC-119",
+    "in_security_scope": true,
+    "vuln_path": "extracted_swc/SWC-119/TokenSale.sol",
+    "fixed_path": "extracted_swc/SWC-119/TokenSale_fixed.sol",
+    "vuln_slither_checks": [
+      "shadowing-state"
+    ],
+    "fixed_slither_checks": [],
+    "fixed_has_secondary_slither_findings": false,
+    "recommended_negative_label": "patched_for_SWC-119_only"
+  },
+  {
+    "pair_id": "swc_SWC-120_guess_the_random_number",
+    "project_id": "proj_v2_026",
+    "target_swc": "SWC-120",
+    "in_security_scope": true,
+    "vuln_path": "extracted_swc/SWC-120/guess_the_random_number.sol",
+    "fixed_path": "extracted_swc/SWC-120/guess_the_random_number_fixed.sol",
+    "vuln_slither_checks": [
+      "arbitrary-send-eth",
+      "incorrect-equality",
+      "timestamp"
+    ],
+    "fixed_slither_checks": [
+      "incorrect-equality"
+    ],
+    "fixed_has_secondary_slither_findings": true,
+    "recommended_negative_label": "patched_for_SWC-120_only"
+  },
+  {
+    "pair_id": "swc_SWC-120_old_blockhash",
+    "project_id": "proj_v2_029",
+    "target_swc": "SWC-120",
+    "in_security_scope": true,
+    "vuln_path": "extracted_swc/SWC-120/old_blockhash.sol",
+    "fixed_path": "extracted_swc/SWC-120/old_blockhash_fixed.sol",
+    "vuln_slither_checks": [],
+    "fixed_slither_checks": [],
+    "fixed_has_secondary_slither_findings": false,
+    "recommended_negative_label": "patched_for_SWC-120_only"
+  },
+  {
+    "pair_id": "swc_SWC-123_requirement_simple",
+    "project_id": "proj_v2_095",
+    "target_swc": "SWC-123",
+    "in_security_scope": false,
+    "vuln_path": "extracted_swc/SWC-123/requirement_simple.sol",
+    "fixed_path": "extracted_swc/SWC-123/requirement_simple_fixed.sol",
+    "vuln_slither_checks": [],
+    "fixed_slither_checks": [],
+    "fixed_has_secondary_slither_findings": false,
+    "recommended_negative_label": "patched_for_SWC-123_only"
+  },
+  {
+    "pair_id": "swc_SWC-124_arbitrary_location_write_simple",
+    "project_id": "proj_v2_002",
+    "target_swc": "SWC-124",
+    "in_security_scope": true,
+    "vuln_path": "extracted_swc/SWC-124/arbitrary_location_write_simple.sol",
+    "fixed_path": "extracted_swc/SWC-124/arbitrary_location_write_simple_fixed.sol",
+    "vuln_slither_checks": [],
+    "fixed_slither_checks": [],
+    "fixed_has_secondary_slither_findings": false,
+    "recommended_negative_label": "patched_for_SWC-124_only"
+  },
+  {
+    "pair_id": "swc_SWC-126_relayer",
+    "project_id": "proj_v2_096",
+    "target_swc": "SWC-126",
+    "in_security_scope": false,
+    "vuln_path": "extracted_swc/SWC-126/relayer.sol",
+    "fixed_path": "extracted_swc/SWC-126/relayer_fixed.sol",
+    "vuln_slither_checks": [],
+    "fixed_slither_checks": [
+      "unchecked-lowlevel"
+    ],
+    "fixed_has_secondary_slither_findings": true,
+    "recommended_negative_label": "patched_for_SWC-126_only"
+  },
+  {
+    "pair_id": "swc_SWC-131_unused_variables",
+    "project_id": "proj_v2_098",
+    "target_swc": "SWC-131",
+    "in_security_scope": false,
+    "vuln_path": "extracted_swc/SWC-131/unused_variables.sol",
+    "fixed_path": "extracted_swc/SWC-131/unused_variables_fixed.sol",
+    "vuln_slither_checks": [],
+    "fixed_slither_checks": [],
+    "fixed_has_secondary_slither_findings": false,
+    "recommended_negative_label": "patched_for_SWC-131_only"
+  },
+  {
+    "pair_id": "swc_SWC-135_deposit_box",
+    "project_id": "proj_v2_099",
+    "target_swc": "SWC-135",
+    "in_security_scope": false,
+    "vuln_path": "extracted_swc/SWC-135/deposit_box.sol",
+    "fixed_path": "extracted_swc/SWC-135/deposit_box_fixed.sol",
+    "vuln_slither_checks": [
+      "locked-ether",
+      "uninitialized-state"
+    ],
+    "fixed_slither_checks": [
+      "locked-ether"
+    ],
+    "fixed_has_secondary_slither_findings": true,
+    "recommended_negative_label": "patched_for_SWC-135_only"
+  },
+  {
+    "pair_id": "swc_SWC-135_wallet",
+    "project_id": "proj_v2_100",
+    "target_swc": "SWC-135",
+    "in_security_scope": false,
+    "vuln_path": "extracted_swc/SWC-135/wallet.sol",
+    "fixed_path": "extracted_swc/SWC-135/wallet_fixed.sol",
+    "vuln_slither_checks": [
+      "locked-ether"
+    ],
+    "fixed_slither_checks": [],
+    "fixed_has_secondary_slither_findings": false,
+    "recommended_negative_label": "patched_for_SWC-135_only"
+  },
+  {
+    "pair_id": "swc_SWC-136_odd_even",
+    "project_id": "proj_v2_101",
+    "target_swc": "SWC-136",
+    "in_security_scope": false,
+    "vuln_path": "extracted_swc/SWC-136/odd_even.sol",
+    "fixed_path": "extracted_swc/SWC-136/odd_even_fixed.sol",
+    "vuln_slither_checks": [
+      "reentrancy-eth"
+    ],
+    "fixed_slither_checks": [
+      "reentrancy-eth",
+      "unchecked-lowlevel"
+    ],
+    "fixed_has_secondary_slither_findings": true,
+    "recommended_negative_label": "patched_for_SWC-136_only"
+  }
+]

@@ -1,0 +1,81 @@
+% TikZ Diagram: SCM-Guided Bi-directional Causal Taint Slicing and Opaque Predicate Pruning
+\begin{tikzpicture}[
+    node distance=0.9cm and 0.8cm,
+    font=\sffamily\footnotesize,
+    >=Stealth,
+    sourcenode/.style={
+        circle,
+        draw=blue!80!black,
+        very thick,
+        fill=blue!15,
+        inner sep=3pt,
+        align=center
+    },
+    sinknode/.style={
+        circle,
+        draw=red!80!black,
+        very thick,
+        fill=red!15,
+        inner sep=3pt,
+        align=center
+    },
+    causalnode/.style={
+        rectangle,
+        draw=teal!80!black,
+        thick,
+        rounded corners=2pt,
+        fill=teal!10,
+        inner sep=4pt,
+        align=center
+    },
+    dummynode/.style={
+        rectangle,
+        draw=red!60!black,
+        dashed,
+        fill=red!5,
+        inner sep=4pt,
+        align=center
+    },
+    causaledge/.style={
+        ->,
+        thick,
+        draw=teal!80!black
+    },
+    prunededge/.style={
+        ->,
+        dashed,
+        draw=gray!60
+    }
+]
+
+% Source
+\node[sourcenode] (src) {\textbf{Source}\\$\mathcal{S}_{src}$\\\tiny\texttt{msg.sender}};
+
+% Intermediate causal path
+\node[causalnode, right=1.2cm of src] (sload) {\texttt{SLOAD}\\$r_1 \leftarrow balances[r_{src}]$};
+\node[causalnode, right=1.2cm of sload] (cond) {\texttt{REQUIRE}\\$r_1 \ge amount$};
+\node[causalnode, right=1.2cm of cond] (call) {\texttt{CALL} (Sink 1)\\$recipient.call\{value\}$};
+\node[sinknode, right=1.2cm of call] (sstore) {\textbf{Sink 2}\\$\mathcal{S}_{snk}$\\\tiny\texttt{SSTORE balance}};
+
+% Injected Adversarial Dead Code (Opaque Predicate)
+\node[dummynode, below=1.2cm of sload] (jumpi) {\textbf{Opaque Predicate} ($\mathcal{T}_{ded}$)\\\tiny\texttt{if (keccak256(...) == max)}};
+\node[dummynode, right=1.0cm of jumpi] (deadmath) {\textbf{Unreachable Basic Block}\\\tiny\texttt{\_adv\_dead\_acc = 0xdeadbeef}};
+\node[dummynode, right=1.0cm of deadmath] (deadsink) {\textbf{Disconnected Dead Sink}\\\tiny\texttt{require(\_adv\_dead\_acc != 0)}};
+
+% Causal path edges
+\draw[causaledge] (src) -- node[above, font=\tiny] {DFG} (sload);
+\draw[causaledge] (sload) -- node[above, font=\tiny] {DFG} (cond);
+\draw[causaledge] (cond) -- node[above, font=\tiny] {CDG} (call);
+\draw[causaledge] (call) -- node[above, font=\tiny] {STORAGE\_DEP} (sstore);
+
+% Dummy edges
+\draw[prunededge] (src) -- node[left, font=\tiny] {Unused} (jumpi);
+\draw[prunededge] (jumpi) -- node[above, font=\tiny] {CDG} (deadmath);
+\draw[prunededge] (deadmath) -- node[above, font=\tiny] {DFG} (deadsink);
+
+% Pruning boundary callout
+\node[draw=red!70!black, thick, dotted, rounded corners=4pt, fit=(jumpi) (deadmath) (deadsink), inner sep=6pt, label=below:\textcolor{red!80!black}{\textbf{Pruned by Causal Slicer: }$\mathcal{V}_{dummy} \cap \text{Backward}(\mathcal{S}_{snk}) = \emptyset$}] (prunebox) {};
+
+\node[draw=teal!70!black, thick, rounded corners=4pt, fit=(src) (sload) (cond) (call) (sstore), inner sep=6pt, label=above:\textcolor{teal!80!black}{\textbf{Extracted Causal Core: }$\text{CS}(\mathcal{C}) \cong \text{CS}(\mathcal{C}')$ (T-CPG)}] (causalbox) {};
+
+\end{tikzpicture}

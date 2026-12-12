@@ -1,0 +1,50 @@
+\section{Problem Statement and Threat Model}
+\label{sec:problem_statement}
+
+\subsection{EVM Execution Semantics and State Transitions}
+A smart contract is a stateful program executed within the Ethereum Virtual Machine (EVM). Let $\sigma: \text{Address} \to \langle \text{nonce}, \text{balance}, \text{storageRoot}, \text{codeHash} \rangle$ represent the global Ethereum world state. A transaction $T$ transitions the world state via the deterministic transition function: $\sigma_{t+1} \leftarrow \Upsilon(\sigma_t, T)$. Internally, the EVM executes instructions over an operand stack ($\mathbf{S}$), memory buffer ($\mathbf{M}$), and persistent 256-bit key-value storage trie ($\mathbf{I}_{\text{store}}$). State writes are committed via \texttt{SSTORE}, while external message calls are dispatched via \texttt{CALL}, \texttt{DELEGATECALL}, or \texttt{STATICCALL}.
+
+\subsection{Adversarial Code Camouflage Threat Model}
+\begin{definition}[\textbf{Semantics-Preserving Transformation Ball}]
+Let $\mathbb{C}$ denote the space of executable Solidity contracts, and let $\text{Eval}(\mathcal{C}, \mathbf{u})$ evaluate contract $\mathcal{C}$ under transaction context $\mathbf{u}$. A transformation $\mathcal{T}: \mathbb{C} \to \mathbb{C}$ belongs to the Semantics-Preserving Transformation Ball of radius $k$, denoted $\mathcal{B}_k(\mathcal{C})$, if:
+\begin{equation}
+\begin{aligned}
+\forall \mathbf{u} \in \mathbf{U}, \quad & \text{Eval}(\mathcal{C}, \mathbf{u}) \equiv \text{Eval}(\mathcal{T}(\mathcal{C}), \mathbf{u}) \\
+& \wedge \; \text{TED}(\text{AST}(\mathcal{C}), \text{AST}(\mathcal{T}(\mathcal{C}))) \le k
+\end{aligned}
+\end{equation}
+where $\text{TED}$ denotes Tree Edit Distance on Abstract Syntax Trees.
+\end{definition}
+
+An adversary targeting a neural auditing pipeline $f_{\theta}: \mathbb{C} \to [0, 1]$ seeks a disguised variant $\mathcal{C}' \in \mathcal{B}_k(\mathcal{C})$ such that:
+\begin{equation}
+y(\mathcal{C}) = 1 \quad \wedge \quad \arg\max f_{\theta}(\mathcal{C}') = 0
+\end{equation}
+The adversary employs three semantics-preserving transformation classes:
+\begin{itemize}
+    \item \textbf{Identifier Renaming ($\mathcal{T}_{ren}$):} A bijective substitution $\psi: \text{var} \mapsto \texttt{\_0x}i\texttt{\_v}$ that obfuscates state variables and functions, altering tokenizer token sequences without changing EVM opcode execution.
+    \item \textbf{Opaque Predicate Dead-Code Insertion ($\mathcal{T}_{ded}$):} Injecting unreachable basic blocks guarded by conditions that evaluate to false across all runtime inputs (e.g., \texttt{if (keccak256(...) == max)}). This introduces artificial syntax nodes that siphon attention weights away from true exploit paths.
+    \item \textbf{Composite Camouflage ($\mathcal{T}_{comp}$):} The composition $\mathcal{T}_{comp} = \mathcal{T}_{ren} \circ \mathcal{T}_{ded}$, disrupting lexical tokens and syntax topology simultaneously.
+\end{itemize}
+
+\subsection{EVM Structural Causal Model (SCM)}
+To eliminate the influence of $\mathcal{T}_{ren}$ and $\mathcal{T}_{ded}$, we model contract execution as an SCM following Pearl~\cite{pearl2009causality}:
+\begin{equation}
+\mathcal{M}_{EVM} = \langle \mathbf{U}, \mathbf{V}, \mathcal{F}, P(\mathbf{U}) \rangle
+\end{equation}
+where:
+\begin{enumerate}
+    \item $\mathbf{U} = \{ u_{\text{caller}}, u_{\text{val}}, u_{\text{data}}, u_{\text{blk}}, u_{\text{oracle}} \}$ is the set of \textbf{Exogenous Variables} determined externally by the caller and blockchain environment (\texttt{msg.sender}, \texttt{msg.value}, calldata, oracle feeds).
+    \item $\mathbf{V} = \{ v_{\text{pc}}, v_{\text{stack}}, v_{\text{mem}}, v_{\text{store}}, v_{\text{call}} \}$ is the set of \textbf{Endogenous Variables} determined internally by the contract's instruction transition equations.
+    \item $\mathcal{F} = \{ f_1, f_2, \dots, f_n \}$ represents deterministic structural equations $v_i \leftarrow f_i(\mathbf{PA}_i, \mathbf{U}_i)$ governing EVM opcodes.
+    \item $P(\mathbf{U})$ is the probability distribution over external inputs.
+\end{enumerate}
+
+\subsection{Security Sources, Sinks, and Invariants}
+We partition variables into critical security sets:
+\begin{itemize}
+    \item \textbf{Security Sources ($\mathcal{S}_{src}$):} Unverified inputs: $\mathcal{S}_{src} = \{ u_{\text{caller}}, u_{\text{val}}, u_{\text{data}}, u_{\text{oracle}} \}$.
+    \item \textbf{Security Sinks ($\mathcal{S}_{snk}$):} State-modifying operations or asset transfers: \texttt{CALL}, \texttt{SSTORE}, \texttt{DELEGATECALL}, and \texttt{SELFDESTRUCT}.
+    \item \textbf{Causal Security Invariant:} A contract satisfies invariant $\Phi$ if and only if all causal paths $\pi = \langle s, \dots, t \rangle$ in $\mathcal{G}$ where $s \in \mathcal{S}_{src}$ and $t \in \mathcal{S}_{snk}$ satisfy the guard condition: $\forall \pi \in \text{Paths}(s, t), \; \mathcal{M}_{EVM} \models \text{Guard}(\pi)$.
+\end{itemize}
+The research objective is to guarantee exact representation invariance ($\| f_{\theta}(\mathcal{C}) - f_{\theta}(\mathcal{C}') \|_2 = 0$), complete evasion immunity (0.0\% ASR), and sound exploit synthesis (0.0\% FPR) for all $\mathcal{C}' \in \mathcal{B}_k(\mathcal{C})$.

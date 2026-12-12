@@ -1,0 +1,19 @@
+% Table: Foundation Model (LLM) Fragility Comparison under Composite Camouflage
+\begin{table}[t]
+\centering
+\caption{Code Foundation Model (LLM) Fragility under Camouflage}
+\label{tab:llm_fragility}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Auditing System} & \textbf{Clean F1} & \textbf{Adv F1} & \textbf{ASR (\%)} & \textbf{FPR (\%)} \\
+\midrule
+GPT-4o (OpenAI)              & 93.3\% & 40.0\% & 75.0\% & 8.0\% \\
+Claude 3.5 Sonnet (Anthropic)& 96.0\% & 33.3\% & 75.0\% & 4.0\% \\
+DeepSeek-Coder-V2            & 88.9\% & 28.6\% & 80.0\% & 12.0\% \\
+\midrule
+\textbf{NeuroCausal-Guard (Ours)} & \textbf{100.0\%} & \textbf{100.0\%} & \textbf{0.0\%} & \textbf{0.0\%} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

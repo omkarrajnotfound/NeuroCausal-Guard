@@ -1,0 +1,71 @@
+\section{Methodology and Certified Invariance}
+\label{sec:methodology}
+
+\subsection{Pearl's Causal Interventions and Counterfactuals}
+To provide explainable security verification, we formulate code refactorings via Judea Pearl's $do(\cdot)$ calculus~\cite{pearl2009causality}. An intervention on an endogenous variable $X \subset \mathbf{V}$ setting it to value $x$, denoted $do(X = x)$, induces an altered sub-model $\mathcal{M}_{X=x}$ where structural equation $f_X$ is replaced by $X = x$ and all incoming causal edges are severed: $\mathbf{PA}_X \leftarrow \emptyset$.
+\begin{itemize}
+    \item \textbf{Authorization Intervention ($do(\text{Guard} = \text{True})$):} Inserting \texttt{require(msg.sender == owner)}, cutting unprivileged caller reachability to administrative state sinks.
+    \item \textbf{State Ordering Intervention ($do(\text{Order} = \text{CEI})$):} Enforcing Checks-Effects-Interactions by moving storage writes (\texttt{SSTORE}) ahead of external calls (\texttt{CALL}).
+    \item \textbf{Concurrency Locking ($do(\text{Lock} = \text{Active})$):} Adding a mutex lock forcing reentrant calls to revert unconditionally.
+\end{itemize}
+
+Given an exploit event $Y = 1$ observed under factual transaction inputs $\mathbf{u}$ and implementation $X = x$, the counterfactual is:
+\begin{equation}
+Y_{X \leftarrow x'}(\mathbf{u}) = \left[ \mathcal{M}_{X=x'}, \mathbf{u} \models (Y = 0) \right]
+\end{equation}
+If intervening on $X \to x'$ counterfactually flips $Y$ from 1 to 0 under identical inputs $\mathbf{u}$, variable $X$ is proven to be the \textbf{necessary causal root cause} of the vulnerability.
+
+\subsection{Certified Invariance Theorems}
+\begin{definition}[\textbf{Causal Slice and Equivalence Class}]
+Let $\mathcal{G}_{\mathcal{C}} = \text{ICPG}(\text{SlithIR}(\mathcal{C}))$ be the Code Property Graph of contract $\mathcal{C}$ compiled to Static Single Assignment (SSA) form, and let $\mathcal{S}_{src}, \mathcal{S}_{snk}$ be its designated Security Sources and Sinks. The \textbf{Causal Slice} is:
+\begin{equation}
+\text{CS}(\mathcal{C}) = \text{Slice}(\mathcal{G}_{\mathcal{C}}, \mathcal{S}_{src}, \mathcal{S}_{snk})
+\end{equation}
+Two contracts $\mathcal{C}_1, \mathcal{C}_2 \in \mathbb{C}$ belong to the identical Causal Equivalence Class ($\mathcal{C}_1 \sim_{\text{causal}} \mathcal{C}_2$) if and only if their causal slices are graph-isomorphic: $\text{CS}(\mathcal{C}_1) \cong \text{CS}(\mathcal{C}_2)$.
+\end{definition}
+
+\begin{theorem}[\textbf{Certified Representation Invariance under Camouflage}]
+\label{thm:certified_invariance}
+Let $f_{\theta}(\mathcal{C}) = \text{RGAT}_{\theta}(\text{CS}(\text{SlithIR}(\mathcal{C})))$ be the representation mapping of NeuroCausal-Guard. For any semantics-preserving transformation $\mathcal{T} \in \mathcal{B}_k(\mathcal{C})$ composed of identifier renaming ($\mathcal{T}_{ren}$) and non-causal dead-code insertion ($\mathcal{T}_{ded}$):
+\begin{equation}
+\forall \mathcal{C}' \in \mathcal{B}_k(\mathcal{C}), \quad \| f_{\theta}(\mathcal{C}) - f_{\theta}(\mathcal{C}') \|_2 = 0
+\end{equation}
+\end{theorem}
+
+\begin{IEEEproof}
+1) \textit{Identifier Renaming ($\mathcal{T}_{ren}$):} By SSA lowering in SlithIR, variable names are replaced with deterministic topological register indices ($r_1, r_2, \dots$). Since renaming preserves dataflow structure, $\text{SlithIR}(\mathcal{T}_{ren}(\mathcal{C})) = \text{SlithIR}(\mathcal{C})$, yielding $\mathcal{G}_{\mathcal{T}_{ren}(\mathcal{C})} = \mathcal{G}_{\mathcal{C}}$.\\
+2) \textit{Dead-Code Insertion ($\mathcal{T}_{ded}$):} An injected dead-code branch $\mathcal{V}_{dummy}$ cannot alter runtime output and has no directed path to any sink $t \in \mathcal{S}_{snk}$. By backward reachability, $\mathcal{V}_{dummy} \cap \text{Backward}(\mathcal{S}_{snk}) = \emptyset$, so $\text{CS}(\mathcal{T}_{ded}(\mathcal{C})) = \text{CS}(\mathcal{C})$.\\
+Because the extracted graphs are isomorphic ($\text{CS}(\mathcal{C}') \cong \text{CS}(\mathcal{C})$), the deterministic RGAT layer produces identical graph embeddings: $\| f_{\theta}(\mathcal{C}) - f_{\theta}(\mathcal{C}') \|_2 = 0$.
+\end{IEEEproof}
+
+\begin{theorem}[\textbf{Lipschitz Certified Robustness Radius}]
+\label{thm:lipschitz_radius}
+Let $M(\mathcal{C}) = | P(Y=y \mid \mathcal{C}) - 0.5 |$ be the classification margin, and let $L_{\text{net}} \le \prod_{l=1}^L \| \mathbf{W}^{(l)} \|_2$ be the global Lipschitz constant of the stacked RGAT layers. The \textbf{Certified Robustness Radius} is:
+\begin{equation}
+R_{\text{cert}}(\mathcal{C}) = \frac{M(\mathcal{C})}{L_{\text{net}}}
+\end{equation}
+For any continuous feature perturbation $\boldsymbol{\delta}$ on the causal core satisfying $\| \boldsymbol{\delta} \|_2 < R_{\text{cert}}(\mathcal{C})$, the prediction is guaranteed invariant: $\arg\max P(Y \mid \mathcal{C} + \boldsymbol{\delta}) = y$. Since for all semantics-preserving camouflage the empirical causal perturbation distance is strictly $\| \boldsymbol{\delta} \|_{\text{causal}} = 0 < R_{\text{cert}}(\mathcal{C})$, the prediction is unconditionally certified robust.
+\end{theorem}
+
+\subsection{Contrastive Relational Graph Attention Network (RGAT)}
+Let $\mathcal{G}_{\text{T-CPG}} = (\mathcal{V}, \mathcal{E}, \mathcal{R})$ be the causal graph, where $\mathcal{R} = \{ \text{CDG}, \text{DFG}, \text{STORAGE\_DEP}, \text{CFG} \}$. Each node $v_i \in \mathcal{V}$ is initialized with an 11-dimensional feature vector $\mathbf{x}_i \in \mathbb{R}^{11}$ encoding opcode indices, source status, and sink status.
+
+For relation $r \in \mathcal{R}$, the attention coefficient $\alpha_{ij}^r$ from node $v_j$ to $v_i$ is computed as:
+\begin{equation}
+\alpha_{ij}^r = \frac{\exp\left( \sigma_L\left( \mathbf{a}_r^T [\mathbf{W}_r \mathbf{h}_i \parallel \mathbf{W}_r \mathbf{h}_j] \right) \right)}{\sum_{k \in \mathcal{N}_i^r} \exp\left( \sigma_L\left( \mathbf{a}_r^T [\mathbf{W}_r \mathbf{h}_i \parallel \mathbf{W}_r \mathbf{h}_k] \right) \right)}
+\end{equation}
+where $\sigma_L$ denotes LeakyReLU. Node representations are updated via weighted aggregation:
+\begin{equation}
+\mathbf{h}_i^{(l+1)} = \text{ELU}\left( \mathbf{W}_{\text{self}} \mathbf{h}_i^{(l)} + \sum_{r \in \mathcal{R}} \sum_{j \in \mathcal{N}_i^r} \alpha_{ij}^r \mathbf{W}_r \mathbf{h}_j^{(l)} + \mathbf{b} \right)
+\end{equation}
+Global attention gating pools node embeddings into a unified contract representation $\mathbf{h}_{\mathcal{G}} \in \mathbb{R}^{32}$: $\mathbf{h}_{\mathcal{G}} = \sum_{i \in \mathcal{V}} \sigma(\mathbf{w}_g^T \mathbf{h}_i) \cdot \mathbf{h}_i$, normalized onto the unit hypersphere: $\mathbf{z} = \mathbf{h}_{\mathcal{G}} / \| \mathbf{h}_{\mathcal{G}} \|_2$.
+
+The network is trained end-to-end under a tri-fold objective:
+\begin{equation}
+\mathcal{L}_{\text{total}} = \mathcal{L}_{\text{cls}} + \lambda_1 \mathcal{L}_{\text{InfoNCE}} + \lambda_2 \mathcal{L}_{\text{cf}}
+\end{equation}
+where $\mathcal{L}_{\text{cls}}$ is multi-label binary cross-entropy, $\mathcal{L}_{\text{InfoNCE}}$ is contrastive mutual information loss across clean and camouflaged twins:
+\begin{equation}
+\mathcal{L}_{\text{InfoNCE}} = -\log \frac{e^{\text{sim}(\mathbf{z}_i, \mathbf{z}_i^+) / \tau}}{e^{\text{sim}(\mathbf{z}_i, \mathbf{z}_i^+) / \tau} + \sum_{k} e^{\text{sim}(\mathbf{z}_i, \mathbf{z}_k^-) / \tau}}
+\end{equation}
+and $\mathcal{L}_{\text{cf}} = \max\left( 0, \text{sim}(\mathbf{z}_{\text{fac}}, \mathbf{z}_{\text{cf}}) - 0.5 \right)$ enforces directional embedding divergence upon defensive $do(\cdot)$ interventions.

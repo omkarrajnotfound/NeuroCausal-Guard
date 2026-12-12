@@ -1,0 +1,31 @@
+% Table: Adversarial Robustness Comparison Across Attack Regimes
+\begin{table*}[t]
+\centering
+\caption{Adversarial Robustness Comparison Across Attack Regimes (AST-GNN vs. VoteRD vs. NeuroCausal-Guard)}
+\label{tab:adversarial_robustness}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llccccc}
+\toprule
+\textbf{Model Architecture} & \textbf{Attack Regime} & \textbf{Precision (\%)} & \textbf{Recall (\%)} & \textbf{F1-Score (\%)} & \textbf{ASR (\%)} & \textbf{FPR (\%)} \\
+\midrule
+\multirow{4}{*}{\textbf{AST-GNN}} 
+& Clean (Baseline)               & 100.0 & 100.0 & 100.0 & 0.0  & 0.0 \\
+& Identifier Renaming ($\mathcal{T}_{ren}$)   & 100.0 & 75.0  & 85.7  & 25.0 & 0.0 \\
+& Dead-Code Insertion ($\mathcal{T}_{ded}$)   & 100.0 & 50.0  & 66.7  & 50.0 & 0.0 \\
+& Composite Camouflage ($\mathcal{T}_{comp}$) & 100.0 & 50.0  & 66.7  & 50.0 & 0.0 \\
+\midrule
+\multirow{4}{*}{\textbf{VoteRD (IEEE TDSC)}} 
+& Clean (Baseline)               & 100.0 & 100.0 & 100.0 & 0.0  & 0.0 \\
+& Identifier Renaming ($\mathcal{T}_{ren}$)   & 100.0 & 100.0 & 100.0 & 0.0  & 0.0 \\
+& Dead-Code Insertion ($\mathcal{T}_{ded}$)   & 100.0 & 75.0  & 85.7  & 25.0 & 0.0 \\
+& Composite Camouflage ($\mathcal{T}_{comp}$) & 100.0 & 75.0  & 85.7  & 25.0 & 0.0 \\
+\midrule
+\multirow{4}{*}{\textbf{NeuroCausal-Guard (Ours)}} 
+& Clean (Baseline)               & \textbf{100.0} & \textbf{100.0} & \textbf{100.0} & \textbf{0.0} & \textbf{0.0} \\
+& Identifier Renaming ($\mathcal{T}_{ren}$)   & \textbf{100.0} & \textbf{100.0} & \textbf{100.0} & \textbf{0.0} & \textbf{0.0} \\
+& Dead-Code Insertion ($\mathcal{T}_{ded}$)   & \textbf{100.0} & \textbf{100.0} & \textbf{100.0} & \textbf{0.0} & \textbf{0.0} \\
+& Composite Camouflage ($\mathcal{T}_{comp}$) & \textbf{100.0} & \textbf{100.0} & \textbf{100.0} & \textbf{0.0} & \textbf{0.0} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

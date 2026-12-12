@@ -1,0 +1,1117 @@
+[
+  {
+    "a": "dataset/access_control/incorrect_constructor_name1.sol",
+    "b": "dataset/access_control/mycontract.sol",
+    "jaccard": 0.55
+  },
+  {
+    "a": "dataset/access_control/incorrect_constructor_name1.sol",
+    "b": "dataset/access_control/phishable.sol",
+    "jaccard": 0.55
+  },
+  {
+    "a": "dataset/access_control/incorrect_constructor_name1.sol",
+    "b": "dataset/access_control/unprotected0.sol",
+    "jaccard": 0.6667
+  },
+  {
+    "a": "dataset/access_control/incorrect_constructor_name1.sol",
+    "b": "dataset/unchecked_low_level_calls/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol",
+    "jaccard": 0.6087
+  },
+  {
+    "a": "dataset/access_control/incorrect_constructor_name1.sol",
+    "b": "dataset/unchecked_low_level_calls/0xb37f18af15bafb869a065b61fc83cfc44ed9cc27.sol",
+    "jaccard": 0.6364
+  },
+  {
+    "a": "dataset/access_control/incorrect_constructor_name1.sol",
+    "b": "dataset/unchecked_low_level_calls/0xf29ebe930a539a60279ace72c707cba851a57707.sol",
+    "jaccard": 0.6316
+  },
+  {
+    "a": "dataset/access_control/incorrect_constructor_name1.sol",
+    "b": "extracted_swc/SWC-100/visibility_not_set.sol",
+    "jaccard": 0.5833
+  },
+  {
+    "a": "dataset/access_control/incorrect_constructor_name1.sol",
+    "b": "extracted_swc/SWC-100/visibility_not_set_fixed.sol",
+    "jaccard": 0.5946
+  },
+  {
+    "a": "dataset/access_control/incorrect_constructor_name2.sol",
+    "b": "dataset/access_control/mycontract.sol",
+    "jaccard": 0.55
+  },
+  {
+    "a": "dataset/access_control/incorrect_constructor_name2.sol",
+    "b": "dataset/access_control/phishable.sol",
+    "jaccard": 0.55
+  },
+  {
+    "a": "dataset/access_control/incorrect_constructor_name2.sol",
+    "b": "dataset/access_control/unprotected0.sol",
+    "jaccard": 0.6667
+  },
+  {
+    "a": "dataset/access_control/incorrect_constructor_name2.sol",
+    "b": "dataset/unchecked_low_level_calls/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol",
+    "jaccard": 0.6087
+  },
+  {
+    "a": "dataset/access_control/incorrect_constructor_name2.sol",
+    "b": "dataset/unchecked_low_level_calls/0xb37f18af15bafb869a065b61fc83cfc44ed9cc27.sol",
+    "jaccard": 0.6364
+  },
+  {
+    "a": "dataset/access_control/incorrect_constructor_name2.sol",
+    "b": "dataset/unchecked_low_level_calls/0xf29ebe930a539a60279ace72c707cba851a57707.sol",
+    "jaccard": 0.6316
+  },
+  {
+    "a": "dataset/access_control/incorrect_constructor_name2.sol",
+    "b": "extracted_swc/SWC-100/visibility_not_set.sol",
+    "jaccard": 0.5833
+  },
+  {
+    "a": "dataset/access_control/incorrect_constructor_name2.sol",
+    "b": "extracted_swc/SWC-100/visibility_not_set_fixed.sol",
+    "jaccard": 0.5946
+  },
+  {
+    "a": "dataset/access_control/incorrect_constructor_name3.sol",
+    "b": "dataset/access_control/mycontract.sol",
+    "jaccard": 0.55
+  },
+  {
+    "a": "dataset/access_control/incorrect_constructor_name3.sol",
+    "b": "dataset/access_control/phishable.sol",
+    "jaccard": 0.55
+  },
+  {
+    "a": "dataset/access_control/incorrect_constructor_name3.sol",
+    "b": "dataset/access_control/unprotected0.sol",
+    "jaccard": 0.6667
+  },
+  {
+    "a": "dataset/access_control/incorrect_constructor_name3.sol",
+    "b": "dataset/unchecked_low_level_calls/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol",
+    "jaccard": 0.6087
+  },
+  {
+    "a": "dataset/access_control/incorrect_constructor_name3.sol",
+    "b": "dataset/unchecked_low_level_calls/0xb37f18af15bafb869a065b61fc83cfc44ed9cc27.sol",
+    "jaccard": 0.6364
+  },
+  {
+    "a": "dataset/access_control/incorrect_constructor_name3.sol",
+    "b": "dataset/unchecked_low_level_calls/0xf29ebe930a539a60279ace72c707cba851a57707.sol",
+    "jaccard": 0.6316
+  },
+  {
+    "a": "dataset/access_control/incorrect_constructor_name3.sol",
+    "b": "extracted_swc/SWC-100/visibility_not_set.sol",
+    "jaccard": 0.5833
+  },
+  {
+    "a": "dataset/access_control/incorrect_constructor_name3.sol",
+    "b": "extracted_swc/SWC-100/visibility_not_set_fixed.sol",
+    "jaccard": 0.5946
+  },
+  {
+    "a": "dataset/access_control/mycontract.sol",
+    "b": "dataset/access_control/proxy.sol",
+    "jaccard": 0.5946
+  },
+  {
+    "a": "dataset/access_control/mycontract.sol",
+    "b": "extracted_swc/SWC-112/proxy.sol",
+    "jaccard": 0.5946
+  },
+  {
+    "a": "dataset/access_control/mycontract.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name1_fixed.sol",
+    "jaccard": 0.55
+  },
+  {
+    "a": "dataset/access_control/mycontract.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name2_fixed.sol",
+    "jaccard": 0.55
+  },
+  {
+    "a": "dataset/access_control/phishable.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name1_fixed.sol",
+    "jaccard": 0.5897
+  },
+  {
+    "a": "dataset/access_control/phishable.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name2_fixed.sol",
+    "jaccard": 0.5897
+  },
+  {
+    "a": "dataset/access_control/proxy.sol",
+    "b": "extracted_swc/SWC-115/mycontract.sol",
+    "jaccard": 0.5676
+  },
+  {
+    "a": "dataset/access_control/proxy.sol",
+    "b": "extracted_swc/SWC-115/mycontract_fixed.sol",
+    "jaccard": 0.5556
+  },
+  {
+    "a": "dataset/access_control/proxy.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name1_fixed.sol",
+    "jaccard": 0.5641
+  },
+  {
+    "a": "dataset/access_control/proxy.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name2_fixed.sol",
+    "jaccard": 0.5641
+  },
+  {
+    "a": "dataset/access_control/unprotected0.sol",
+    "b": "extracted_swc/SWC-112/proxy_fixed.sol",
+    "jaccard": 0.55
+  },
+  {
+    "a": "dataset/access_control/unprotected0.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name1.sol",
+    "jaccard": 0.6389
+  },
+  {
+    "a": "dataset/access_control/unprotected0.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name1_fixed.sol",
+    "jaccard": 0.6667
+  },
+  {
+    "a": "dataset/access_control/unprotected0.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name2.sol",
+    "jaccard": 0.6389
+  },
+  {
+    "a": "dataset/access_control/unprotected0.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name2_fixed.sol",
+    "jaccard": 0.6667
+  },
+  {
+    "a": "dataset/access_control/wallet_02_refund_nosub.sol",
+    "b": "dataset/arithmetic/timelock.sol",
+    "jaccard": 0.5556
+  },
+  {
+    "a": "dataset/access_control/wallet_02_refund_nosub.sol",
+    "b": "dataset/unchecked_low_level_calls/0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7.sol",
+    "jaccard": 0.5957
+  },
+  {
+    "a": "dataset/access_control/wallet_02_refund_nosub.sol",
+    "b": "extracted_swc/SWC-107/simple_dao.sol",
+    "jaccard": 0.5556
+  },
+  {
+    "a": "dataset/access_control/wallet_02_refund_nosub.sol",
+    "b": "extracted_swc/SWC-107/simple_dao_fixed.sol",
+    "jaccard": 0.5556
+  },
+  {
+    "a": "dataset/access_control/wallet_02_refund_nosub.sol",
+    "b": "extracted_swc/SWC-135/wallet.sol",
+    "jaccard": 0.5818
+  },
+  {
+    "a": "dataset/access_control/wallet_02_refund_nosub.sol",
+    "b": "extracted_swc/SWC-135/wallet_fixed.sol",
+    "jaccard": 0.5593
+  },
+  {
+    "a": "dataset/access_control/wallet_03_wrong_constructor.sol",
+    "b": "dataset/arithmetic/insecure_transfer.sol",
+    "jaccard": 0.551
+  },
+  {
+    "a": "dataset/access_control/wallet_03_wrong_constructor.sol",
+    "b": "dataset/arithmetic/timelock.sol",
+    "jaccard": 0.566
+  },
+  {
+    "a": "dataset/access_control/wallet_03_wrong_constructor.sol",
+    "b": "dataset/unchecked_low_level_calls/0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7.sol",
+    "jaccard": 0.6087
+  },
+  {
+    "a": "dataset/access_control/wallet_03_wrong_constructor.sol",
+    "b": "extracted_swc/SWC-107/simple_dao.sol",
+    "jaccard": 0.566
+  },
+  {
+    "a": "dataset/access_control/wallet_03_wrong_constructor.sol",
+    "b": "extracted_swc/SWC-107/simple_dao_fixed.sol",
+    "jaccard": 0.566
+  },
+  {
+    "a": "dataset/access_control/wallet_03_wrong_constructor.sol",
+    "b": "extracted_swc/SWC-135/deposit_box.sol",
+    "jaccard": 0.551
+  },
+  {
+    "a": "dataset/access_control/wallet_03_wrong_constructor.sol",
+    "b": "extracted_swc/SWC-135/deposit_box_fixed.sol",
+    "jaccard": 0.551
+  },
+  {
+    "a": "dataset/access_control/wallet_03_wrong_constructor.sol",
+    "b": "extracted_swc/SWC-135/wallet.sol",
+    "jaccard": 0.5926
+  },
+  {
+    "a": "dataset/access_control/wallet_03_wrong_constructor.sol",
+    "b": "extracted_swc/SWC-135/wallet_fixed.sol",
+    "jaccard": 0.569
+  },
+  {
+    "a": "dataset/access_control/wallet_04_confused_sign.sol",
+    "b": "dataset/arithmetic/insecure_transfer.sol",
+    "jaccard": 0.5625
+  },
+  {
+    "a": "dataset/access_control/wallet_04_confused_sign.sol",
+    "b": "dataset/arithmetic/timelock.sol",
+    "jaccard": 0.5769
+  },
+  {
+    "a": "dataset/access_control/wallet_04_confused_sign.sol",
+    "b": "dataset/reentrancy/reentrancy_cross_function.sol",
+    "jaccard": 0.5556
+  },
+  {
+    "a": "dataset/access_control/wallet_04_confused_sign.sol",
+    "b": "dataset/reentrancy/reentrancy_dao.sol",
+    "jaccard": 0.5577
+  },
+  {
+    "a": "dataset/access_control/wallet_04_confused_sign.sol",
+    "b": "dataset/unchecked_low_level_calls/0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7.sol",
+    "jaccard": 0.6222
+  },
+  {
+    "a": "dataset/access_control/wallet_04_confused_sign.sol",
+    "b": "extracted_swc/SWC-107/simple_dao.sol",
+    "jaccard": 0.5769
+  },
+  {
+    "a": "dataset/access_control/wallet_04_confused_sign.sol",
+    "b": "extracted_swc/SWC-107/simple_dao_fixed.sol",
+    "jaccard": 0.5769
+  },
+  {
+    "a": "dataset/access_control/wallet_04_confused_sign.sol",
+    "b": "extracted_swc/SWC-135/deposit_box.sol",
+    "jaccard": 0.5625
+  },
+  {
+    "a": "dataset/access_control/wallet_04_confused_sign.sol",
+    "b": "extracted_swc/SWC-135/deposit_box_fixed.sol",
+    "jaccard": 0.5625
+  },
+  {
+    "a": "dataset/access_control/wallet_04_confused_sign.sol",
+    "b": "extracted_swc/SWC-135/wallet.sol",
+    "jaccard": 0.5741
+  },
+  {
+    "a": "dataset/access_control/wallet_04_confused_sign.sol",
+    "b": "extracted_swc/SWC-135/wallet_fixed.sol",
+    "jaccard": 0.5517
+  },
+  {
+    "a": "dataset/arithmetic/insecure_transfer.sol",
+    "b": "dataset/arithmetic/integer_overflow_mapping_sym_1.sol",
+    "jaccard": 0.5641
+  },
+  {
+    "a": "dataset/arithmetic/insecure_transfer.sol",
+    "b": "dataset/arithmetic/timelock.sol",
+    "jaccard": 0.5532
+  },
+  {
+    "a": "dataset/arithmetic/insecure_transfer.sol",
+    "b": "dataset/arithmetic/token.sol",
+    "jaccard": 0.6522
+  },
+  {
+    "a": "dataset/arithmetic/insecure_transfer.sol",
+    "b": "dataset/reentrancy/etherstore.sol",
+    "jaccard": 0.5625
+  },
+  {
+    "a": "dataset/arithmetic/insecure_transfer.sol",
+    "b": "dataset/reentrancy/reentrancy_cross_function.sol",
+    "jaccard": 0.5625
+  },
+  {
+    "a": "dataset/arithmetic/insecure_transfer.sol",
+    "b": "dataset/unchecked_low_level_calls/0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7.sol",
+    "jaccard": 0.6
+  },
+  {
+    "a": "dataset/arithmetic/insecure_transfer.sol",
+    "b": "extracted_swc/SWC-101/integer_overflow_mapping_sym_1.sol",
+    "jaccard": 0.5641
+  },
+  {
+    "a": "dataset/arithmetic/integer_overflow_add.sol",
+    "b": "dataset/arithmetic/integer_overflow_multitx_multifunc_feasible.sol",
+    "jaccard": 0.625
+  },
+  {
+    "a": "dataset/arithmetic/integer_overflow_add.sol",
+    "b": "dataset/arithmetic/integer_overflow_multitx_onefunc_feasible.sol",
+    "jaccard": 0.6452
+  },
+  {
+    "a": "dataset/arithmetic/integer_overflow_add.sol",
+    "b": "dataset/arithmetic/overflow_simple_add.sol",
+    "jaccard": 0.6207
+  },
+  {
+    "a": "dataset/arithmetic/integer_overflow_add.sol",
+    "b": "dataset/arithmetic/overflow_single_tx.sol",
+    "jaccard": 0.6
+  },
+  {
+    "a": "dataset/arithmetic/integer_overflow_add.sol",
+    "b": "extracted_swc/SWC-101/integer_overflow_multitx_multifunc_feasible.sol",
+    "jaccard": 0.625
+  },
+  {
+    "a": "dataset/arithmetic/integer_overflow_add.sol",
+    "b": "extracted_swc/SWC-101/integer_overflow_multitx_onefunc_feasible.sol",
+    "jaccard": 0.6452
+  },
+  {
+    "a": "dataset/arithmetic/integer_overflow_add.sol",
+    "b": "extracted_swc/SWC-101/overflow_simple_add.sol",
+    "jaccard": 0.6207
+  },
+  {
+    "a": "dataset/arithmetic/integer_overflow_benign_1.sol",
+    "b": "dataset/arithmetic/integer_overflow_multitx_multifunc_feasible.sol",
+    "jaccard": 0.6562
+  },
+  {
+    "a": "dataset/arithmetic/integer_overflow_benign_1.sol",
+    "b": "dataset/arithmetic/integer_overflow_multitx_onefunc_feasible.sol",
+    "jaccard": 0.6774
+  },
+  {
+    "a": "dataset/arithmetic/integer_overflow_benign_1.sol",
+    "b": "dataset/arithmetic/overflow_single_tx.sol",
+    "jaccard": 0.6286
+  },
+  {
+    "a": "dataset/arithmetic/integer_overflow_benign_1.sol",
+    "b": "extracted_swc/SWC-101/integer_overflow_multitx_multifunc_feasible.sol",
+    "jaccard": 0.6562
+  },
+  {
+    "a": "dataset/arithmetic/integer_overflow_benign_1.sol",
+    "b": "extracted_swc/SWC-101/integer_overflow_multitx_onefunc_feasible.sol",
+    "jaccard": 0.6774
+  },
+  {
+    "a": "dataset/arithmetic/integer_overflow_minimal.sol",
+    "b": "dataset/arithmetic/integer_overflow_multitx_multifunc_feasible.sol",
+    "jaccard": 0.6774
+  },
+  {
+    "a": "dataset/arithmetic/integer_overflow_minimal.sol",
+    "b": "dataset/arithmetic/overflow_simple_add.sol",
+    "jaccard": 0.5667
+  },
+  {
+    "a": "dataset/arithmetic/integer_overflow_minimal.sol",
+    "b": "dataset/arithmetic/overflow_single_tx.sol",
+    "jaccard": 0.6
+  },
+  {
+    "a": "dataset/arithmetic/integer_overflow_minimal.sol",
+    "b": "extracted_swc/SWC-101/integer_overflow_multitx_multifunc_feasible.sol",
+    "jaccard": 0.6774
+  },
+  {
+    "a": "dataset/arithmetic/integer_overflow_minimal.sol",
+    "b": "extracted_swc/SWC-101/overflow_simple_add.sol",
+    "jaccard": 0.5667
+  },
+  {
+    "a": "dataset/arithmetic/integer_overflow_mul.sol",
+    "b": "dataset/arithmetic/integer_overflow_multitx_multifunc_feasible.sol",
+    "jaccard": 0.5758
+  },
+  {
+    "a": "dataset/arithmetic/integer_overflow_mul.sol",
+    "b": "dataset/arithmetic/overflow_single_tx.sol",
+    "jaccard": 0.5556
+  },
+  {
+    "a": "dataset/arithmetic/integer_overflow_mul.sol",
+    "b": "extracted_swc/SWC-101/integer_overflow_multitx_multifunc_feasible.sol",
+    "jaccard": 0.5758
+  },
+  {
+    "a": "dataset/arithmetic/integer_overflow_multitx_onefunc_feasible.sol",
+    "b": "dataset/arithmetic/overflow_single_tx.sol",
+    "jaccard": 0.5526
+  },
+  {
+    "a": "dataset/arithmetic/overflow_simple_add.sol",
+    "b": "extracted_swc/SWC-101/integer_overflow_minimal.sol",
+    "jaccard": 0.5667
+  },
+  {
+    "a": "dataset/arithmetic/overflow_simple_add.sol",
+    "b": "extracted_swc/SWC-103/floating_pragma_fixed.sol",
+    "jaccard": 0.56
+  },
+  {
+    "a": "dataset/arithmetic/overflow_single_tx.sol",
+    "b": "extracted_swc/SWC-101/integer_overflow_minimal.sol",
+    "jaccard": 0.6
+  },
+  {
+    "a": "dataset/arithmetic/overflow_single_tx.sol",
+    "b": "extracted_swc/SWC-101/integer_overflow_mul.sol",
+    "jaccard": 0.5556
+  },
+  {
+    "a": "dataset/arithmetic/overflow_single_tx.sol",
+    "b": "extracted_swc/SWC-101/integer_overflow_multitx_onefunc_feasible.sol",
+    "jaccard": 0.5526
+  },
+  {
+    "a": "dataset/arithmetic/timelock.sol",
+    "b": "dataset/reentrancy/etherstore.sol",
+    "jaccard": 0.6078
+  },
+  {
+    "a": "dataset/arithmetic/timelock.sol",
+    "b": "dataset/unchecked_low_level_calls/0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7.sol",
+    "jaccard": 0.6136
+  },
+  {
+    "a": "dataset/arithmetic/timelock.sol",
+    "b": "extracted_swc/SWC-135/deposit_box.sol",
+    "jaccard": 0.5532
+  },
+  {
+    "a": "dataset/arithmetic/timelock.sol",
+    "b": "extracted_swc/SWC-135/deposit_box_fixed.sol",
+    "jaccard": 0.5532
+  },
+  {
+    "a": "dataset/arithmetic/token.sol",
+    "b": "dataset/reentrancy/reentrance.sol",
+    "jaccard": 0.6038
+  },
+  {
+    "a": "dataset/front_running/odds_and_evens.sol",
+    "b": "extracted_swc/SWC-136/odd_even.sol",
+    "jaccard": 0.5942
+  },
+  {
+    "a": "dataset/reentrancy/0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f.sol",
+    "b": "dataset/reentrancy/0x7541b76cb60f4c60af330c208b0623b7f54bf615.sol",
+    "jaccard": 0.6585
+  },
+  {
+    "a": "dataset/reentrancy/0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f.sol",
+    "b": "dataset/reentrancy/0x7a8721a9d64c74da899424c1b52acbf58ddc9782.sol",
+    "jaccard": 0.631
+  },
+  {
+    "a": "dataset/reentrancy/0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f.sol",
+    "b": "dataset/reentrancy/0x7b368c4e805c3870b6c49a3f1f49f69af8662cf3.sol",
+    "jaccard": 0.679
+  },
+  {
+    "a": "dataset/reentrancy/0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f.sol",
+    "b": "dataset/reentrancy/0x93c32845fae42c83a70e5f06214c8433665c2ab5.sol",
+    "jaccard": 0.679
+  },
+  {
+    "a": "dataset/reentrancy/0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f.sol",
+    "b": "dataset/reentrancy/0xcead721ef5b11f1a7b530171aab69b16c5e66b6e.sol",
+    "jaccard": 0.679
+  },
+  {
+    "a": "dataset/reentrancy/0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f.sol",
+    "b": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+    "jaccard": 0.679
+  },
+  {
+    "a": "dataset/reentrancy/0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4.sol",
+    "b": "dataset/reentrancy/0x7541b76cb60f4c60af330c208b0623b7f54bf615.sol",
+    "jaccard": 0.6364
+  },
+  {
+    "a": "dataset/reentrancy/0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4.sol",
+    "b": "dataset/reentrancy/0x7b368c4e805c3870b6c49a3f1f49f69af8662cf3.sol",
+    "jaccard": 0.6579
+  },
+  {
+    "a": "dataset/reentrancy/0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4.sol",
+    "b": "dataset/reentrancy/0x93c32845fae42c83a70e5f06214c8433665c2ab5.sol",
+    "jaccard": 0.6579
+  },
+  {
+    "a": "dataset/reentrancy/0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4.sol",
+    "b": "dataset/reentrancy/0xcead721ef5b11f1a7b530171aab69b16c5e66b6e.sol",
+    "jaccard": 0.6579
+  },
+  {
+    "a": "dataset/reentrancy/0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4.sol",
+    "b": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+    "jaccard": 0.6579
+  },
+  {
+    "a": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+    "b": "dataset/reentrancy/0x7541b76cb60f4c60af330c208b0623b7f54bf615.sol",
+    "jaccard": 0.6585
+  },
+  {
+    "a": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+    "b": "dataset/reentrancy/0x7b368c4e805c3870b6c49a3f1f49f69af8662cf3.sol",
+    "jaccard": 0.679
+  },
+  {
+    "a": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+    "b": "dataset/reentrancy/0x93c32845fae42c83a70e5f06214c8433665c2ab5.sol",
+    "jaccard": 0.679
+  },
+  {
+    "a": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+    "b": "dataset/reentrancy/0xcead721ef5b11f1a7b530171aab69b16c5e66b6e.sol",
+    "jaccard": 0.679
+  },
+  {
+    "a": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+    "b": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+    "jaccard": 0.679
+  },
+  {
+    "a": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+    "b": "dataset/reentrancy/0x7541b76cb60f4c60af330c208b0623b7f54bf615.sol",
+    "jaccard": 0.6543
+  },
+  {
+    "a": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+    "b": "dataset/reentrancy/0x7b368c4e805c3870b6c49a3f1f49f69af8662cf3.sol",
+    "jaccard": 0.6543
+  },
+  {
+    "a": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+    "b": "dataset/reentrancy/0x93c32845fae42c83a70e5f06214c8433665c2ab5.sol",
+    "jaccard": 0.6543
+  },
+  {
+    "a": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+    "b": "dataset/reentrancy/0xcead721ef5b11f1a7b530171aab69b16c5e66b6e.sol",
+    "jaccard": 0.6543
+  },
+  {
+    "a": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+    "b": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+    "jaccard": 0.6543
+  },
+  {
+    "a": "dataset/reentrancy/0x561eac93c92360949ab1f1403323e6db345cbf31.sol",
+    "b": "dataset/reentrancy/0x7541b76cb60f4c60af330c208b0623b7f54bf615.sol",
+    "jaccard": 0.6625
+  },
+  {
+    "a": "dataset/reentrancy/0x561eac93c92360949ab1f1403323e6db345cbf31.sol",
+    "b": "dataset/reentrancy/0x7b368c4e805c3870b6c49a3f1f49f69af8662cf3.sol",
+    "jaccard": 0.6625
+  },
+  {
+    "a": "dataset/reentrancy/0x561eac93c92360949ab1f1403323e6db345cbf31.sol",
+    "b": "dataset/reentrancy/0x93c32845fae42c83a70e5f06214c8433665c2ab5.sol",
+    "jaccard": 0.6625
+  },
+  {
+    "a": "dataset/reentrancy/0x561eac93c92360949ab1f1403323e6db345cbf31.sol",
+    "b": "dataset/reentrancy/0xcead721ef5b11f1a7b530171aab69b16c5e66b6e.sol",
+    "jaccard": 0.6625
+  },
+  {
+    "a": "dataset/reentrancy/0x561eac93c92360949ab1f1403323e6db345cbf31.sol",
+    "b": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+    "jaccard": 0.6625
+  },
+  {
+    "a": "dataset/reentrancy/0x7541b76cb60f4c60af330c208b0623b7f54bf615.sol",
+    "b": "dataset/reentrancy/0x7a8721a9d64c74da899424c1b52acbf58ddc9782.sol",
+    "jaccard": 0.5698
+  },
+  {
+    "a": "dataset/reentrancy/0x7541b76cb60f4c60af330c208b0623b7f54bf615.sol",
+    "b": "dataset/reentrancy/0x8c7777c45481dba411450c228cb692ac3d550344.sol",
+    "jaccard": 0.6364
+  },
+  {
+    "a": "dataset/reentrancy/0x7541b76cb60f4c60af330c208b0623b7f54bf615.sol",
+    "b": "dataset/reentrancy/0x941d225236464a25eb18076df7da6a91d0f95e9e.sol",
+    "jaccard": 0.625
+  },
+  {
+    "a": "dataset/reentrancy/etherbank.sol",
+    "b": "dataset/reentrancy/reentrancy_cross_function.sol",
+    "jaccard": 0.5686
+  },
+  {
+    "a": "dataset/reentrancy/etherbank.sol",
+    "b": "dataset/reentrancy/reentrancy_insecure.sol",
+    "jaccard": 0.5532
+  },
+  {
+    "a": "dataset/reentrancy/etherbank.sol",
+    "b": "dataset/unchecked_low_level_calls/mishandled.sol",
+    "jaccard": 0.625
+  },
+  {
+    "a": "dataset/reentrancy/etherstore.sol",
+    "b": "dataset/unchecked_low_level_calls/0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7.sol",
+    "jaccard": 0.6222
+  },
+  {
+    "a": "dataset/reentrancy/reentrance.sol",
+    "b": "dataset/reentrancy/reentrancy_dao.sol",
+    "jaccard": 0.5882
+  },
+  {
+    "a": "dataset/reentrancy/reentrance.sol",
+    "b": "dataset/reentrancy/reentrancy_simple.sol",
+    "jaccard": 0.5882
+  },
+  {
+    "a": "dataset/reentrancy/reentrance.sol",
+    "b": "dataset/reentrancy/simple_dao.sol",
+    "jaccard": 0.66
+  },
+  {
+    "a": "dataset/reentrancy/reentrance.sol",
+    "b": "dataset/unchecked_low_level_calls/0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7.sol",
+    "jaccard": 0.6222
+  },
+  {
+    "a": "dataset/reentrancy/reentrance.sol",
+    "b": "extracted_swc/SWC-107/simple_dao.sol",
+    "jaccard": 0.6735
+  },
+  {
+    "a": "dataset/reentrancy/reentrance.sol",
+    "b": "extracted_swc/SWC-107/simple_dao_fixed.sol",
+    "jaccard": 0.6735
+  },
+  {
+    "a": "dataset/reentrancy/reentrancy_bonus.sol",
+    "b": "dataset/reentrancy/reentrancy_cross_function.sol",
+    "jaccard": 0.6471
+  },
+  {
+    "a": "dataset/reentrancy/reentrancy_bonus.sol",
+    "b": "dataset/reentrancy/reentrancy_insecure.sol",
+    "jaccard": 0.6383
+  },
+  {
+    "a": "dataset/reentrancy/reentrancy_cross_function.sol",
+    "b": "dataset/reentrancy/reentrancy_dao.sol",
+    "jaccard": 0.5882
+  },
+  {
+    "a": "dataset/reentrancy/reentrancy_cross_function.sol",
+    "b": "dataset/reentrancy/simple_dao.sol",
+    "jaccard": 0.5962
+  },
+  {
+    "a": "dataset/reentrancy/reentrancy_cross_function.sol",
+    "b": "dataset/unchecked_low_level_calls/mishandled.sol",
+    "jaccard": 0.5682
+  },
+  {
+    "a": "dataset/reentrancy/reentrancy_cross_function.sol",
+    "b": "extracted_swc/SWC-107/simple_dao.sol",
+    "jaccard": 0.6078
+  },
+  {
+    "a": "dataset/reentrancy/reentrancy_cross_function.sol",
+    "b": "extracted_swc/SWC-107/simple_dao_fixed.sol",
+    "jaccard": 0.6078
+  },
+  {
+    "a": "dataset/reentrancy/reentrancy_cross_function.sol",
+    "b": "extracted_swc/SWC-135/wallet_fixed.sol",
+    "jaccard": 0.5789
+  },
+  {
+    "a": "dataset/reentrancy/reentrancy_dao.sol",
+    "b": "dataset/reentrancy/simple_dao.sol",
+    "jaccard": 0.6327
+  },
+  {
+    "a": "dataset/reentrancy/reentrancy_dao.sol",
+    "b": "dataset/unchecked_low_level_calls/0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7.sol",
+    "jaccard": 0.5909
+  },
+  {
+    "a": "dataset/reentrancy/reentrancy_dao.sol",
+    "b": "extracted_swc/SWC-107/simple_dao.sol",
+    "jaccard": 0.6122
+  },
+  {
+    "a": "dataset/reentrancy/reentrancy_dao.sol",
+    "b": "extracted_swc/SWC-107/simple_dao_fixed.sol",
+    "jaccard": 0.6122
+  },
+  {
+    "a": "dataset/reentrancy/reentrancy_dao.sol",
+    "b": "extracted_swc/SWC-135/deposit_box.sol",
+    "jaccard": 0.6
+  },
+  {
+    "a": "dataset/reentrancy/reentrancy_dao.sol",
+    "b": "extracted_swc/SWC-135/deposit_box_fixed.sol",
+    "jaccard": 0.6
+  },
+  {
+    "a": "dataset/reentrancy/reentrancy_insecure.sol",
+    "b": "dataset/unchecked_low_level_calls/mishandled.sol",
+    "jaccard": 0.6316
+  },
+  {
+    "a": "dataset/reentrancy/reentrancy_insecure.sol",
+    "b": "extracted_swc/SWC-135/deposit_box.sol",
+    "jaccard": 0.619
+  },
+  {
+    "a": "dataset/reentrancy/reentrancy_insecure.sol",
+    "b": "extracted_swc/SWC-135/deposit_box_fixed.sol",
+    "jaccard": 0.619
+  },
+  {
+    "a": "dataset/reentrancy/reentrancy_insecure.sol",
+    "b": "extracted_swc/SWC-135/wallet_fixed.sol",
+    "jaccard": 0.566
+  },
+  {
+    "a": "dataset/reentrancy/reentrancy_simple.sol",
+    "b": "dataset/reentrancy/simple_dao.sol",
+    "jaccard": 0.5686
+  },
+  {
+    "a": "dataset/reentrancy/reentrancy_simple.sol",
+    "b": "dataset/unchecked_low_level_calls/0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7.sol",
+    "jaccard": 0.5556
+  },
+  {
+    "a": "dataset/reentrancy/simple_dao.sol",
+    "b": "dataset/unchecked_low_level_calls/0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7.sol",
+    "jaccard": 0.6
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0x2972d548497286d18e92b5fa1f8f9139e5653fd2.sol",
+    "b": "dataset/unchecked_low_level_calls/0xa1fceeff3acc57d257b917e30c4df661401d6431.sol",
+    "jaccard": 0.661
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol",
+    "b": "dataset/unchecked_low_level_calls/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol",
+    "jaccard": 0.5686
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol",
+    "b": "dataset/unchecked_low_level_calls/0xb37f18af15bafb869a065b61fc83cfc44ed9cc27.sol",
+    "jaccard": 0.56
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0x4051334adc52057aca763453820cb0e045076ef3.sol",
+    "b": "dataset/unchecked_low_level_calls/0xa1fceeff3acc57d257b917e30c4df661401d6431.sol",
+    "jaccard": 0.661
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0x4a66ad0bca2d700f11e1f2fc2c106f7d3264504c.sol",
+    "b": "dataset/unchecked_low_level_calls/0xa1fceeff3acc57d257b917e30c4df661401d6431.sol",
+    "jaccard": 0.6774
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0x4b71ad9c1a84b9b643aa54fdd66e2dec96e8b152.sol",
+    "b": "dataset/unchecked_low_level_calls/0xa1fceeff3acc57d257b917e30c4df661401d6431.sol",
+    "jaccard": 0.661
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0x5aa88d2901c68fda244f1d0584400368d2c8e739.sol",
+    "b": "dataset/unchecked_low_level_calls/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol",
+    "jaccard": 0.5686
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0x5aa88d2901c68fda244f1d0584400368d2c8e739.sol",
+    "b": "dataset/unchecked_low_level_calls/0xb37f18af15bafb869a065b61fc83cfc44ed9cc27.sol",
+    "jaccard": 0.56
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol",
+    "b": "dataset/unchecked_low_level_calls/0xf29ebe930a539a60279ace72c707cba851a57707.sol",
+    "jaccard": 0.5652
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name1.sol",
+    "jaccard": 0.587
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name1_fixed.sol",
+    "jaccard": 0.6087
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name2.sol",
+    "jaccard": 0.587
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name2_fixed.sol",
+    "jaccard": 0.6087
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0xa1fceeff3acc57d257b917e30c4df661401d6431.sol",
+    "b": "dataset/unchecked_low_level_calls/0xa46edd6a9a93feec36576ee5048146870ea2c3ae.sol",
+    "jaccard": 0.6897
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0xa1fceeff3acc57d257b917e30c4df661401d6431.sol",
+    "b": "dataset/unchecked_low_level_calls/0xd5967fed03e85d1cce44cab284695b41bc675b5c.sol",
+    "jaccard": 0.661
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0xa1fceeff3acc57d257b917e30c4df661401d6431.sol",
+    "b": "dataset/unchecked_low_level_calls/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol",
+    "jaccard": 0.619
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0xb37f18af15bafb869a065b61fc83cfc44ed9cc27.sol",
+    "b": "dataset/unchecked_low_level_calls/0xf29ebe930a539a60279ace72c707cba851a57707.sol",
+    "jaccard": 0.5909
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0xb37f18af15bafb869a065b61fc83cfc44ed9cc27.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name1.sol",
+    "jaccard": 0.6136
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0xb37f18af15bafb869a065b61fc83cfc44ed9cc27.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name1_fixed.sol",
+    "jaccard": 0.6364
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0xb37f18af15bafb869a065b61fc83cfc44ed9cc27.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name2.sol",
+    "jaccard": 0.6136
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0xb37f18af15bafb869a065b61fc83cfc44ed9cc27.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name2_fixed.sol",
+    "jaccard": 0.6364
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7.sol",
+    "b": "dataset/unchecked_low_level_calls/mishandled.sol",
+    "jaccard": 0.5676
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7.sol",
+    "b": "extracted_swc/SWC-107/simple_dao.sol",
+    "jaccard": 0.5778
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7.sol",
+    "b": "extracted_swc/SWC-107/simple_dao_fixed.sol",
+    "jaccard": 0.5778
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7.sol",
+    "b": "extracted_swc/SWC-135/deposit_box.sol",
+    "jaccard": 0.561
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7.sol",
+    "b": "extracted_swc/SWC-135/deposit_box_fixed.sol",
+    "jaccard": 0.561
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0xf29ebe930a539a60279ace72c707cba851a57707.sol",
+    "b": "extracted_swc/SWC-100/visibility_not_set.sol",
+    "jaccard": 0.5714
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0xf29ebe930a539a60279ace72c707cba851a57707.sol",
+    "b": "extracted_swc/SWC-100/visibility_not_set_fixed.sol",
+    "jaccard": 0.5833
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0xf29ebe930a539a60279ace72c707cba851a57707.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name1.sol",
+    "jaccard": 0.6053
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0xf29ebe930a539a60279ace72c707cba851a57707.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name1_fixed.sol",
+    "jaccard": 0.6316
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0xf29ebe930a539a60279ace72c707cba851a57707.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name2.sol",
+    "jaccard": 0.6053
+  },
+  {
+    "a": "dataset/unchecked_low_level_calls/0xf29ebe930a539a60279ace72c707cba851a57707.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name2_fixed.sol",
+    "jaccard": 0.6316
+  },
+  {
+    "a": "extracted_swc/SWC-100/visibility_not_set.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name1.sol",
+    "jaccard": 0.5556
+  },
+  {
+    "a": "extracted_swc/SWC-100/visibility_not_set.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name1_fixed.sol",
+    "jaccard": 0.5833
+  },
+  {
+    "a": "extracted_swc/SWC-100/visibility_not_set.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name2.sol",
+    "jaccard": 0.5556
+  },
+  {
+    "a": "extracted_swc/SWC-100/visibility_not_set.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name2_fixed.sol",
+    "jaccard": 0.5833
+  },
+  {
+    "a": "extracted_swc/SWC-100/visibility_not_set_fixed.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name1.sol",
+    "jaccard": 0.5676
+  },
+  {
+    "a": "extracted_swc/SWC-100/visibility_not_set_fixed.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name1_fixed.sol",
+    "jaccard": 0.5946
+  },
+  {
+    "a": "extracted_swc/SWC-100/visibility_not_set_fixed.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name2.sol",
+    "jaccard": 0.5676
+  },
+  {
+    "a": "extracted_swc/SWC-100/visibility_not_set_fixed.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name2_fixed.sol",
+    "jaccard": 0.5946
+  },
+  {
+    "a": "extracted_swc/SWC-101/integer_overflow_mapping_sym_1_fixed.sol",
+    "b": "extracted_swc/SWC-101/integer_overflow_minimal_fixed.sol",
+    "jaccard": 0.6136
+  },
+  {
+    "a": "extracted_swc/SWC-101/integer_overflow_mapping_sym_1_fixed.sol",
+    "b": "extracted_swc/SWC-101/integer_overflow_multitx_multifunc_feasible_fixed.sol",
+    "jaccard": 0.6087
+  },
+  {
+    "a": "extracted_swc/SWC-101/integer_overflow_mapping_sym_1_fixed.sol",
+    "b": "extracted_swc/SWC-101/integer_overflow_multitx_onefunc_feasible_fixed.sol",
+    "jaccard": 0.587
+  },
+  {
+    "a": "extracted_swc/SWC-101/integer_overflow_minimal.sol",
+    "b": "extracted_swc/SWC-101/overflow_simple_add.sol",
+    "jaccard": 0.5667
+  },
+  {
+    "a": "extracted_swc/SWC-101/integer_overflow_minimal_fixed.sol",
+    "b": "extracted_swc/SWC-101/overflow_simple_add_fixed.sol",
+    "jaccard": 0.619
+  },
+  {
+    "a": "extracted_swc/SWC-101/integer_overflow_mul_fixed.sol",
+    "b": "extracted_swc/SWC-101/overflow_simple_add_fixed.sol",
+    "jaccard": 0.5909
+  },
+  {
+    "a": "extracted_swc/SWC-101/integer_overflow_multitx_onefunc_feasible_fixed.sol",
+    "b": "extracted_swc/SWC-101/overflow_simple_add_fixed.sol",
+    "jaccard": 0.5556
+  },
+  {
+    "a": "extracted_swc/SWC-103/floating_pragma.sol",
+    "b": "extracted_swc/SWC-103/semver_floating_pragma_fixed.sol",
+    "jaccard": 0.5556
+  },
+  {
+    "a": "extracted_swc/SWC-103/floating_pragma_fixed.sol",
+    "b": "extracted_swc/SWC-103/semver_floating_pragma_fixed.sol",
+    "jaccard": 0.6471
+  },
+  {
+    "a": "extracted_swc/SWC-112/proxy.sol",
+    "b": "extracted_swc/SWC-115/mycontract.sol",
+    "jaccard": 0.5676
+  },
+  {
+    "a": "extracted_swc/SWC-112/proxy.sol",
+    "b": "extracted_swc/SWC-115/mycontract_fixed.sol",
+    "jaccard": 0.5556
+  },
+  {
+    "a": "extracted_swc/SWC-112/proxy.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name1_fixed.sol",
+    "jaccard": 0.5641
+  },
+  {
+    "a": "extracted_swc/SWC-112/proxy.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name2_fixed.sol",
+    "jaccard": 0.5641
+  },
+  {
+    "a": "extracted_swc/SWC-112/proxy_fixed.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name1_fixed.sol",
+    "jaccard": 0.5714
+  },
+  {
+    "a": "extracted_swc/SWC-112/proxy_fixed.sol",
+    "b": "extracted_swc/SWC-118/incorrect_constructor_name2_fixed.sol",
+    "jaccard": 0.5714
+  },
+  {
+    "a": "extracted_swc/SWC-135/deposit_box.sol",
+    "b": "extracted_swc/SWC-135/wallet.sol",
+    "jaccard": 0.6889
+  },
+  {
+    "a": "extracted_swc/SWC-135/deposit_box.sol",
+    "b": "extracted_swc/SWC-135/wallet_fixed.sol",
+    "jaccard": 0.62
+  },
+  {
+    "a": "extracted_swc/SWC-135/deposit_box_fixed.sol",
+    "b": "extracted_swc/SWC-135/wallet.sol",
+    "jaccard": 0.6889
+  },
+  {
+    "a": "extracted_swc/SWC-135/deposit_box_fixed.sol",
+    "b": "extracted_swc/SWC-135/wallet_fixed.sol",
+    "jaccard": 0.62
+  }
+]

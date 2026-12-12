@@ -1,0 +1,78 @@
+% TikZ System Architecture Diagram for NeuroCausal-Guard
+% Complete 5-Stage Pipeline: Compiler IR -> ICPG -> Causal Taint Slicing -> Contrastive RGAT -> SMT Exploit Synthesis
+\begin{tikzpicture}[
+    node distance=0.8cm and 0.6cm,
+    font=\sffamily\scriptsize,
+    >=Stealth,
+    stagebox/.style={
+        draw=blue!80!black,
+        thick,
+        fill=blue!5,
+        rounded corners=3pt,
+        inner sep=5pt,
+        align=center
+    },
+    arrow/.style={
+        ->,
+        thick,
+        draw=black!80
+    },
+    causalarrow/.style={
+        ->,
+        very thick,
+        draw=teal!80!black
+    }
+]
+
+% Row 1
+\node[stagebox, fill=orange!10, draw=orange!80!black] (input) {
+    \textbf{Smart Contract Input}\\
+    \tiny Clean Solidity Source ($\mathcal{C}$)\\
+    \tiny \textbf{OR} Camouflaged ($\mathcal{T}_{ren}, \mathcal{T}_{ded}, \mathcal{T}_{comp}$)
+};
+
+\node[stagebox, fill=cyan!10, draw=cyan!80!black, right=0.8cm of input] (stage1) {
+    \textbf{Stage 1: Compiler IR Normalization}\\
+    \tiny Static Single Assignment (SlithIR)\\
+    \tiny Canonical Register Renaming ($r_i \leftarrow \text{OP}(r_j, r_k)$)\\
+    \tiny \textit{Eliminates Identifier Renaming ($\mathcal{T}_{ren}$)}
+};
+
+\node[stagebox, fill=blue!10, draw=blue!80!black, right=0.8cm of stage1] (stage2) {
+    \textbf{Stage 2: ICPG Construction}\\
+    \tiny Multi-Relational Graph Dependencies:\\
+    \tiny $\mathcal{E}_{cf}$ (Control), $\mathcal{E}_{df}$ (Data Flow)\\
+    \tiny $\mathcal{E}_{sd}$ (Storage Hazard Dependencies)
+};
+
+% Row 2
+\node[stagebox, fill=teal!10, draw=teal!80!black, below=1.0cm of stage2] (stage3) {
+    \textbf{Stage 3: SCM Causal Taint Slicing}\\
+    \tiny Reachability: $\text{Fwd}(\mathcal{S}_{src}) \cap \text{Bwd}(\mathcal{S}_{snk})$\\
+    \tiny \textbf{Prunes Dead Code ($\mathcal{V}_{dummy} \cap \text{Bwd} = \emptyset$)}\\
+    \tiny Outputs Taint-Preserved CPG (T-CPG)
+};
+
+\node[stagebox, fill=purple!10, draw=purple!80!black, left=0.8cm of stage3] (stage4) {
+    \textbf{Stage 4: Contrastive RGAT Learning}\\
+    \tiny Relational Graph Attention Network\\
+    \tiny Multi-Objective: $\mathcal{L}_{cls} + \lambda \mathcal{L}_{\text{InfoNCE}} + \gamma \mathcal{L}_{cf}$\\
+    \tiny Invariant Latent Space ($\text{sim} = 1.000$)
+};
+
+\node[stagebox, fill=green!15!black!5, draw=green!60!black, left=0.8cm of stage4] (stage5) {
+    \textbf{Stage 5: SMT Solving \& PoC Synthesis}\\
+    \tiny High-Attention Path $\to$ Z3 SMT Constraints\\
+    \tiny Auto-Generated Foundry Test (\texttt{.t.sol})\\
+    \tiny \textbf{Empirical Fund Theft Proof: 0\% FPR}
+};
+
+% Connectors
+\draw[arrow] (input) -- node[above, font=\tiny\sffamily] {Solidity AST} (stage1);
+\draw[arrow] (stage1) -- node[above, font=\tiny\sffamily] {SSA Opcodes} (stage2);
+\draw[arrow] (stage2) -- node[right, font=\tiny\sffamily] {Full ICPG $\mathcal{G}$} (stage3);
+\draw[causalarrow] (stage3) -- node[above, font=\tiny\sffamily] {Causal Core T-CPG} (stage4);
+\draw[causalarrow] (stage4) -- node[above, font=\tiny\sffamily] {Candidate Path} (stage5);
+\draw[arrow, dashed, draw=blue!70!black] (stage5.north) -- ++(0,0.3) -| node[pos=0.25, above, font=\tiny\sffamily] {Verified Exploit / Counterexample Invariant} (stage3.north);
+
+\end{tikzpicture}

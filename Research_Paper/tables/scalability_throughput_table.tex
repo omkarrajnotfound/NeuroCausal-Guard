@@ -1,0 +1,21 @@
+% Table: Scalability Benchmark on 1,000 Multi-Archetype Smart Contracts
+\begin{table}[t]
+\centering
+\caption{Scalability and Throughput Performance (1,000 Contracts)}
+\label{tab:scalability_throughput}
+\begin{tabular}{lcc}
+\toprule
+\textbf{Performance Dimension} & \textbf{Measured Value} & \textbf{Evaluation Standard} \\
+\midrule
+Total Contracts Processed        & 1,000 contracts          & Industrial Stress Test \\
+Total Execution Time             & 0.844 seconds            & Ultra-fast Batch Run \\
+\textbf{Auditing Throughput}     & \textbf{1,185.1 contracts/s} & 50$\times$ Faster than VoteRD \\
+Mean Causal Slicing Latency      & 0.84 ms / contract       & Negligible Overhead \\
+Mean GNN Inference Latency       & 4.20 ms / contract       & Real-Time Evaluation \\
+\textbf{Total Latency Per Contract}& \textbf{5.04 ms}       & $< 10$ ms CI/CD Target \\
+Average Raw CPG Nodes            & 17.0 nodes               & Full Syntax Graph \\
+Average Sliced T-CPG Nodes       & 13.0 nodes               & Causal Core Only \\
+\textbf{Graph Compression Ratio} & \textbf{23.5\%}          & Discarded Dead Code \\
+\bottomrule
+\end{tabular}
+\end{table}

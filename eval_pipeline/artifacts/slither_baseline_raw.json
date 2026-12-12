@@ -1,0 +1,1540 @@
+{
+  "smartbugs-curated:FibonacciBalance_0": {
+    "project_id": "proj_001",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "controlled-delegatecall",
+      "uninitialized-state"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:arbitrary_location_write_simple_1": {
+    "project_id": "proj_002",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:incorrect_constructor_name1_2": {
+    "project_id": "proj_003",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:incorrect_constructor_name2_3": {
+    "project_id": "proj_003",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:incorrect_constructor_name3_4": {
+    "project_id": "proj_003",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:mapping_write_5": {
+    "project_id": "proj_004",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "uninitialized-state"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:multiowned_vulnerable_6": {
+    "project_id": "proj_005",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:mycontract_7": {
+    "project_id": "proj_006",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "tx-origin"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:parity_wallet_bug_2_9": {
+    "project_id": "proj_008",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth",
+      "suicidal",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:phishable_10": {
+    "project_id": "proj_009",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "tx-origin"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:proxy_11": {
+    "project_id": "proj_010",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "controlled-delegatecall"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:rubixi_12": {
+    "project_id": "proj_011",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "unchecked-send"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:simple_suicide_13": {
+    "project_id": "proj_012",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "suicidal"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:unprotected0_14": {
+    "project_id": "proj_013",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:wallet_02_refund_nosub_15": {
+    "project_id": "proj_014",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:wallet_03_wrong_constructor_16": {
+    "project_id": "proj_014",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:wallet_04_confused_sign_17": {
+    "project_id": "proj_014",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:BECToken_18": {
+    "project_id": "proj_015",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:insecure_transfer_19": {
+    "project_id": "proj_016",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:integer_overflow_1_20": {
+    "project_id": "proj_017",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:integer_overflow_add_21": {
+    "project_id": "proj_018",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:integer_overflow_benign_1_22": {
+    "project_id": "proj_019",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:integer_overflow_mapping_sym_1_23": {
+    "project_id": "proj_020",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:integer_overflow_minimal_24": {
+    "project_id": "proj_019",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:integer_overflow_mul_25": {
+    "project_id": "proj_021",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:integer_overflow_multitx_multifunc_feasible_26": {
+    "project_id": "proj_022",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:integer_overflow_multitx_onefunc_feasible_27": {
+    "project_id": "proj_022",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:overflow_simple_add_28": {
+    "project_id": "proj_023",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:overflow_single_tx_29": {
+    "project_id": "proj_024",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:timelock_30": {
+    "project_id": "proj_025",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:token_31": {
+    "project_id": "proj_026",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:tokensalechallenge_32": {
+    "project_id": "proj_027",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:blackjack_33": {
+    "project_id": "proj_028",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "weak-prng"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:etheraffle_34": {
+    "project_id": "proj_029",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:guess_the_random_number_35": {
+    "project_id": "proj_030",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "incorrect-equality",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:lottery_36": {
+    "project_id": "proj_031",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "incorrect-equality"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:lucky_doubler_37": {
+    "project_id": "proj_032",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "unchecked-send",
+      "weak-prng"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:old_blockhash_38": {
+    "project_id": "proj_033",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:random_number_generator_39": {
+    "project_id": "proj_034",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "weak-prng"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:smart_billions_40": {
+    "project_id": "proj_035",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "incorrect-equality"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:auction_41": {
+    "project_id": "proj_036",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:dos_address_42": {
+    "project_id": "proj_037",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:dos_number_43": {
+    "project_id": "proj_038",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:dos_simple_44": {
+    "project_id": "proj_039",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:list_dos_45": {
+    "project_id": "proj_040",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "timestamp",
+      "unchecked-send"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:send_loop_46": {
+    "project_id": "proj_041",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "uninitialized-state"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:ERC20_47": {
+    "project_id": "proj_042",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:FindThisHash_48": {
+    "project_id": "proj_043",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:eth_tx_order_dependence_minimal_49": {
+    "project_id": "proj_044",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:odds_and_evens_50": {
+    "project_id": "proj_045",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:crypto_roulette_51": {
+    "project_id": "proj_046",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "incorrect-equality",
+      "timestamp",
+      "uninitialized-storage",
+      "weak-prng"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:name_registrar_52": {
+    "project_id": "proj_047",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "uninitialized-storage"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:open_address_lottery_53": {
+    "project_id": "proj_048",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "incorrect-equality",
+      "timestamp",
+      "uninitialized-storage",
+      "weak-prng"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f_54": {
+    "project_id": "proj_049",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4_55": {
+    "project_id": "proj_050",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1_56": {
+    "project_id": "proj_049",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x4e73b32ed6c35f570686b89848e5f39f20ecc106_57": {
+    "project_id": "proj_049",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x561eac93c92360949ab1f1403323e6db345cbf31_58": {
+    "project_id": "proj_049",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839_59": {
+    "project_id": "proj_051",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth",
+      "shadowing-state",
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x7541b76cb60f4c60af330c208b0623b7f54bf615_60": {
+    "project_id": "proj_052",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x7a8721a9d64c74da899424c1b52acbf58ddc9782_61": {
+    "project_id": "proj_053",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x7b368c4e805c3870b6c49a3f1f49f69af8662cf3_62": {
+    "project_id": "proj_052",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x8c7777c45481dba411450c228cb692ac3d550344_63": {
+    "project_id": "proj_050",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x93c32845fae42c83a70e5f06214c8433665c2ab5_64": {
+    "project_id": "proj_052",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x941d225236464a25eb18076df7da6a91d0f95e9e_65": {
+    "project_id": "proj_050",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x96edbe868531bd23a6c05e9d0c424ea64fb1b78b_66": {
+    "project_id": "proj_054",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0xaae1f51cf3339f18b6d3f3bdc75a5facd744b0b8_67": {
+    "project_id": "proj_049",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0xb5e1b1ee15c6fa0e48fce100125569d430f1bd12_68": {
+    "project_id": "proj_050",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0xb93430ce38ac4a6bb47fb1fc085ea669353fd89e_69": {
+    "project_id": "proj_050",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0xbaf51e761510c1a11bf48dd87c0307ac8a8c8a4f_70": {
+    "project_id": "proj_050",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0xbe4041d55db380c5ae9d4a9b9703f1ed4e7e3888_71": {
+    "project_id": "proj_054",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0xcead721ef5b11f1a7b530171aab69b16c5e66b6e_72": {
+    "project_id": "proj_052",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0xf015c35649c82f5467c9c74b7f28ee67665aad68_73": {
+    "project_id": "proj_052",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:etherbank_74": {
+    "project_id": "proj_055",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:etherstore_75": {
+    "project_id": "proj_056",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:modifier_reentrancy_76": {
+    "project_id": "proj_057",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-no-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:reentrance_77": {
+    "project_id": "proj_058",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:reentrancy_dao_80": {
+    "project_id": "proj_061",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:reentrancy_insecure_81": {
+    "project_id": "proj_062",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:reentrancy_simple_82": {
+    "project_id": "proj_063",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:simple_dao_83": {
+    "project_id": "proj_064",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:spank_chain_payment_84": {
+    "project_id": "proj_065",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "incorrect-equality",
+      "reentrancy-eth",
+      "reentrancy-no-eth",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:short_address_example_85": {
+    "project_id": "proj_066",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "smartbugs-curated:ether_lotto_86": {
+    "project_id": "proj_067",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "incorrect-equality",
+      "timestamp",
+      "weak-prng"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:governmental_survey_87": {
+    "project_id": "proj_068",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "timestamp",
+      "unchecked-send"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:lottopollo_88": {
+    "project_id": "proj_069",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "timestamp",
+      "unchecked-send"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:roulette_89": {
+    "project_id": "proj_070",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "incorrect-equality",
+      "timestamp",
+      "weak-prng"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:timed_crowdsale_90": {
+    "project_id": "proj_071",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e_91": {
+    "project_id": "proj_072",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "unchecked-lowlevel",
+      "weak-prng"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x0cbe050f75bc8f8c2d6c0d249fea125fd6e1acc9_92": {
+    "project_id": "proj_073",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x19cf8481ea15427a98ba3cdd6d9e14690011ab10_93": {
+    "project_id": "proj_074",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "reentrancy-no-eth",
+      "unchecked-send"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x2972d548497286d18e92b5fa1f8f9139e5653fd2_94": {
+    "project_id": "proj_075",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x39cfd754c85023648bf003bea2dd498c5612abfa_95": {
+    "project_id": "proj_051",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "locked-ether",
+      "shadowing-state",
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x3a0e9acd953ffc0dd18d63603488846a6b8b2b01_96": {
+    "project_id": "proj_051",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "locked-ether",
+      "shadowing-state",
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859_97": {
+    "project_id": "proj_076",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2_98": {
+    "project_id": "proj_077",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x4051334adc52057aca763453820cb0e045076ef3_99": {
+    "project_id": "proj_075",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x4a66ad0bca2d700f11e1f2fc2c106f7d3264504c_100": {
+    "project_id": "proj_075",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x4b71ad9c1a84b9b643aa54fdd66e2dec96e8b152_101": {
+    "project_id": "proj_075",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x524960d55174d912768678d8c606b4d50b79d7b1_102": {
+    "project_id": "proj_078",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x52d2e0f9b01101a59b38a3d05c80b7618aeed984_103": {
+    "project_id": "proj_079",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x5aa88d2901c68fda244f1d0584400368d2c8e739_104": {
+    "project_id": "proj_076",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x610495793564aed0f9c7fc48dc4c7c9151d34fd6_105": {
+    "project_id": "proj_080",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839_106": {
+    "project_id": "proj_051",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth",
+      "shadowing-state",
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x663e4229142a27f00bafb5d087e1e730648314c3_107": {
+    "project_id": "proj_081",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "incorrect-equality",
+      "reentrancy-eth",
+      "reentrancy-no-eth",
+      "timestamp",
+      "unchecked-send",
+      "weak-prng"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x70f9eddb3931491aab1aeafbc1e7f1ca2a012db4_108": {
+    "project_id": "proj_082",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x78c2a1e91b52bca4130b6ed9edd9fbcfd4671c37_109": {
+    "project_id": "proj_077",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x7a4349a749e59a5736efb7826ee3496a2dfd5489_110": {
+    "project_id": "proj_082",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x7d09edb07d23acb532a82be3da5c17d9d85806b4_111": {
+    "project_id": "proj_072",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "unchecked-lowlevel",
+      "weak-prng"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x806a6bd219f162442d992bdc4ee6eba1f2c5a707_112": {
+    "project_id": "proj_082",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x84d9ec85c9c568eb332b7226a8f826d897e0a4a8_113": {
+    "project_id": "proj_083",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x8fd1e427396ddb511533cf9abdbebd0a7e08da35_115": {
+    "project_id": "proj_051",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "locked-ether",
+      "shadowing-state",
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x958a8f594101d2c0485a52319f29b2647f2ebc06_116": {
+    "project_id": "proj_085",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "timestamp",
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0x9d06cbafa865037a01d322d3f4222fa3e04e5488_117": {
+    "project_id": "proj_086",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "unchecked-send"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0xa1fceeff3acc57d257b917e30c4df661401d6431_118": {
+    "project_id": "proj_087",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0xa46edd6a9a93feec36576ee5048146870ea2c3ae_119": {
+    "project_id": "proj_075",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0xb0510d68f210b7db66e8c7c814f22680f2b8d1d6_120": {
+    "project_id": "proj_088",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77_121": {
+    "project_id": "proj_089",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "shadowing-state",
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0xb37f18af15bafb869a065b61fc83cfc44ed9cc27_122": {
+    "project_id": "proj_080",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0xb620cee6b52f96f3c6b253e6eea556aa2d214a99_123": {
+    "project_id": "proj_090",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "incorrect-equality",
+      "unchecked-lowlevel",
+      "weak-prng"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7_124": {
+    "project_id": "proj_091",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth",
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0xbaa3de6504690efb064420d89e871c27065cdd52_125": {
+    "project_id": "proj_089",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "shadowing-state",
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0xbebbfe5b549f5db6e6c78ca97cac19d1fb03082c_126": {
+    "project_id": "proj_089",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "shadowing-state",
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0xd2018bfaa266a9ec0a1a84b061640faa009def76_127": {
+    "project_id": "proj_082",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0xd5967fed03e85d1cce44cab284695b41bc675b5c_128": {
+    "project_id": "proj_075",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0xdb1c55f6926e7d847ddf8678905ad871a68199d2_129": {
+    "project_id": "proj_082",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0xe09b1ab8111c2729a76f16de96bc86a7af837928_130": {
+    "project_id": "proj_092",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "reentrancy-eth",
+      "unchecked-lowlevel",
+      "weak-prng"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0xe4eabdca81e31d9acbc4af76b30f532b6ed7f3bf_131": {
+    "project_id": "proj_082",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0xe82f0742a71a02b9e9ffc142fdcb6eb1ed06fb87_132": {
+    "project_id": "proj_082",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0xe894d54dca59cb53fe9cbc5155093605c7068220_133": {
+    "project_id": "proj_075",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0xec329ffc97d75fe03428ae155fc7793431487f63_134": {
+    "project_id": "proj_093",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-no-eth",
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0xf2570186500a46986f3139f65afedc2afe4f445d_135": {
+    "project_id": "proj_094",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0xf29ebe930a539a60279ace72c707cba851a57707_136": {
+    "project_id": "proj_095",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:0xf70d589d76eebdd7c12cc5eec99f8f6fa4233b9e_137": {
+    "project_id": "proj_082",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:etherpot_lotto_138": {
+    "project_id": "proj_096",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "unchecked-send",
+      "weak-prng"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:king_of_the_ether_throne_139": {
+    "project_id": "proj_097",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "divide-before-multiply",
+      "timestamp",
+      "unchecked-send"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:lotto_140": {
+    "project_id": "proj_098",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "unchecked-send",
+      "uninitialized-state"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:mishandled_141": {
+    "project_id": "proj_099",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "unchecked-send"
+    ],
+    "pred_vulnerable": 1
+  },
+  "smartbugs-curated:unchecked_return_value_142": {
+    "project_id": "proj_100",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "swc-registry-pairs:visibility_not_set_143": {
+    "project_id": "proj_101",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "swc-registry-pairs:visibility_not_set_fixed_144": {
+    "project_id": "proj_101",
+    "is_vulnerable_gt": 0,
+    "triggered_checks": [
+      "arbitrary-send-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "swc-registry-pairs:integer_overflow_mapping_sym_1_145": {
+    "project_id": "proj_020",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:integer_overflow_mapping_sym_1_fixed_146": {
+    "project_id": "proj_020",
+    "is_vulnerable_gt": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:integer_overflow_minimal_147": {
+    "project_id": "proj_019",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:integer_overflow_minimal_fixed_148": {
+    "project_id": "proj_019",
+    "is_vulnerable_gt": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:integer_overflow_mul_149": {
+    "project_id": "proj_021",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:integer_overflow_mul_fixed_150": {
+    "project_id": "proj_021",
+    "is_vulnerable_gt": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:integer_overflow_multitx_multifunc_feasible_151": {
+    "project_id": "proj_022",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:integer_overflow_multitx_multifunc_feasible_fixed_152": {
+    "project_id": "proj_022",
+    "is_vulnerable_gt": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:integer_overflow_multitx_onefunc_feasible_153": {
+    "project_id": "proj_022",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:integer_overflow_multitx_onefunc_feasible_fixed_154": {
+    "project_id": "proj_022",
+    "is_vulnerable_gt": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:overflow_simple_add_155": {
+    "project_id": "proj_023",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:overflow_simple_add_fixed_156": {
+    "project_id": "proj_023",
+    "is_vulnerable_gt": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:floating_pragma_157": {
+    "project_id": "proj_102",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:floating_pragma_fixed_158": {
+    "project_id": "proj_102",
+    "is_vulnerable_gt": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:semver_floating_pragma_159": {
+    "project_id": "proj_103",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:semver_floating_pragma_fixed_160": {
+    "project_id": "proj_103",
+    "is_vulnerable_gt": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:modifier_reentrancy_161": {
+    "project_id": "proj_104",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-no-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "swc-registry-pairs:modifier_reentrancy_fixed_162": {
+    "project_id": "proj_104",
+    "is_vulnerable_gt": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:simple_dao_163": {
+    "project_id": "proj_105",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "swc-registry-pairs:simple_dao_fixed_164": {
+    "project_id": "proj_105",
+    "is_vulnerable_gt": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:crypto_roulette_165": {
+    "project_id": "proj_046",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "incorrect-equality",
+      "timestamp",
+      "uninitialized-storage",
+      "weak-prng"
+    ],
+    "pred_vulnerable": 1
+  },
+  "swc-registry-pairs:crypto_roulette_fixed_166": {
+    "project_id": "proj_046",
+    "is_vulnerable_gt": 0,
+    "triggered_checks": [
+      "incorrect-equality",
+      "timestamp",
+      "weak-prng"
+    ],
+    "pred_vulnerable": 1
+  },
+  "swc-registry-pairs:gas_model_167": {
+    "project_id": "proj_106",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:gas_model_fixed_168": {
+    "project_id": "proj_106",
+    "is_vulnerable_gt": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:deprecated_simple_169": {
+    "project_id": "proj_107",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "suicidal",
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "swc-registry-pairs:deprecated_simple_fixed_170": {
+    "project_id": "proj_107",
+    "is_vulnerable_gt": 0,
+    "triggered_checks": [
+      "suicidal",
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "swc-registry-pairs:proxy_171": {
+    "project_id": "proj_010",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "controlled-delegatecall"
+    ],
+    "pred_vulnerable": 1
+  },
+  "swc-registry-pairs:proxy_fixed_172": {
+    "project_id": "proj_010",
+    "is_vulnerable_gt": 0,
+    "triggered_checks": [
+      "controlled-delegatecall"
+    ],
+    "pred_vulnerable": 1
+  },
+  "swc-registry-pairs:mycontract_173": {
+    "project_id": "proj_006",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "tx-origin"
+    ],
+    "pred_vulnerable": 1
+  },
+  "swc-registry-pairs:mycontract_fixed_174": {
+    "project_id": "proj_006",
+    "is_vulnerable_gt": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:transaction_malleablity_175": {
+    "project_id": "proj_108",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:transaction_malleablity_fixed_176": {
+    "project_id": "proj_108",
+    "is_vulnerable_gt": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:incorrect_constructor_name1_177": {
+    "project_id": "proj_003",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:incorrect_constructor_name1_fixed_178": {
+    "project_id": "proj_003",
+    "is_vulnerable_gt": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:incorrect_constructor_name2_179": {
+    "project_id": "proj_003",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:incorrect_constructor_name2_fixed_180": {
+    "project_id": "proj_003",
+    "is_vulnerable_gt": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:TokenSale_181": {
+    "project_id": "proj_109",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "shadowing-state"
+    ],
+    "pred_vulnerable": 1
+  },
+  "swc-registry-pairs:TokenSale_fixed_182": {
+    "project_id": "proj_109",
+    "is_vulnerable_gt": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:guess_the_random_number_183": {
+    "project_id": "proj_030",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "arbitrary-send-eth",
+      "incorrect-equality",
+      "timestamp"
+    ],
+    "pred_vulnerable": 1
+  },
+  "swc-registry-pairs:guess_the_random_number_fixed_184": {
+    "project_id": "proj_030",
+    "is_vulnerable_gt": 0,
+    "triggered_checks": [
+      "incorrect-equality"
+    ],
+    "pred_vulnerable": 1
+  },
+  "swc-registry-pairs:old_blockhash_185": {
+    "project_id": "proj_033",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:old_blockhash_fixed_186": {
+    "project_id": "proj_033",
+    "is_vulnerable_gt": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:requirement_simple_187": {
+    "project_id": "proj_110",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:requirement_simple_fixed_188": {
+    "project_id": "proj_110",
+    "is_vulnerable_gt": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:arbitrary_location_write_simple_189": {
+    "project_id": "proj_002",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:arbitrary_location_write_simple_fixed_190": {
+    "project_id": "proj_002",
+    "is_vulnerable_gt": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:relayer_191": {
+    "project_id": "proj_111",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:relayer_fixed_192": {
+    "project_id": "proj_111",
+    "is_vulnerable_gt": 0,
+    "triggered_checks": [
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  },
+  "swc-registry-pairs:unused_variables_195": {
+    "project_id": "proj_113",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:unused_variables_fixed_196": {
+    "project_id": "proj_113",
+    "is_vulnerable_gt": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:deposit_box_197": {
+    "project_id": "proj_114",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "locked-ether",
+      "uninitialized-state"
+    ],
+    "pred_vulnerable": 1
+  },
+  "swc-registry-pairs:deposit_box_fixed_198": {
+    "project_id": "proj_114",
+    "is_vulnerable_gt": 0,
+    "triggered_checks": [
+      "locked-ether"
+    ],
+    "pred_vulnerable": 1
+  },
+  "swc-registry-pairs:wallet_199": {
+    "project_id": "proj_115",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "locked-ether"
+    ],
+    "pred_vulnerable": 1
+  },
+  "swc-registry-pairs:wallet_fixed_200": {
+    "project_id": "proj_115",
+    "is_vulnerable_gt": 0,
+    "triggered_checks": [],
+    "pred_vulnerable": 0
+  },
+  "swc-registry-pairs:odd_even_201": {
+    "project_id": "proj_116",
+    "is_vulnerable_gt": 1,
+    "triggered_checks": [
+      "reentrancy-eth"
+    ],
+    "pred_vulnerable": 1
+  },
+  "swc-registry-pairs:odd_even_fixed_202": {
+    "project_id": "proj_116",
+    "is_vulnerable_gt": 0,
+    "triggered_checks": [
+      "reentrancy-eth",
+      "unchecked-lowlevel"
+    ],
+    "pred_vulnerable": 1
+  }
+}

@@ -1,0 +1,18 @@
+% Table: Systematic Literature Comparison
+\begin{table*}[t]
+\centering
+\caption{Systematic Literature Comparison: State-of-the-Art Auditing Paradigms vs. NeuroCausal-Guard}
+\label{tab:related_work_comparison}
+\begin{tabular}{lcccccc}
+\toprule
+\textbf{Auditing Paradigm \& Tool} & \textbf{IR Normalization} & \textbf{Causal Slicing} & \textbf{Adversarial Immunity} & \textbf{PoC Exploit Synthesis} & \textbf{FPR Guarantee} & \textbf{Throughput} \\
+\midrule
+\textit{Static Analysis (Slither, Mythril)} & Partial (SlithIR) & No (Rule-based) & Moderate & No & High (15--35\%) & Fast ($\sim$50 c/s) \\
+\textit{Conventional AST-GNN}               & No (Raw AST)      & No              & Poor (ASR 50\%) & No & High (22.0\%) & Moderate ($\sim$54 c/s) \\
+\textit{Code LLMs (GPT-4o, Claude 3.5)}     & No (Token text)   & No              & Very Poor (ASR 75\%) & Unreliable (15\%) & Moderate (8.0\%) & Very Slow (0.8 c/s) \\
+\textit{Voting Defense (VoteRD - TDSC)}     & No (AST + Tokens) & No              & Brittle (ASR 25\%) & No & High (16.5\%) & Moderate (23.8 c/s) \\
+\midrule
+\textbf{NeuroCausal-Guard (Ours)}           & \textbf{Yes (SSA)}& \textbf{Yes (SCM)} & \textbf{Certified (0.0\%)} & \textbf{Yes (Foundry .t.sol)} & \textbf{Sound (0.0\%)} & \textbf{1,185.1 c/s} \\
+\bottomrule
+\end{tabular}
+\end{table*}

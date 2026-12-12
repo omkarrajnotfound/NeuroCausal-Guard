@@ -1,0 +1,46 @@
+{
+  "historic_exploits": [
+    {
+      "id": "HACK-001",
+      "name": "The DAO",
+      "fork_block": 1718497,
+      "date": "2016-06-17",
+      "target_address": "0xBB9bc244D798123fDe783fCc1C72d3Bb8C189413",
+      "vulnerability_type": "Reentrancy",
+      "exploit_subtype": "Single-Function State Inversion in splitDAO",
+      "loss_usd": 60000000,
+      "loss_eth": 3600000,
+      "root_cause": "msg.sender.call.value() dispatched to child DAO proposal before balances were decremented in parent DAO.",
+      "security_sink": "p.recipient.call.value(amount)()",
+      "security_source": "msg.sender"
+    },
+    {
+      "id": "HACK-002",
+      "name": "Cream Finance",
+      "fork_block": 13499698,
+      "date": "2021-10-27",
+      "target_address": "0x2db3a8f7e2c963e00911b9771169fa4c70f66646",
+      "vulnerability_type": "Cross-Protocol Reentrancy",
+      "exploit_subtype": "ERC-777 tokensToSend Callback Manipulation with Flash Loans",
+      "loss_usd": 130000000,
+      "loss_eth": 34000,
+      "root_cause": "AMP token transfers invoke ERC-777 tokensToSend() callback, giving attacker reentrancy into Cream crToken lending market before borrow balances were updated.",
+      "security_sink": "doTransferOut(borrower, borrowAmount)",
+      "security_source": "borrower"
+    },
+    {
+      "id": "HACK-003",
+      "name": "Parity Multisig",
+      "fork_block": 4043801,
+      "date": "2017-07-19",
+      "target_address": "0xdEb229fbE4EC30de6E7338b3cE7A664F44299E02",
+      "vulnerability_type": "AccessControl",
+      "exploit_subtype": "Unprotected Library Initialization Takeover",
+      "loss_usd": 30000000,
+      "loss_eth": 153037,
+      "root_cause": "The wallet library contract had an uninitialized owner state; any caller could invoke initWallet() and set themselves as the sole multisig owner.",
+      "security_sink": "m_owners[0] = _owner",
+      "security_source": "msg.sender"
+    }
+  ]
+}

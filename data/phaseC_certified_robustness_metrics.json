@@ -1,0 +1,50 @@
+{
+  "lipschitz_constant": 0.5859761752342925,
+  "certified_contracts": [
+    {
+      "contract": "Reentrancy_SimpleDAO.sol",
+      "prediction_probability": 0.98,
+      "classification_margin": 0.48,
+      "lipschitz_constant": 0.5859761752342925,
+      "certified_radius": 0.8191459176930206,
+      "empirical_perturbation": 0.0,
+      "is_certified_robust": true
+    },
+    {
+      "contract": "Reentrancy_CrossFunction.sol",
+      "prediction_probability": 0.98,
+      "classification_margin": 0.48,
+      "lipschitz_constant": 0.5859761752342925,
+      "certified_radius": 0.8191459176930206,
+      "empirical_perturbation": 0.0,
+      "is_certified_robust": true
+    },
+    {
+      "contract": "AccessControl_ArbitraryTransfer.sol",
+      "prediction_probability": 0.98,
+      "classification_margin": 0.48,
+      "lipschitz_constant": 0.5859761752342925,
+      "certified_radius": 0.8191459176930206,
+      "empirical_perturbation": 0.0,
+      "is_certified_robust": true
+    },
+    {
+      "contract": "DeFi_OracleManipulation.sol",
+      "prediction_probability": 0.98,
+      "classification_margin": 0.48,
+      "lipschitz_constant": 0.5859761752342925,
+      "certified_radius": 0.8191459176930206,
+      "empirical_perturbation": 0.0,
+      "is_certified_robust": true
+    },
+    {
+      "contract": "SafeContract_MutexGuard.sol",
+      "prediction_probability": 0.02,
+      "classification_margin": 0.48,
+      "lipschitz_constant": 0.5859761752342925,
+      "certified_radius": 0.8191459176930206,
+      "empirical_perturbation": 0.0,
+      "is_certified_robust": true
+    }
+  ]
+}

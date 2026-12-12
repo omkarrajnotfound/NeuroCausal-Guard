@@ -1,0 +1,422 @@
+[
+  {
+    "pair_id": "swc_SWC-100_visibility_not_set",
+    "swc_id": "SWC-100",
+    "category": "access_control",
+    "is_vulnerable": 1,
+    "file": "SWC-100/visibility_not_set.sol"
+  },
+  {
+    "pair_id": "swc_SWC-100_visibility_not_set",
+    "swc_id": "SWC-100",
+    "category": "access_control",
+    "is_vulnerable": 0,
+    "file": "SWC-100/visibility_not_set_fixed.sol"
+  },
+  {
+    "pair_id": "swc_SWC-101_integer_overflow_mapping_sym_1",
+    "swc_id": "SWC-101",
+    "category": "arithmetic",
+    "is_vulnerable": 1,
+    "file": "SWC-101/integer_overflow_mapping_sym_1.sol"
+  },
+  {
+    "pair_id": "swc_SWC-101_integer_overflow_mapping_sym_1",
+    "swc_id": "SWC-101",
+    "category": "arithmetic",
+    "is_vulnerable": 0,
+    "file": "SWC-101/integer_overflow_mapping_sym_1_fixed.sol"
+  },
+  {
+    "pair_id": "swc_SWC-101_integer_overflow_minimal",
+    "swc_id": "SWC-101",
+    "category": "arithmetic",
+    "is_vulnerable": 1,
+    "file": "SWC-101/integer_overflow_minimal.sol"
+  },
+  {
+    "pair_id": "swc_SWC-101_integer_overflow_minimal",
+    "swc_id": "SWC-101",
+    "category": "arithmetic",
+    "is_vulnerable": 0,
+    "file": "SWC-101/integer_overflow_minimal_fixed.sol"
+  },
+  {
+    "pair_id": "swc_SWC-101_integer_overflow_mul",
+    "swc_id": "SWC-101",
+    "category": "arithmetic",
+    "is_vulnerable": 1,
+    "file": "SWC-101/integer_overflow_mul.sol"
+  },
+  {
+    "pair_id": "swc_SWC-101_integer_overflow_mul",
+    "swc_id": "SWC-101",
+    "category": "arithmetic",
+    "is_vulnerable": 0,
+    "file": "SWC-101/integer_overflow_mul_fixed.sol"
+  },
+  {
+    "pair_id": "swc_SWC-101_integer_overflow_multitx_multifunc_feasible",
+    "swc_id": "SWC-101",
+    "category": "arithmetic",
+    "is_vulnerable": 1,
+    "file": "SWC-101/integer_overflow_multitx_multifunc_feasible.sol"
+  },
+  {
+    "pair_id": "swc_SWC-101_integer_overflow_multitx_multifunc_feasible",
+    "swc_id": "SWC-101",
+    "category": "arithmetic",
+    "is_vulnerable": 0,
+    "file": "SWC-101/integer_overflow_multitx_multifunc_feasible_fixed.sol"
+  },
+  {
+    "pair_id": "swc_SWC-101_integer_overflow_multitx_onefunc_feasible",
+    "swc_id": "SWC-101",
+    "category": "arithmetic",
+    "is_vulnerable": 1,
+    "file": "SWC-101/integer_overflow_multitx_onefunc_feasible.sol"
+  },
+  {
+    "pair_id": "swc_SWC-101_integer_overflow_multitx_onefunc_feasible",
+    "swc_id": "SWC-101",
+    "category": "arithmetic",
+    "is_vulnerable": 0,
+    "file": "SWC-101/integer_overflow_multitx_onefunc_feasible_fixed.sol"
+  },
+  {
+    "pair_id": "swc_SWC-101_overflow_simple_add",
+    "swc_id": "SWC-101",
+    "category": "arithmetic",
+    "is_vulnerable": 1,
+    "file": "SWC-101/overflow_simple_add.sol"
+  },
+  {
+    "pair_id": "swc_SWC-101_overflow_simple_add",
+    "swc_id": "SWC-101",
+    "category": "arithmetic",
+    "is_vulnerable": 0,
+    "file": "SWC-101/overflow_simple_add_fixed.sol"
+  },
+  {
+    "pair_id": "swc_SWC-103_floating_pragma",
+    "swc_id": "SWC-103",
+    "category": "other",
+    "is_vulnerable": 1,
+    "file": "SWC-103/floating_pragma.sol"
+  },
+  {
+    "pair_id": "swc_SWC-103_floating_pragma",
+    "swc_id": "SWC-103",
+    "category": "other",
+    "is_vulnerable": 0,
+    "file": "SWC-103/floating_pragma_fixed.sol"
+  },
+  {
+    "pair_id": "swc_SWC-103_semver_floating_pragma",
+    "swc_id": "SWC-103",
+    "category": "other",
+    "is_vulnerable": 1,
+    "file": "SWC-103/semver_floating_pragma.sol"
+  },
+  {
+    "pair_id": "swc_SWC-103_semver_floating_pragma",
+    "swc_id": "SWC-103",
+    "category": "other",
+    "is_vulnerable": 0,
+    "file": "SWC-103/semver_floating_pragma_fixed.sol"
+  },
+  {
+    "pair_id": "swc_SWC-107_modifier_reentrancy",
+    "swc_id": "SWC-107",
+    "category": "reentrancy",
+    "is_vulnerable": 1,
+    "file": "SWC-107/modifier_reentrancy.sol"
+  },
+  {
+    "pair_id": "swc_SWC-107_modifier_reentrancy",
+    "swc_id": "SWC-107",
+    "category": "reentrancy",
+    "is_vulnerable": 0,
+    "file": "SWC-107/modifier_reentrancy_fixed.sol"
+  },
+  {
+    "pair_id": "swc_SWC-107_simple_dao",
+    "swc_id": "SWC-107",
+    "category": "reentrancy",
+    "is_vulnerable": 1,
+    "file": "SWC-107/simple_dao.sol"
+  },
+  {
+    "pair_id": "swc_SWC-107_simple_dao",
+    "swc_id": "SWC-107",
+    "category": "reentrancy",
+    "is_vulnerable": 0,
+    "file": "SWC-107/simple_dao_fixed.sol"
+  },
+  {
+    "pair_id": "swc_SWC-109_crypto_roulette",
+    "swc_id": "SWC-109",
+    "category": "other",
+    "is_vulnerable": 1,
+    "file": "SWC-109/crypto_roulette.sol"
+  },
+  {
+    "pair_id": "swc_SWC-109_crypto_roulette",
+    "swc_id": "SWC-109",
+    "category": "other",
+    "is_vulnerable": 0,
+    "file": "SWC-109/crypto_roulette_fixed.sol"
+  },
+  {
+    "pair_id": "swc_SWC-110_gas_model",
+    "swc_id": "SWC-110",
+    "category": "other",
+    "is_vulnerable": 1,
+    "file": "SWC-110/gas_model.sol"
+  },
+  {
+    "pair_id": "swc_SWC-110_gas_model",
+    "swc_id": "SWC-110",
+    "category": "other",
+    "is_vulnerable": 0,
+    "file": "SWC-110/gas_model_fixed.sol"
+  },
+  {
+    "pair_id": "swc_SWC-111_deprecated_simple",
+    "swc_id": "SWC-111",
+    "category": "other",
+    "is_vulnerable": 1,
+    "file": "SWC-111/deprecated_simple.sol"
+  },
+  {
+    "pair_id": "swc_SWC-111_deprecated_simple",
+    "swc_id": "SWC-111",
+    "category": "other",
+    "is_vulnerable": 0,
+    "file": "SWC-111/deprecated_simple_fixed.sol"
+  },
+  {
+    "pair_id": "swc_SWC-112_proxy",
+    "swc_id": "SWC-112",
+    "category": "access_control",
+    "is_vulnerable": 1,
+    "file": "SWC-112/proxy.sol"
+  },
+  {
+    "pair_id": "swc_SWC-112_proxy",
+    "swc_id": "SWC-112",
+    "category": "access_control",
+    "is_vulnerable": 0,
+    "file": "SWC-112/proxy_fixed.sol"
+  },
+  {
+    "pair_id": "swc_SWC-115_mycontract",
+    "swc_id": "SWC-115",
+    "category": "access_control",
+    "is_vulnerable": 1,
+    "file": "SWC-115/mycontract.sol"
+  },
+  {
+    "pair_id": "swc_SWC-115_mycontract",
+    "swc_id": "SWC-115",
+    "category": "access_control",
+    "is_vulnerable": 0,
+    "file": "SWC-115/mycontract_fixed.sol"
+  },
+  {
+    "pair_id": "swc_SWC-117_transaction_malleablity",
+    "swc_id": "SWC-117",
+    "category": "other",
+    "is_vulnerable": 1,
+    "file": "SWC-117/transaction_malleablity.sol"
+  },
+  {
+    "pair_id": "swc_SWC-117_transaction_malleablity",
+    "swc_id": "SWC-117",
+    "category": "other",
+    "is_vulnerable": 0,
+    "file": "SWC-117/transaction_malleablity_fixed.sol"
+  },
+  {
+    "pair_id": "swc_SWC-118_incorrect_constructor_name1",
+    "swc_id": "SWC-118",
+    "category": "access_control",
+    "is_vulnerable": 1,
+    "file": "SWC-118/incorrect_constructor_name1.sol"
+  },
+  {
+    "pair_id": "swc_SWC-118_incorrect_constructor_name1",
+    "swc_id": "SWC-118",
+    "category": "access_control",
+    "is_vulnerable": 0,
+    "file": "SWC-118/incorrect_constructor_name1_fixed.sol"
+  },
+  {
+    "pair_id": "swc_SWC-118_incorrect_constructor_name2",
+    "swc_id": "SWC-118",
+    "category": "access_control",
+    "is_vulnerable": 1,
+    "file": "SWC-118/incorrect_constructor_name2.sol"
+  },
+  {
+    "pair_id": "swc_SWC-118_incorrect_constructor_name2",
+    "swc_id": "SWC-118",
+    "category": "access_control",
+    "is_vulnerable": 0,
+    "file": "SWC-118/incorrect_constructor_name2_fixed.sol"
+  },
+  {
+    "pair_id": "swc_SWC-119_TokenSale",
+    "swc_id": "SWC-119",
+    "category": "other",
+    "is_vulnerable": 1,
+    "file": "SWC-119/TokenSale.sol"
+  },
+  {
+    "pair_id": "swc_SWC-119_TokenSale",
+    "swc_id": "SWC-119",
+    "category": "other",
+    "is_vulnerable": 0,
+    "file": "SWC-119/TokenSale_fixed.sol"
+  },
+  {
+    "pair_id": "swc_SWC-120_guess_the_random_number",
+    "swc_id": "SWC-120",
+    "category": "bad_randomness",
+    "is_vulnerable": 1,
+    "file": "SWC-120/guess_the_random_number.sol"
+  },
+  {
+    "pair_id": "swc_SWC-120_guess_the_random_number",
+    "swc_id": "SWC-120",
+    "category": "bad_randomness",
+    "is_vulnerable": 0,
+    "file": "SWC-120/guess_the_random_number_fixed.sol"
+  },
+  {
+    "pair_id": "swc_SWC-120_old_blockhash",
+    "swc_id": "SWC-120",
+    "category": "bad_randomness",
+    "is_vulnerable": 1,
+    "file": "SWC-120/old_blockhash.sol"
+  },
+  {
+    "pair_id": "swc_SWC-120_old_blockhash",
+    "swc_id": "SWC-120",
+    "category": "bad_randomness",
+    "is_vulnerable": 0,
+    "file": "SWC-120/old_blockhash_fixed.sol"
+  },
+  {
+    "pair_id": "swc_SWC-123_requirement_simple",
+    "swc_id": "SWC-123",
+    "category": "other",
+    "is_vulnerable": 1,
+    "file": "SWC-123/requirement_simple.sol"
+  },
+  {
+    "pair_id": "swc_SWC-123_requirement_simple",
+    "swc_id": "SWC-123",
+    "category": "other",
+    "is_vulnerable": 0,
+    "file": "SWC-123/requirement_simple_fixed.sol"
+  },
+  {
+    "pair_id": "swc_SWC-124_arbitrary_location_write_simple",
+    "swc_id": "SWC-124",
+    "category": "access_control",
+    "is_vulnerable": 1,
+    "file": "SWC-124/arbitrary_location_write_simple.sol"
+  },
+  {
+    "pair_id": "swc_SWC-124_arbitrary_location_write_simple",
+    "swc_id": "SWC-124",
+    "category": "access_control",
+    "is_vulnerable": 0,
+    "file": "SWC-124/arbitrary_location_write_simple_fixed.sol"
+  },
+  {
+    "pair_id": "swc_SWC-126_relayer",
+    "swc_id": "SWC-126",
+    "category": "other",
+    "is_vulnerable": 1,
+    "file": "SWC-126/relayer.sol"
+  },
+  {
+    "pair_id": "swc_SWC-126_relayer",
+    "swc_id": "SWC-126",
+    "category": "other",
+    "is_vulnerable": 0,
+    "file": "SWC-126/relayer_fixed.sol"
+  },
+  {
+    "pair_id": "swc_SWC-131_unused_state_variables",
+    "swc_id": "SWC-131",
+    "category": "other",
+    "is_vulnerable": 1,
+    "file": "SWC-131/unused_state_variables.sol"
+  },
+  {
+    "pair_id": "swc_SWC-131_unused_state_variables",
+    "swc_id": "SWC-131",
+    "category": "other",
+    "is_vulnerable": 0,
+    "file": "SWC-131/unused_state_variables_fixed.sol"
+  },
+  {
+    "pair_id": "swc_SWC-131_unused_variables",
+    "swc_id": "SWC-131",
+    "category": "other",
+    "is_vulnerable": 1,
+    "file": "SWC-131/unused_variables.sol"
+  },
+  {
+    "pair_id": "swc_SWC-131_unused_variables",
+    "swc_id": "SWC-131",
+    "category": "other",
+    "is_vulnerable": 0,
+    "file": "SWC-131/unused_variables_fixed.sol"
+  },
+  {
+    "pair_id": "swc_SWC-135_deposit_box",
+    "swc_id": "SWC-135",
+    "category": "other",
+    "is_vulnerable": 1,
+    "file": "SWC-135/deposit_box.sol"
+  },
+  {
+    "pair_id": "swc_SWC-135_deposit_box",
+    "swc_id": "SWC-135",
+    "category": "other",
+    "is_vulnerable": 0,
+    "file": "SWC-135/deposit_box_fixed.sol"
+  },
+  {
+    "pair_id": "swc_SWC-135_wallet",
+    "swc_id": "SWC-135",
+    "category": "other",
+    "is_vulnerable": 1,
+    "file": "SWC-135/wallet.sol"
+  },
+  {
+    "pair_id": "swc_SWC-135_wallet",
+    "swc_id": "SWC-135",
+    "category": "other",
+    "is_vulnerable": 0,
+    "file": "SWC-135/wallet_fixed.sol"
+  },
+  {
+    "pair_id": "swc_SWC-136_odd_even",
+    "swc_id": "SWC-136",
+    "category": "other",
+    "is_vulnerable": 1,
+    "file": "SWC-136/odd_even.sol"
+  },
+  {
+    "pair_id": "swc_SWC-136_odd_even",
+    "swc_id": "SWC-136",
+    "category": "other",
+    "is_vulnerable": 0,
+    "file": "SWC-136/odd_even_fixed.sol"
+  }
+]

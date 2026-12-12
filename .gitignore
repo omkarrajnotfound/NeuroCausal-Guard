@@ -1,0 +1,40 @@
+# Python & Virtual Environments
+.venv/
+.venv_eval/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Huge External Datasets (re-clone locally via instructions in README.md)
+external_benchmarks/
+
+# Large Extracted Graph Caches (>100 MB GitHub limit; regenerate locally with eval_pipeline_v2/ scripts)
+eval_pipeline_v2/stage2_dappscan/dappscan_graphs.json
+eval_pipeline_v2/stage2_dappscan/dappscan_mutants_graphs.json
+
+# Foundry / Solidity build artifacts
+cache/
+out/
+broadcast/
+
+# LaTeX Intermediate Build Files (keep .tex, .bib, figures, and compiled main.pdf)
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# OS / IDE / Secrets
+.DS_Store
+Thumbs.db
+*.env
+*.env.*
+*.pem
+*.key

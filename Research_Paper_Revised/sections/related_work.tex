@@ -1,0 +1,11 @@
+\section{Related Work}
+\label{sec:related_work}
+
+\subsection{Static and Dynamic Smart Contract Analysis}
+Symbolic and static analysis tools inspect EVM bytecode or Solidity ASTs/IRs for vulnerability patterns. Oyente~\cite{luu2016making} pioneered symbolic execution for Ethereum contracts, Securify~\cite{tsankov2018securify} introduced stratified compliance/violation patterns over dependency graphs, and Slither~\cite{feist2019slither} provides SSA-based SlithIR analysis. Hybrid fuzzers such as ConFuzzius~\cite{torres2021confuzzius} combine evolutionary fuzzing with dataflow tracking. DeFiRanger~\cite{wu2024defiranger} lifts transaction cash-flow trees to detect DeFi price-manipulation attacks. While static tools are deterministic, they rely on hand-crafted rules; conversely, dynamic fuzzers require executable deployment harnesses.
+
+\subsection{Learning-Based Vulnerability Detection}
+Sequence and transformer models such as CodeBERT~\cite{feng2020codebert}, GraphCodeBERT~\cite{guo2021graphcodebert}, and LineVul~\cite{fu2022linevul} learn vulnerability features from source tokens and dataflow edges. Graph-based detectors including DR-GCN/TMP~\cite{zhuang2020smart} and hybrid expert-knowledge GNNs~\cite{liu2021combining} encode contract control and data dependencies using graph neural networks. More recently, VoteRD~\cite{tong2026reentrancy} studied adversarial examples against reentrancy detectors and proposed a majority-voting defense. In contrast to voting over raw syntactic features, NeuroCausal-Guard investigates whether causal source-to-sink graph slicing combined with contrastive relational graph attention~\cite{schlichtkrull2018modeling,velickovic2018graph,oord2018representation} yields representations that are structurally insensitive to renaming and unreachable dead code.
+
+\subsection{Adversarial Robustness for Models of Code}
+Yefet et al.~\cite{yefet2020adversarial}, Bielik and Vechev~\cite{bielik2020adversarial}, and Srikant et al.~\cite{srikant2021generating} demonstrated that neural code models are vulnerable to semantics-preserving variable renaming and dead-code insertion. NeuroCausal-Guard applies source-to-sink reachability pruning before message passing, aiming to remove non-causal syntax noise prior to neural encoding rather than relying solely on adversarial data augmentation.

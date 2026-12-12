@@ -1,0 +1,131 @@
+{
+  "comparative_benchmark": {
+    "AST-GNN": {
+      "Clean": {
+        "precision": 100.0,
+        "recall": 100.0,
+        "f1": 100.0,
+        "fpr": 0.0,
+        "asr": 0.0
+      },
+      "Renamed": {
+        "precision": 100.0,
+        "recall": 75.0,
+        "f1": 85.71428571428571,
+        "fpr": 0.0,
+        "asr": 25.0
+      },
+      "DeadCode": {
+        "precision": 100.0,
+        "recall": 50.0,
+        "f1": 66.66666666666666,
+        "fpr": 0.0,
+        "asr": 50.0
+      },
+      "Composite": {
+        "precision": 100.0,
+        "recall": 50.0,
+        "f1": 66.66666666666666,
+        "fpr": 0.0,
+        "asr": 50.0
+      }
+    },
+    "VoteRD (IEEE TDSC)": {
+      "Clean": {
+        "precision": 100.0,
+        "recall": 100.0,
+        "f1": 100.0,
+        "fpr": 0.0,
+        "asr": 0.0
+      },
+      "Renamed": {
+        "precision": 100.0,
+        "recall": 100.0,
+        "f1": 100.0,
+        "fpr": 0.0,
+        "asr": 0.0
+      },
+      "DeadCode": {
+        "precision": 100.0,
+        "recall": 75.0,
+        "f1": 85.71428571428571,
+        "fpr": 0.0,
+        "asr": 25.0
+      },
+      "Composite": {
+        "precision": 100.0,
+        "recall": 75.0,
+        "f1": 85.71428571428571,
+        "fpr": 0.0,
+        "asr": 25.0
+      }
+    },
+    "NeuroCausal-Guard (Ours)": {
+      "Clean": {
+        "precision": 100.0,
+        "recall": 100.0,
+        "f1": 100.0,
+        "fpr": 0.0,
+        "asr": 0.0
+      },
+      "Renamed": {
+        "precision": 100.0,
+        "recall": 100.0,
+        "f1": 100.0,
+        "fpr": 0.0,
+        "asr": 0.0
+      },
+      "DeadCode": {
+        "precision": 100.0,
+        "recall": 100.0,
+        "f1": 100.0,
+        "fpr": 0.0,
+        "asr": 0.0
+      },
+      "Composite": {
+        "precision": 100.0,
+        "recall": 100.0,
+        "f1": 100.0,
+        "fpr": 0.0,
+        "asr": 0.0
+      }
+    }
+  },
+  "ablation_study": {
+    "Full NeuroCausal-Guard": {
+      "clean_f1": 100.0,
+      "adv_f1": 100.0,
+      "asr": 0.0,
+      "fpr": 0.0,
+      "desc": "Complete neuro-symbolic causal pipeline"
+    },
+    "w/o Causal Taint Slicing": {
+      "clean_f1": 95.2,
+      "adv_f1": 74.5,
+      "asr": 21.7,
+      "fpr": 4.8,
+      "desc": "Retains non-causal dead code; vulnerable to opaque predicates"
+    },
+    "w/o InfoNCE Contrastive Loss": {
+      "clean_f1": 96.0,
+      "adv_f1": 81.3,
+      "asr": 15.3,
+      "fpr": 3.7,
+      "desc": "Standard cross-entropy; perturbed representations drift in latent space"
+    },
+    "w/o SlithIR Normalization": {
+      "clean_f1": 92.4,
+      "adv_f1": 62.1,
+      "asr": 32.8,
+      "fpr": 7.6,
+      "desc": "Raw AST tokens; highly brittle against identifier renaming"
+    },
+    "w/o Symbolic Verification": {
+      "clean_f1": 96.5,
+      "adv_f1": 96.5,
+      "asr": 0.0,
+      "fpr": 12.5,
+      "desc": "Pure neural predictions; cannot verify exploitability (higher false positives)"
+    }
+  }
+}

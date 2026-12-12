@@ -1,0 +1,60 @@
+{
+  "benchmark_version": "1.0.0",
+  "contracts": [
+    {
+      "id": "SOL-001",
+      "filename": "Reentrancy_SimpleDAO.sol",
+      "contract_name": "SimpleDAO",
+      "vulnerabilities": ["Reentrancy"],
+      "vulnerability_subtype": "Single-Function State Inversion",
+      "vulnerable_function": "withdraw",
+      "security_source": "msg.sender",
+      "security_sink": "msg.sender.call{value: balance}(\"\")",
+      "ground_truth_label": 1
+    },
+    {
+      "id": "SOL-002",
+      "filename": "Reentrancy_CrossFunction.sol",
+      "contract_name": "CrossFunctionReentrancy",
+      "vulnerabilities": ["Reentrancy"],
+      "vulnerability_subtype": "Cross-Function State Sharing",
+      "vulnerable_function": "withdrawAll",
+      "security_source": "msg.sender",
+      "security_sink": "msg.sender.call{value: balance}(\"\")",
+      "ground_truth_label": 1
+    },
+    {
+      "id": "SOL-003",
+      "filename": "AccessControl_ArbitraryTransfer.sol",
+      "contract_name": "AccessControlVault",
+      "vulnerabilities": ["AccessControl"],
+      "vulnerability_subtype": "Missing Authorization Modifier",
+      "vulnerable_function": "changeOwner",
+      "security_source": "msg.sender",
+      "security_sink": "owner = newOwner",
+      "ground_truth_label": 1
+    },
+    {
+      "id": "SOL-004",
+      "filename": "DeFi_OracleManipulation.sol",
+      "contract_name": "LendingProtocol",
+      "vulnerabilities": ["OracleManipulation", "DeFiLogic"],
+      "vulnerability_subtype": "Spot Reserve Distortion",
+      "vulnerable_function": "borrow",
+      "security_source": "pool.getReserves()",
+      "security_sink": "msg.sender.call{value: borrowAmount}(\"\")",
+      "ground_truth_label": 1
+    },
+    {
+      "id": "SOL-005",
+      "filename": "SafeContract_MutexGuard.sol",
+      "contract_name": "SafeVault",
+      "vulnerabilities": [],
+      "vulnerability_subtype": "None",
+      "vulnerable_function": "None",
+      "security_source": "msg.sender",
+      "security_sink": "msg.sender.call{value: amount}(\"\")",
+      "ground_truth_label": 0
+    }
+  ]
+}

@@ -1,0 +1,2391 @@
+[
+  {
+    "contract_id": "smartbugs-curated:FibonacciBalance_0",
+    "project_id": "proj_v2_001",
+    "rel_path": "dataset/access_control/FibonacciBalance.sol",
+    "primary_category": "access_control",
+    "vulnerable_lines_count": 2,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 36,
+    "sliced_nodes": 16,
+    "raw_edges": 164,
+    "sliced_edges": 108,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "arbitrary-send-eth",
+      "controlled-delegatecall",
+      "uninitialized-state"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:arbitrary_location_write_simple_1",
+    "project_id": "proj_v2_002",
+    "rel_path": "dataset/access_control/arbitrary_location_write_simple.sol",
+    "primary_category": "access_control",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 0.0,
+    "raw_nodes": 31,
+    "sliced_nodes": 2,
+    "raw_edges": 234,
+    "sliced_edges": 2,
+    "fallback_mode": "intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:incorrect_constructor_name1_2",
+    "project_id": "proj_v2_003",
+    "rel_path": "dataset/access_control/incorrect_constructor_name1.sol",
+    "primary_category": "access_control",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 0.0,
+    "sliced_line_recall": 0.0,
+    "raw_nodes": 8,
+    "sliced_nodes": 6,
+    "raw_edges": 26,
+    "sliced_edges": 19,
+    "fallback_mode": "intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:incorrect_constructor_name2_3",
+    "project_id": "proj_v2_003",
+    "rel_path": "dataset/access_control/incorrect_constructor_name2.sol",
+    "primary_category": "access_control",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 0.0,
+    "sliced_line_recall": 0.0,
+    "raw_nodes": 8,
+    "sliced_nodes": 6,
+    "raw_edges": 26,
+    "sliced_edges": 19,
+    "fallback_mode": "intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:incorrect_constructor_name3_4",
+    "project_id": "proj_v2_003",
+    "rel_path": "dataset/access_control/incorrect_constructor_name3.sol",
+    "primary_category": "access_control",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 0.0,
+    "sliced_line_recall": 0.0,
+    "raw_nodes": 8,
+    "sliced_nodes": 6,
+    "raw_edges": 26,
+    "sliced_edges": 19,
+    "fallback_mode": "intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:mapping_write_5",
+    "project_id": "proj_v2_004",
+    "rel_path": "dataset/access_control/mapping_write.sol",
+    "primary_category": "access_control",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 0.0,
+    "raw_nodes": 20,
+    "sliced_nodes": 5,
+    "raw_edges": 71,
+    "sliced_edges": 7,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "uninitialized-state"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:multiowned_vulnerable_6",
+    "project_id": "proj_v2_005",
+    "rel_path": "dataset/access_control/multiowned_vulnerable.sol",
+    "primary_category": "access_control",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 0.0,
+    "sliced_line_recall": 0.0,
+    "raw_nodes": 33,
+    "sliced_nodes": 21,
+    "raw_edges": 157,
+    "sliced_edges": 131,
+    "fallback_mode": "intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:mycontract_7",
+    "project_id": "proj_v2_006",
+    "rel_path": "dataset/access_control/mycontract.sol",
+    "primary_category": "access_control",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 5,
+    "sliced_nodes": 5,
+    "raw_edges": 9,
+    "sliced_edges": 9,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "arbitrary-send-eth",
+      "tx-origin"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:parity_wallet_bug_2_9",
+    "project_id": "proj_v2_007",
+    "rel_path": "dataset/access_control/parity_wallet_bug_2.sol",
+    "primary_category": "access_control",
+    "vulnerable_lines_count": 2,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 0.0,
+    "raw_nodes": 442,
+    "sliced_nodes": 303,
+    "raw_edges": 4132,
+    "sliced_edges": 3617,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth",
+      "suicidal",
+      "timestamp"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:phishable_10",
+    "project_id": "proj_v2_008",
+    "rel_path": "dataset/access_control/phishable.sol",
+    "primary_category": "access_control",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 6,
+    "sliced_nodes": 4,
+    "raw_edges": 11,
+    "sliced_edges": 5,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "arbitrary-send-eth",
+      "tx-origin"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:proxy_11",
+    "project_id": "proj_v2_009",
+    "rel_path": "dataset/access_control/proxy.sol",
+    "primary_category": "access_control",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 0.0,
+    "raw_nodes": 3,
+    "sliced_nodes": 1,
+    "raw_edges": 2,
+    "sliced_edges": 0,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "controlled-delegatecall"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:rubixi_12",
+    "project_id": "proj_v2_010",
+    "rel_path": "dataset/access_control/rubixi.sol",
+    "primary_category": "access_control",
+    "vulnerable_lines_count": 2,
+    "raw_ir_line_recall": 0.5,
+    "sliced_line_recall": 0.5,
+    "raw_nodes": 154,
+    "sliced_nodes": 83,
+    "raw_edges": 1380,
+    "sliced_edges": 1089,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "divide-before-multiply",
+      "unchecked-send"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:simple_suicide_13",
+    "project_id": "proj_v2_011",
+    "rel_path": "dataset/access_control/simple_suicide.sol",
+    "primary_category": "access_control",
+    "vulnerable_lines_count": 2,
+    "raw_ir_line_recall": 0.5,
+    "sliced_line_recall": 0.5,
+    "raw_nodes": 1,
+    "sliced_nodes": 1,
+    "raw_edges": 0,
+    "sliced_edges": 0,
+    "fallback_mode": "full_graph_fallback",
+    "slither_checks": [
+      "suicidal"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:unprotected0_14",
+    "project_id": "proj_v2_012",
+    "rel_path": "dataset/access_control/unprotected0.sol",
+    "primary_category": "access_control",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 0.0,
+    "sliced_line_recall": 0.0,
+    "raw_nodes": 5,
+    "sliced_nodes": 2,
+    "raw_edges": 13,
+    "sliced_edges": 3,
+    "fallback_mode": "intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:wallet_02_refund_nosub_15",
+    "project_id": "proj_v2_013",
+    "rel_path": "dataset/access_control/wallet_02_refund_nosub.sol",
+    "primary_category": "access_control",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 26,
+    "sliced_nodes": 24,
+    "raw_edges": 131,
+    "sliced_edges": 127,
+    "fallback_mode": "intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:wallet_03_wrong_constructor_16",
+    "project_id": "proj_v2_013",
+    "rel_path": "dataset/access_control/wallet_03_wrong_constructor.sol",
+    "primary_category": "access_control",
+    "vulnerable_lines_count": 2,
+    "raw_ir_line_recall": 0.5,
+    "sliced_line_recall": 0.5,
+    "raw_nodes": 23,
+    "sliced_nodes": 21,
+    "raw_edges": 85,
+    "sliced_edges": 81,
+    "fallback_mode": "intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:wallet_04_confused_sign_17",
+    "project_id": "proj_v2_013",
+    "rel_path": "dataset/access_control/wallet_04_confused_sign.sol",
+    "primary_category": "access_control",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 23,
+    "sliced_nodes": 21,
+    "raw_edges": 85,
+    "sliced_edges": 81,
+    "fallback_mode": "intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:BECToken_18",
+    "project_id": "proj_v2_014",
+    "rel_path": "dataset/arithmetic/BECToken.sol",
+    "primary_category": "arithmetic",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 174,
+    "sliced_nodes": 101,
+    "raw_edges": 525,
+    "sliced_edges": 359,
+    "fallback_mode": "intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:insecure_transfer_19",
+    "project_id": "proj_v2_015",
+    "rel_path": "dataset/arithmetic/insecure_transfer.sol",
+    "primary_category": "arithmetic",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 10,
+    "sliced_nodes": 9,
+    "raw_edges": 35,
+    "sliced_edges": 33,
+    "fallback_mode": "intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:integer_overflow_1_20",
+    "project_id": "proj_v2_016",
+    "rel_path": "dataset/arithmetic/integer_overflow_1.sol",
+    "primary_category": "arithmetic",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 2,
+    "sliced_nodes": 2,
+    "raw_edges": 5,
+    "sliced_edges": 5,
+    "fallback_mode": "source0_intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:integer_overflow_add_21",
+    "project_id": "proj_v2_017",
+    "rel_path": "dataset/arithmetic/integer_overflow_add.sol",
+    "primary_category": "arithmetic",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 2,
+    "sliced_nodes": 2,
+    "raw_edges": 5,
+    "sliced_edges": 5,
+    "fallback_mode": "source0_intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:integer_overflow_benign_1_22",
+    "project_id": "proj_v2_017",
+    "rel_path": "dataset/arithmetic/integer_overflow_benign_1.sol",
+    "primary_category": "arithmetic",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 3,
+    "sliced_nodes": 1,
+    "raw_edges": 5,
+    "sliced_edges": 0,
+    "fallback_mode": "source0_intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:integer_overflow_mapping_sym_1_23",
+    "project_id": "proj_v2_018",
+    "rel_path": "dataset/arithmetic/integer_overflow_mapping_sym_1.sol",
+    "primary_category": "arithmetic",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 4,
+    "sliced_nodes": 3,
+    "raw_edges": 11,
+    "sliced_edges": 9,
+    "fallback_mode": "source0_intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:integer_overflow_minimal_24",
+    "project_id": "proj_v2_017",
+    "rel_path": "dataset/arithmetic/integer_overflow_minimal.sol",
+    "primary_category": "arithmetic",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 2,
+    "sliced_nodes": 2,
+    "raw_edges": 5,
+    "sliced_edges": 5,
+    "fallback_mode": "source0_intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:integer_overflow_mul_25",
+    "project_id": "proj_v2_017",
+    "rel_path": "dataset/arithmetic/integer_overflow_mul.sol",
+    "primary_category": "arithmetic",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 2,
+    "sliced_nodes": 2,
+    "raw_edges": 5,
+    "sliced_edges": 5,
+    "fallback_mode": "source0_intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:integer_overflow_multitx_multifunc_feasible_26",
+    "project_id": "proj_v2_017",
+    "rel_path": "dataset/arithmetic/integer_overflow_multitx_multifunc_feasible.sol",
+    "primary_category": "arithmetic",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 6,
+    "sliced_nodes": 4,
+    "raw_edges": 13,
+    "sliced_edges": 7,
+    "fallback_mode": "source0_intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:integer_overflow_multitx_onefunc_feasible_27",
+    "project_id": "proj_v2_017",
+    "rel_path": "dataset/arithmetic/integer_overflow_multitx_onefunc_feasible.sol",
+    "primary_category": "arithmetic",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 6,
+    "sliced_nodes": 6,
+    "raw_edges": 14,
+    "sliced_edges": 14,
+    "fallback_mode": "source0_intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:overflow_simple_add_28",
+    "project_id": "proj_v2_019",
+    "rel_path": "dataset/arithmetic/overflow_simple_add.sol",
+    "primary_category": "arithmetic",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 2,
+    "sliced_nodes": 2,
+    "raw_edges": 5,
+    "sliced_edges": 5,
+    "fallback_mode": "source0_intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:overflow_single_tx_29",
+    "project_id": "proj_v2_020",
+    "rel_path": "dataset/arithmetic/overflow_single_tx.sol",
+    "primary_category": "arithmetic",
+    "vulnerable_lines_count": 6,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 15,
+    "sliced_nodes": 9,
+    "raw_edges": 261,
+    "sliced_edges": 222,
+    "fallback_mode": "source0_intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:timelock_30",
+    "project_id": "proj_v2_021",
+    "rel_path": "dataset/arithmetic/timelock.sol",
+    "primary_category": "arithmetic",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 26,
+    "sliced_nodes": 24,
+    "raw_edges": 123,
+    "sliced_edges": 119,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "timestamp"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:token_31",
+    "project_id": "proj_v2_022",
+    "rel_path": "dataset/arithmetic/token.sol",
+    "primary_category": "arithmetic",
+    "vulnerable_lines_count": 2,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 20,
+    "sliced_nodes": 15,
+    "raw_edges": 103,
+    "sliced_edges": 87,
+    "fallback_mode": "intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:tokensalechallenge_32",
+    "project_id": "proj_v2_023",
+    "rel_path": "dataset/arithmetic/tokensalechallenge.sol",
+    "primary_category": "arithmetic",
+    "vulnerable_lines_count": 3,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 24,
+    "sliced_nodes": 17,
+    "raw_edges": 80,
+    "sliced_edges": 70,
+    "fallback_mode": "intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:blackjack_33",
+    "project_id": "proj_v2_024",
+    "rel_path": "dataset/bad_randomness/blackjack.sol",
+    "primary_category": "bad_randomness",
+    "vulnerable_lines_count": 3,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 0.0,
+    "raw_nodes": 386,
+    "sliced_nodes": 156,
+    "raw_edges": 10352,
+    "sliced_edges": 9446,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "weak-prng"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:etheraffle_34",
+    "project_id": "proj_v2_025",
+    "rel_path": "dataset/bad_randomness/etheraffle.sol",
+    "primary_category": "bad_randomness",
+    "vulnerable_lines_count": 6,
+    "raw_ir_line_recall": 0.8333,
+    "sliced_line_recall": 0.8333,
+    "raw_nodes": 161,
+    "sliced_nodes": 141,
+    "raw_edges": 904,
+    "sliced_edges": 786,
+    "fallback_mode": "intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:guess_the_random_number_35",
+    "project_id": "proj_v2_026",
+    "rel_path": "dataset/bad_randomness/guess_the_random_number.sol",
+    "primary_category": "bad_randomness",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 17,
+    "sliced_nodes": 13,
+    "raw_edges": 29,
+    "sliced_edges": 23,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "arbitrary-send-eth",
+      "incorrect-equality",
+      "timestamp"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:lottery_36",
+    "project_id": "proj_v2_027",
+    "rel_path": "dataset/bad_randomness/lottery.sol",
+    "primary_category": "bad_randomness",
+    "vulnerable_lines_count": 2,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 40,
+    "sliced_nodes": 19,
+    "raw_edges": 138,
+    "sliced_edges": 68,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "incorrect-equality"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:lucky_doubler_37",
+    "project_id": "proj_v2_028",
+    "rel_path": "dataset/bad_randomness/lucky_doubler.sol",
+    "primary_category": "bad_randomness",
+    "vulnerable_lines_count": 5,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 0.0,
+    "raw_nodes": 201,
+    "sliced_nodes": 124,
+    "raw_edges": 896,
+    "sliced_edges": 664,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "unchecked-send",
+      "weak-prng"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:old_blockhash_38",
+    "project_id": "proj_v2_029",
+    "rel_path": "dataset/bad_randomness/old_blockhash.sol",
+    "primary_category": "bad_randomness",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 36,
+    "sliced_nodes": 33,
+    "raw_edges": 133,
+    "sliced_edges": 129,
+    "fallback_mode": "intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:random_number_generator_39",
+    "project_id": "proj_v2_030",
+    "rel_path": "dataset/bad_randomness/random_number_generator.sol",
+    "primary_category": "bad_randomness",
+    "vulnerable_lines_count": 4,
+    "raw_ir_line_recall": 0.75,
+    "sliced_line_recall": 0.75,
+    "raw_nodes": 21,
+    "sliced_nodes": 1,
+    "raw_edges": 47,
+    "sliced_edges": 0,
+    "fallback_mode": "source0_intersection",
+    "slither_checks": [
+      "weak-prng"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:smart_billions_40",
+    "project_id": "proj_v2_031",
+    "rel_path": "dataset/bad_randomness/smart_billions.sol",
+    "primary_category": "bad_randomness",
+    "vulnerable_lines_count": 12,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 952,
+    "sliced_nodes": 549,
+    "raw_edges": 10587,
+    "sliced_edges": 9407,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "divide-before-multiply",
+      "incorrect-equality"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:auction_41",
+    "project_id": "proj_v2_032",
+    "rel_path": "dataset/denial_of_service/auction.sol",
+    "primary_category": "denial_of_service",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 10,
+    "sliced_nodes": 9,
+    "raw_edges": 27,
+    "sliced_edges": 25,
+    "fallback_mode": "intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:dos_address_42",
+    "project_id": "proj_v2_033",
+    "rel_path": "dataset/denial_of_service/dos_address.sol",
+    "primary_category": "denial_of_service",
+    "vulnerable_lines_count": 3,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 28,
+    "sliced_nodes": 24,
+    "raw_edges": 156,
+    "sliced_edges": 142,
+    "fallback_mode": "intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:dos_number_43",
+    "project_id": "proj_v2_034",
+    "rel_path": "dataset/denial_of_service/dos_number.sol",
+    "primary_category": "denial_of_service",
+    "vulnerable_lines_count": 5,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 34,
+    "sliced_nodes": 30,
+    "raw_edges": 250,
+    "sliced_edges": 230,
+    "fallback_mode": "source0_intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:dos_simple_44",
+    "project_id": "proj_v2_033",
+    "rel_path": "dataset/denial_of_service/dos_simple.sol",
+    "primary_category": "denial_of_service",
+    "vulnerable_lines_count": 2,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 22,
+    "sliced_nodes": 20,
+    "raw_edges": 64,
+    "sliced_edges": 63,
+    "fallback_mode": "intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:list_dos_45",
+    "project_id": "proj_v2_035",
+    "rel_path": "dataset/denial_of_service/list_dos.sol",
+    "primary_category": "denial_of_service",
+    "vulnerable_lines_count": 2,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 129,
+    "sliced_nodes": 102,
+    "raw_edges": 699,
+    "sliced_edges": 608,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "timestamp",
+      "unchecked-send"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:send_loop_46",
+    "project_id": "proj_v2_036",
+    "rel_path": "dataset/denial_of_service/send_loop.sol",
+    "primary_category": "denial_of_service",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 30,
+    "sliced_nodes": 29,
+    "raw_edges": 152,
+    "sliced_edges": 151,
+    "fallback_mode": "source0_intersection",
+    "slither_checks": [
+      "uninitialized-state"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:ERC20_47",
+    "project_id": "proj_v2_037",
+    "rel_path": "dataset/front_running/ERC20.sol",
+    "primary_category": "front_running",
+    "vulnerable_lines_count": 2,
+    "raw_ir_line_recall": 0.5,
+    "sliced_line_recall": 0.5,
+    "raw_nodes": 97,
+    "sliced_nodes": 51,
+    "raw_edges": 438,
+    "sliced_edges": 359,
+    "fallback_mode": "intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:FindThisHash_48",
+    "project_id": "proj_v2_038",
+    "rel_path": "dataset/front_running/FindThisHash.sol",
+    "primary_category": "front_running",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 0.0,
+    "raw_nodes": 5,
+    "sliced_nodes": 1,
+    "raw_edges": 8,
+    "sliced_edges": 0,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "arbitrary-send-eth"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:eth_tx_order_dependence_minimal_49",
+    "project_id": "proj_v2_039",
+    "rel_path": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+    "primary_category": "front_running",
+    "vulnerable_lines_count": 2,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 18,
+    "sliced_nodes": 18,
+    "raw_edges": 59,
+    "sliced_edges": 59,
+    "fallback_mode": "intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:odds_and_evens_50",
+    "project_id": "proj_v2_040",
+    "rel_path": "dataset/front_running/odds_and_evens.sol",
+    "primary_category": "front_running",
+    "vulnerable_lines_count": 2,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 39,
+    "sliced_nodes": 28,
+    "raw_edges": 107,
+    "sliced_edges": 82,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "arbitrary-send-eth"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:crypto_roulette_51",
+    "project_id": "proj_v2_041",
+    "rel_path": "dataset/other/crypto_roulette.sol",
+    "primary_category": "other",
+    "vulnerable_lines_count": 3,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 44,
+    "sliced_nodes": 28,
+    "raw_edges": 95,
+    "sliced_edges": 60,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "incorrect-equality",
+      "timestamp",
+      "uninitialized-storage",
+      "weak-prng"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:name_registrar_52",
+    "project_id": "proj_v2_042",
+    "rel_path": "dataset/other/name_registrar.sol",
+    "primary_category": "other",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 0.0,
+    "raw_nodes": 14,
+    "sliced_nodes": 2,
+    "raw_edges": 19,
+    "sliced_edges": 2,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "uninitialized-storage"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:open_address_lottery_53",
+    "project_id": "proj_v2_043",
+    "rel_path": "dataset/other/open_address_lottery.sol",
+    "primary_category": "other",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 84,
+    "sliced_nodes": 25,
+    "raw_edges": 184,
+    "sliced_edges": 59,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "incorrect-equality",
+      "timestamp",
+      "uninitialized-storage",
+      "weak-prng"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f_54",
+    "project_id": "proj_v2_044",
+    "rel_path": "dataset/reentrancy/0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f.sol",
+    "primary_category": "reentrancy",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 58,
+    "sliced_nodes": 46,
+    "raw_edges": 387,
+    "sliced_edges": 329,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4_55",
+    "project_id": "proj_v2_044",
+    "rel_path": "dataset/reentrancy/0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4.sol",
+    "primary_category": "reentrancy",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 48,
+    "sliced_nodes": 45,
+    "raw_edges": 355,
+    "sliced_edges": 320,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1_56",
+    "project_id": "proj_v2_044",
+    "rel_path": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+    "primary_category": "reentrancy",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 58,
+    "sliced_nodes": 46,
+    "raw_edges": 387,
+    "sliced_edges": 329,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x4e73b32ed6c35f570686b89848e5f39f20ecc106_57",
+    "project_id": "proj_v2_044",
+    "rel_path": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+    "primary_category": "reentrancy",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 58,
+    "sliced_nodes": 46,
+    "raw_edges": 391,
+    "sliced_edges": 329,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x561eac93c92360949ab1f1403323e6db345cbf31_58",
+    "project_id": "proj_v2_044",
+    "rel_path": "dataset/reentrancy/0x561eac93c92360949ab1f1403323e6db345cbf31.sol",
+    "primary_category": "reentrancy",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 56,
+    "sliced_nodes": 46,
+    "raw_edges": 385,
+    "sliced_edges": 329,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839_59",
+    "project_id": "proj_v2_045",
+    "rel_path": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+    "primary_category": "reentrancy",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 43,
+    "sliced_nodes": 29,
+    "raw_edges": 283,
+    "sliced_edges": 256,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth",
+      "shadowing-state",
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x7541b76cb60f4c60af330c208b0623b7f54bf615_60",
+    "project_id": "proj_v2_044",
+    "rel_path": "dataset/reentrancy/0x7541b76cb60f4c60af330c208b0623b7f54bf615.sol",
+    "primary_category": "reentrancy",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 68,
+    "sliced_nodes": 64,
+    "raw_edges": 375,
+    "sliced_edges": 340,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth",
+      "timestamp"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x7a8721a9d64c74da899424c1b52acbf58ddc9782_61",
+    "project_id": "proj_v2_044",
+    "rel_path": "dataset/reentrancy/0x7a8721a9d64c74da899424c1b52acbf58ddc9782.sol",
+    "primary_category": "reentrancy",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 55,
+    "sliced_nodes": 49,
+    "raw_edges": 423,
+    "sliced_edges": 376,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x7b368c4e805c3870b6c49a3f1f49f69af8662cf3_62",
+    "project_id": "proj_v2_044",
+    "rel_path": "dataset/reentrancy/0x7b368c4e805c3870b6c49a3f1f49f69af8662cf3.sol",
+    "primary_category": "reentrancy",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 68,
+    "sliced_nodes": 64,
+    "raw_edges": 375,
+    "sliced_edges": 340,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth",
+      "timestamp"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x8c7777c45481dba411450c228cb692ac3d550344_63",
+    "project_id": "proj_v2_044",
+    "rel_path": "dataset/reentrancy/0x8c7777c45481dba411450c228cb692ac3d550344.sol",
+    "primary_category": "reentrancy",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 48,
+    "sliced_nodes": 45,
+    "raw_edges": 355,
+    "sliced_edges": 320,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x93c32845fae42c83a70e5f06214c8433665c2ab5_64",
+    "project_id": "proj_v2_044",
+    "rel_path": "dataset/reentrancy/0x93c32845fae42c83a70e5f06214c8433665c2ab5.sol",
+    "primary_category": "reentrancy",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 68,
+    "sliced_nodes": 64,
+    "raw_edges": 375,
+    "sliced_edges": 340,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth",
+      "timestamp"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x941d225236464a25eb18076df7da6a91d0f95e9e_65",
+    "project_id": "proj_v2_044",
+    "rel_path": "dataset/reentrancy/0x941d225236464a25eb18076df7da6a91d0f95e9e.sol",
+    "primary_category": "reentrancy",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 52,
+    "sliced_nodes": 49,
+    "raw_edges": 366,
+    "sliced_edges": 331,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x96edbe868531bd23a6c05e9d0c424ea64fb1b78b_66",
+    "project_id": "proj_v2_044",
+    "rel_path": "dataset/reentrancy/0x96edbe868531bd23a6c05e9d0c424ea64fb1b78b.sol",
+    "primary_category": "reentrancy",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 73,
+    "sliced_nodes": 63,
+    "raw_edges": 384,
+    "sliced_edges": 328,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth",
+      "timestamp"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0xaae1f51cf3339f18b6d3f3bdc75a5facd744b0b8_67",
+    "project_id": "proj_v2_044",
+    "rel_path": "dataset/reentrancy/0xaae1f51cf3339f18b6d3f3bdc75a5facd744b0b8.sol",
+    "primary_category": "reentrancy",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 56,
+    "sliced_nodes": 46,
+    "raw_edges": 385,
+    "sliced_edges": 329,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0xb5e1b1ee15c6fa0e48fce100125569d430f1bd12_68",
+    "project_id": "proj_v2_044",
+    "rel_path": "dataset/reentrancy/0xb5e1b1ee15c6fa0e48fce100125569d430f1bd12.sol",
+    "primary_category": "reentrancy",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 48,
+    "sliced_nodes": 45,
+    "raw_edges": 355,
+    "sliced_edges": 320,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0xb93430ce38ac4a6bb47fb1fc085ea669353fd89e_69",
+    "project_id": "proj_v2_044",
+    "rel_path": "dataset/reentrancy/0xb93430ce38ac4a6bb47fb1fc085ea669353fd89e.sol",
+    "primary_category": "reentrancy",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 48,
+    "sliced_nodes": 45,
+    "raw_edges": 355,
+    "sliced_edges": 320,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0xbaf51e761510c1a11bf48dd87c0307ac8a8c8a4f_70",
+    "project_id": "proj_v2_044",
+    "rel_path": "dataset/reentrancy/0xbaf51e761510c1a11bf48dd87c0307ac8a8c8a4f.sol",
+    "primary_category": "reentrancy",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 48,
+    "sliced_nodes": 45,
+    "raw_edges": 355,
+    "sliced_edges": 320,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0xbe4041d55db380c5ae9d4a9b9703f1ed4e7e3888_71",
+    "project_id": "proj_v2_044",
+    "rel_path": "dataset/reentrancy/0xbe4041d55db380c5ae9d4a9b9703f1ed4e7e3888.sol",
+    "primary_category": "reentrancy",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 73,
+    "sliced_nodes": 63,
+    "raw_edges": 384,
+    "sliced_edges": 328,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth",
+      "timestamp"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0xcead721ef5b11f1a7b530171aab69b16c5e66b6e_72",
+    "project_id": "proj_v2_044",
+    "rel_path": "dataset/reentrancy/0xcead721ef5b11f1a7b530171aab69b16c5e66b6e.sol",
+    "primary_category": "reentrancy",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 68,
+    "sliced_nodes": 64,
+    "raw_edges": 375,
+    "sliced_edges": 340,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth",
+      "timestamp"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0xf015c35649c82f5467c9c74b7f28ee67665aad68_73",
+    "project_id": "proj_v2_044",
+    "rel_path": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+    "primary_category": "reentrancy",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 68,
+    "sliced_nodes": 64,
+    "raw_edges": 375,
+    "sliced_edges": 340,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth",
+      "timestamp"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:etherbank_74",
+    "project_id": "proj_v2_046",
+    "rel_path": "dataset/reentrancy/etherbank.sol",
+    "primary_category": "reentrancy",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 16,
+    "sliced_nodes": 10,
+    "raw_edges": 100,
+    "sliced_edges": 84,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:etherstore_75",
+    "project_id": "proj_v2_047",
+    "rel_path": "dataset/reentrancy/etherstore.sol",
+    "primary_category": "reentrancy",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 25,
+    "sliced_nodes": 22,
+    "raw_edges": 109,
+    "sliced_edges": 103,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth",
+      "timestamp"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:modifier_reentrancy_76",
+    "project_id": "proj_v2_048",
+    "rel_path": "dataset/reentrancy/modifier_reentrancy.sol",
+    "primary_category": "reentrancy",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 31,
+    "sliced_nodes": 11,
+    "raw_edges": 77,
+    "sliced_edges": 37,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-no-eth"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:reentrance_77",
+    "project_id": "proj_v2_049",
+    "rel_path": "dataset/reentrancy/reentrance.sol",
+    "primary_category": "reentrancy",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 17,
+    "sliced_nodes": 12,
+    "raw_edges": 155,
+    "sliced_edges": 139,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:reentrancy_dao_80",
+    "project_id": "proj_v2_052",
+    "rel_path": "dataset/reentrancy/reentrancy_dao.sol",
+    "primary_category": "reentrancy",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 19,
+    "sliced_nodes": 18,
+    "raw_edges": 98,
+    "sliced_edges": 97,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:reentrancy_insecure_81",
+    "project_id": "proj_v2_051",
+    "rel_path": "dataset/reentrancy/reentrancy_insecure.sol",
+    "primary_category": "reentrancy",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 9,
+    "sliced_nodes": 8,
+    "raw_edges": 21,
+    "sliced_edges": 20,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:reentrancy_simple_82",
+    "project_id": "proj_v2_046",
+    "rel_path": "dataset/reentrancy/reentrancy_simple.sol",
+    "primary_category": "reentrancy",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 16,
+    "sliced_nodes": 10,
+    "raw_edges": 138,
+    "sliced_edges": 121,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:simple_dao_83",
+    "project_id": "proj_v2_053",
+    "rel_path": "dataset/reentrancy/simple_dao.sol",
+    "primary_category": "reentrancy",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 17,
+    "sliced_nodes": 13,
+    "raw_edges": 156,
+    "sliced_edges": 142,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:spank_chain_payment_84",
+    "project_id": "proj_v2_054",
+    "rel_path": "dataset/reentrancy/spank_chain_payment.sol",
+    "primary_category": "reentrancy",
+    "vulnerable_lines_count": 2,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 1243,
+    "sliced_nodes": 906,
+    "raw_edges": 29817,
+    "sliced_edges": 28913,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "arbitrary-send-eth",
+      "incorrect-equality",
+      "reentrancy-eth",
+      "reentrancy-no-eth",
+      "timestamp"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:short_address_example_85",
+    "project_id": "proj_v2_055",
+    "rel_path": "dataset/short_addresses/short_address_example.sol",
+    "primary_category": "short_addresses",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 19,
+    "sliced_nodes": 9,
+    "raw_edges": 103,
+    "sliced_edges": 77,
+    "fallback_mode": "intersection",
+    "slither_checks": []
+  },
+  {
+    "contract_id": "smartbugs-curated:ether_lotto_86",
+    "project_id": "proj_v2_056",
+    "rel_path": "dataset/time_manipulation/ether_lotto.sol",
+    "primary_category": "time_manipulation",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 19,
+    "sliced_nodes": 17,
+    "raw_edges": 59,
+    "sliced_edges": 51,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "arbitrary-send-eth",
+      "incorrect-equality",
+      "timestamp",
+      "weak-prng"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:governmental_survey_87",
+    "project_id": "proj_v2_057",
+    "rel_path": "dataset/time_manipulation/governmental_survey.sol",
+    "primary_category": "time_manipulation",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 35,
+    "sliced_nodes": 18,
+    "raw_edges": 102,
+    "sliced_edges": 64,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "arbitrary-send-eth",
+      "timestamp",
+      "unchecked-send"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:lottopollo_88",
+    "project_id": "proj_v2_058",
+    "rel_path": "dataset/time_manipulation/lottopollo.sol",
+    "primary_category": "time_manipulation",
+    "vulnerable_lines_count": 2,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 0.5,
+    "raw_nodes": 20,
+    "sliced_nodes": 14,
+    "raw_edges": 31,
+    "sliced_edges": 21,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "arbitrary-send-eth",
+      "timestamp",
+      "unchecked-send"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:roulette_89",
+    "project_id": "proj_v2_059",
+    "rel_path": "dataset/time_manipulation/roulette.sol",
+    "primary_category": "time_manipulation",
+    "vulnerable_lines_count": 2,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 11,
+    "sliced_nodes": 11,
+    "raw_edges": 20,
+    "sliced_edges": 20,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "arbitrary-send-eth",
+      "incorrect-equality",
+      "timestamp",
+      "weak-prng"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:timed_crowdsale_90",
+    "project_id": "proj_v2_060",
+    "rel_path": "dataset/time_manipulation/timed_crowdsale.sol",
+    "primary_category": "time_manipulation",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 2,
+    "sliced_nodes": 2,
+    "raw_edges": 2,
+    "sliced_edges": 2,
+    "fallback_mode": "full_graph_fallback",
+    "slither_checks": [
+      "timestamp"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e_91",
+    "project_id": "proj_v2_061",
+    "rel_path": "dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 2,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 121,
+    "sliced_nodes": 61,
+    "raw_edges": 595,
+    "sliced_edges": 427,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "arbitrary-send-eth",
+      "unchecked-lowlevel",
+      "weak-prng"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x0cbe050f75bc8f8c2d6c0d249fea125fd6e1acc9_92",
+    "project_id": "proj_v2_062",
+    "rel_path": "dataset/unchecked_low_level_calls/0x0cbe050f75bc8f8c2d6c0d249fea125fd6e1acc9.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 1,
+    "sliced_nodes": 1,
+    "raw_edges": 0,
+    "sliced_edges": 0,
+    "fallback_mode": "source0_intersection",
+    "slither_checks": [
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x19cf8481ea15427a98ba3cdd6d9e14690011ab10_93",
+    "project_id": "proj_v2_063",
+    "rel_path": "dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 2,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 412,
+    "sliced_nodes": 231,
+    "raw_edges": 4652,
+    "sliced_edges": 4122,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "arbitrary-send-eth",
+      "reentrancy-no-eth",
+      "unchecked-send"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x2972d548497286d18e92b5fa1f8f9139e5653fd2_94",
+    "project_id": "proj_v2_064",
+    "rel_path": "dataset/unchecked_low_level_calls/0x2972d548497286d18e92b5fa1f8f9139e5653fd2.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 17,
+    "sliced_nodes": 16,
+    "raw_edges": 30,
+    "sliced_edges": 30,
+    "fallback_mode": "source0_intersection",
+    "slither_checks": [
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x39cfd754c85023648bf003bea2dd498c5612abfa_95",
+    "project_id": "proj_v2_045",
+    "rel_path": "dataset/unchecked_low_level_calls/0x39cfd754c85023648bf003bea2dd498c5612abfa.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 2,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 0.5,
+    "raw_nodes": 45,
+    "sliced_nodes": 31,
+    "raw_edges": 211,
+    "sliced_edges": 184,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "locked-ether",
+      "shadowing-state",
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x3a0e9acd953ffc0dd18d63603488846a6b8b2b01_96",
+    "project_id": "proj_v2_045",
+    "rel_path": "dataset/unchecked_low_level_calls/0x3a0e9acd953ffc0dd18d63603488846a6b8b2b01.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 2,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 0.5,
+    "raw_nodes": 47,
+    "sliced_nodes": 31,
+    "raw_edges": 213,
+    "sliced_edges": 184,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "locked-ether",
+      "shadowing-state",
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859_97",
+    "project_id": "proj_v2_065",
+    "rel_path": "dataset/unchecked_low_level_calls/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 15,
+    "sliced_nodes": 12,
+    "raw_edges": 30,
+    "sliced_edges": 15,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2_98",
+    "project_id": "proj_v2_065",
+    "rel_path": "dataset/unchecked_low_level_calls/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 19,
+    "sliced_nodes": 19,
+    "raw_edges": 48,
+    "sliced_edges": 48,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "arbitrary-send-eth",
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x4051334adc52057aca763453820cb0e045076ef3_99",
+    "project_id": "proj_v2_064",
+    "rel_path": "dataset/unchecked_low_level_calls/0x4051334adc52057aca763453820cb0e045076ef3.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 16,
+    "sliced_nodes": 15,
+    "raw_edges": 27,
+    "sliced_edges": 27,
+    "fallback_mode": "source0_intersection",
+    "slither_checks": [
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x4a66ad0bca2d700f11e1f2fc2c106f7d3264504c_100",
+    "project_id": "proj_v2_064",
+    "rel_path": "dataset/unchecked_low_level_calls/0x4a66ad0bca2d700f11e1f2fc2c106f7d3264504c.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 24,
+    "sliced_nodes": 23,
+    "raw_edges": 55,
+    "sliced_edges": 55,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x4b71ad9c1a84b9b643aa54fdd66e2dec96e8b152_101",
+    "project_id": "proj_v2_064",
+    "rel_path": "dataset/unchecked_low_level_calls/0x4b71ad9c1a84b9b643aa54fdd66e2dec96e8b152.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 16,
+    "sliced_nodes": 15,
+    "raw_edges": 27,
+    "sliced_edges": 27,
+    "fallback_mode": "source0_intersection",
+    "slither_checks": [
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x524960d55174d912768678d8c606b4d50b79d7b1_102",
+    "project_id": "proj_v2_066",
+    "rel_path": "dataset/unchecked_low_level_calls/0x524960d55174d912768678d8c606b4d50b79d7b1.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 11,
+    "sliced_nodes": 5,
+    "raw_edges": 16,
+    "sliced_edges": 7,
+    "fallback_mode": "source0_intersection",
+    "slither_checks": [
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x52d2e0f9b01101a59b38a3d05c80b7618aeed984_103",
+    "project_id": "proj_v2_067",
+    "rel_path": "dataset/unchecked_low_level_calls/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 0.0,
+    "raw_nodes": 18,
+    "sliced_nodes": 11,
+    "raw_edges": 86,
+    "sliced_edges": 75,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "arbitrary-send-eth",
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x5aa88d2901c68fda244f1d0584400368d2c8e739_104",
+    "project_id": "proj_v2_065",
+    "rel_path": "dataset/unchecked_low_level_calls/0x5aa88d2901c68fda244f1d0584400368d2c8e739.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 15,
+    "sliced_nodes": 12,
+    "raw_edges": 30,
+    "sliced_edges": 15,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x610495793564aed0f9c7fc48dc4c7c9151d34fd6_105",
+    "project_id": "proj_v2_068",
+    "rel_path": "dataset/unchecked_low_level_calls/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 0.0,
+    "raw_nodes": 15,
+    "sliced_nodes": 1,
+    "raw_edges": 23,
+    "sliced_edges": 0,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839_106",
+    "project_id": "proj_v2_045",
+    "rel_path": "dataset/unchecked_low_level_calls/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 0.0,
+    "raw_nodes": 43,
+    "sliced_nodes": 29,
+    "raw_edges": 283,
+    "sliced_edges": 256,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth",
+      "shadowing-state",
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x663e4229142a27f00bafb5d087e1e730648314c3_107",
+    "project_id": "proj_v2_069",
+    "rel_path": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 3,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 0.6667,
+    "raw_nodes": 1474,
+    "sliced_nodes": 576,
+    "raw_edges": 8347,
+    "sliced_edges": 5740,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "arbitrary-send-eth",
+      "incorrect-equality",
+      "reentrancy-eth",
+      "reentrancy-no-eth",
+      "timestamp",
+      "unchecked-send",
+      "weak-prng"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x70f9eddb3931491aab1aeafbc1e7f1ca2a012db4_108",
+    "project_id": "proj_v2_065",
+    "rel_path": "dataset/unchecked_low_level_calls/0x70f9eddb3931491aab1aeafbc1e7f1ca2a012db4.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 18,
+    "sliced_nodes": 18,
+    "raw_edges": 45,
+    "sliced_edges": 45,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "arbitrary-send-eth",
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x78c2a1e91b52bca4130b6ed9edd9fbcfd4671c37_109",
+    "project_id": "proj_v2_065",
+    "rel_path": "dataset/unchecked_low_level_calls/0x78c2a1e91b52bca4130b6ed9edd9fbcfd4671c37.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 20,
+    "sliced_nodes": 20,
+    "raw_edges": 63,
+    "sliced_edges": 63,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "arbitrary-send-eth",
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x7a4349a749e59a5736efb7826ee3496a2dfd5489_110",
+    "project_id": "proj_v2_065",
+    "rel_path": "dataset/unchecked_low_level_calls/0x7a4349a749e59a5736efb7826ee3496a2dfd5489.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 19,
+    "sliced_nodes": 19,
+    "raw_edges": 60,
+    "sliced_edges": 60,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "arbitrary-send-eth",
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x7d09edb07d23acb532a82be3da5c17d9d85806b4_111",
+    "project_id": "proj_v2_061",
+    "rel_path": "dataset/unchecked_low_level_calls/0x7d09edb07d23acb532a82be3da5c17d9d85806b4.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 2,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 117,
+    "sliced_nodes": 57,
+    "raw_edges": 548,
+    "sliced_edges": 382,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "arbitrary-send-eth",
+      "unchecked-lowlevel",
+      "weak-prng"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x806a6bd219f162442d992bdc4ee6eba1f2c5a707_112",
+    "project_id": "proj_v2_065",
+    "rel_path": "dataset/unchecked_low_level_calls/0x806a6bd219f162442d992bdc4ee6eba1f2c5a707.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 18,
+    "sliced_nodes": 18,
+    "raw_edges": 45,
+    "sliced_edges": 45,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "arbitrary-send-eth",
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x84d9ec85c9c568eb332b7226a8f826d897e0a4a8_113",
+    "project_id": "proj_v2_070",
+    "rel_path": "dataset/unchecked_low_level_calls/0x84d9ec85c9c568eb332b7226a8f826d897e0a4a8.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 0.0,
+    "raw_nodes": 26,
+    "sliced_nodes": 15,
+    "raw_edges": 86,
+    "sliced_edges": 57,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x8fd1e427396ddb511533cf9abdbebd0a7e08da35_115",
+    "project_id": "proj_v2_045",
+    "rel_path": "dataset/unchecked_low_level_calls/0x8fd1e427396ddb511533cf9abdbebd0a7e08da35.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 2,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 0.5,
+    "raw_nodes": 47,
+    "sliced_nodes": 31,
+    "raw_edges": 213,
+    "sliced_edges": 184,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "locked-ether",
+      "shadowing-state",
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x958a8f594101d2c0485a52319f29b2647f2ebc06_116",
+    "project_id": "proj_v2_072",
+    "rel_path": "dataset/unchecked_low_level_calls/0x958a8f594101d2c0485a52319f29b2647f2ebc06.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 0.0,
+    "raw_nodes": 79,
+    "sliced_nodes": 51,
+    "raw_edges": 316,
+    "sliced_edges": 238,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "arbitrary-send-eth",
+      "timestamp",
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0x9d06cbafa865037a01d322d3f4222fa3e04e5488_117",
+    "project_id": "proj_v2_073",
+    "rel_path": "dataset/unchecked_low_level_calls/0x9d06cbafa865037a01d322d3f4222fa3e04e5488.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 2,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 49,
+    "sliced_nodes": 28,
+    "raw_edges": 143,
+    "sliced_edges": 104,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "unchecked-send"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0xa1fceeff3acc57d257b917e30c4df661401d6431_118",
+    "project_id": "proj_v2_074",
+    "rel_path": "dataset/unchecked_low_level_calls/0xa1fceeff3acc57d257b917e30c4df661401d6431.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 32,
+    "sliced_nodes": 9,
+    "raw_edges": 55,
+    "sliced_edges": 18,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0xa46edd6a9a93feec36576ee5048146870ea2c3ae_119",
+    "project_id": "proj_v2_064",
+    "rel_path": "dataset/unchecked_low_level_calls/0xa46edd6a9a93feec36576ee5048146870ea2c3ae.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 17,
+    "sliced_nodes": 16,
+    "raw_edges": 30,
+    "sliced_edges": 30,
+    "fallback_mode": "source0_intersection",
+    "slither_checks": [
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0xb0510d68f210b7db66e8c7c814f22680f2b8d1d6_120",
+    "project_id": "proj_v2_075",
+    "rel_path": "dataset/unchecked_low_level_calls/0xb0510d68f210b7db66e8c7c814f22680f2b8d1d6.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 5,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 119,
+    "sliced_nodes": 89,
+    "raw_edges": 833,
+    "sliced_edges": 779,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77_121",
+    "project_id": "proj_v2_076",
+    "rel_path": "dataset/unchecked_low_level_calls/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 24,
+    "sliced_nodes": 17,
+    "raw_edges": 53,
+    "sliced_edges": 41,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "shadowing-state",
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0xb37f18af15bafb869a065b61fc83cfc44ed9cc27_122",
+    "project_id": "proj_v2_068",
+    "rel_path": "dataset/unchecked_low_level_calls/0xb37f18af15bafb869a065b61fc83cfc44ed9cc27.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 0.0,
+    "raw_nodes": 15,
+    "sliced_nodes": 1,
+    "raw_edges": 23,
+    "sliced_edges": 0,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0xb620cee6b52f96f3c6b253e6eea556aa2d214a99_123",
+    "project_id": "proj_v2_077",
+    "rel_path": "dataset/unchecked_low_level_calls/0xb620cee6b52f96f3c6b253e6eea556aa2d214a99.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 3,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 101,
+    "sliced_nodes": 50,
+    "raw_edges": 377,
+    "sliced_edges": 195,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "incorrect-equality",
+      "unchecked-lowlevel",
+      "weak-prng"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7_124",
+    "project_id": "proj_v2_078",
+    "rel_path": "dataset/unchecked_low_level_calls/0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 11,
+    "sliced_nodes": 9,
+    "raw_edges": 76,
+    "sliced_edges": 73,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-eth",
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0xbaa3de6504690efb064420d89e871c27065cdd52_125",
+    "project_id": "proj_v2_076",
+    "rel_path": "dataset/unchecked_low_level_calls/0xbaa3de6504690efb064420d89e871c27065cdd52.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 24,
+    "sliced_nodes": 17,
+    "raw_edges": 53,
+    "sliced_edges": 41,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "shadowing-state",
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0xbebbfe5b549f5db6e6c78ca97cac19d1fb03082c_126",
+    "project_id": "proj_v2_076",
+    "rel_path": "dataset/unchecked_low_level_calls/0xbebbfe5b549f5db6e6c78ca97cac19d1fb03082c.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 24,
+    "sliced_nodes": 17,
+    "raw_edges": 53,
+    "sliced_edges": 41,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "shadowing-state",
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0xd2018bfaa266a9ec0a1a84b061640faa009def76_127",
+    "project_id": "proj_v2_065",
+    "rel_path": "dataset/unchecked_low_level_calls/0xd2018bfaa266a9ec0a1a84b061640faa009def76.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 18,
+    "sliced_nodes": 18,
+    "raw_edges": 45,
+    "sliced_edges": 45,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "arbitrary-send-eth",
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0xd5967fed03e85d1cce44cab284695b41bc675b5c_128",
+    "project_id": "proj_v2_064",
+    "rel_path": "dataset/unchecked_low_level_calls/0xd5967fed03e85d1cce44cab284695b41bc675b5c.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 16,
+    "sliced_nodes": 15,
+    "raw_edges": 27,
+    "sliced_edges": 27,
+    "fallback_mode": "source0_intersection",
+    "slither_checks": [
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0xdb1c55f6926e7d847ddf8678905ad871a68199d2_129",
+    "project_id": "proj_v2_065",
+    "rel_path": "dataset/unchecked_low_level_calls/0xdb1c55f6926e7d847ddf8678905ad871a68199d2.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 19,
+    "sliced_nodes": 19,
+    "raw_edges": 60,
+    "sliced_edges": 60,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "arbitrary-send-eth",
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0xe09b1ab8111c2729a76f16de96bc86a7af837928_130",
+    "project_id": "proj_v2_079",
+    "rel_path": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 351,
+    "sliced_nodes": 222,
+    "raw_edges": 2621,
+    "sliced_edges": 2167,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "arbitrary-send-eth",
+      "reentrancy-eth",
+      "unchecked-lowlevel",
+      "weak-prng"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0xe4eabdca81e31d9acbc4af76b30f532b6ed7f3bf_131",
+    "project_id": "proj_v2_065",
+    "rel_path": "dataset/unchecked_low_level_calls/0xe4eabdca81e31d9acbc4af76b30f532b6ed7f3bf.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 18,
+    "sliced_nodes": 18,
+    "raw_edges": 45,
+    "sliced_edges": 45,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "arbitrary-send-eth",
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0xe82f0742a71a02b9e9ffc142fdcb6eb1ed06fb87_132",
+    "project_id": "proj_v2_065",
+    "rel_path": "dataset/unchecked_low_level_calls/0xe82f0742a71a02b9e9ffc142fdcb6eb1ed06fb87.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 19,
+    "sliced_nodes": 19,
+    "raw_edges": 60,
+    "sliced_edges": 60,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "arbitrary-send-eth",
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0xe894d54dca59cb53fe9cbc5155093605c7068220_133",
+    "project_id": "proj_v2_064",
+    "rel_path": "dataset/unchecked_low_level_calls/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 19,
+    "sliced_nodes": 18,
+    "raw_edges": 33,
+    "sliced_edges": 33,
+    "fallback_mode": "source0_intersection",
+    "slither_checks": [
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0xec329ffc97d75fe03428ae155fc7793431487f63_134",
+    "project_id": "proj_v2_080",
+    "rel_path": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 0.0,
+    "raw_nodes": 113,
+    "sliced_nodes": 2,
+    "raw_edges": 822,
+    "sliced_edges": 3,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "reentrancy-no-eth",
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0xf2570186500a46986f3139f65afedc2afe4f445d_135",
+    "project_id": "proj_v2_081",
+    "rel_path": "dataset/unchecked_low_level_calls/0xf2570186500a46986f3139f65afedc2afe4f445d.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 11,
+    "sliced_nodes": 10,
+    "raw_edges": 24,
+    "sliced_edges": 23,
+    "fallback_mode": "source0_intersection",
+    "slither_checks": [
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0xf29ebe930a539a60279ace72c707cba851a57707_136",
+    "project_id": "proj_v2_082",
+    "rel_path": "dataset/unchecked_low_level_calls/0xf29ebe930a539a60279ace72c707cba851a57707.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 7,
+    "sliced_nodes": 7,
+    "raw_edges": 17,
+    "sliced_edges": 17,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:0xf70d589d76eebdd7c12cc5eec99f8f6fa4233b9e_137",
+    "project_id": "proj_v2_065",
+    "rel_path": "dataset/unchecked_low_level_calls/0xf70d589d76eebdd7c12cc5eec99f8f6fa4233b9e.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 19,
+    "sliced_nodes": 19,
+    "raw_edges": 60,
+    "sliced_edges": 60,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "arbitrary-send-eth",
+      "unchecked-lowlevel"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:etherpot_lotto_138",
+    "project_id": "proj_v2_083",
+    "rel_path": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 2,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 172,
+    "sliced_nodes": 70,
+    "raw_edges": 3543,
+    "sliced_edges": 3089,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "unchecked-send",
+      "weak-prng"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:king_of_the_ether_throne_139",
+    "project_id": "proj_v2_084",
+    "rel_path": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 4,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 100,
+    "sliced_nodes": 87,
+    "raw_edges": 424,
+    "sliced_edges": 360,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "divide-before-multiply",
+      "timestamp",
+      "unchecked-send"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:lotto_140",
+    "project_id": "proj_v2_085",
+    "rel_path": "dataset/unchecked_low_level_calls/lotto.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 2,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 0.5,
+    "raw_nodes": 11,
+    "sliced_nodes": 1,
+    "raw_edges": 31,
+    "sliced_edges": 0,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "arbitrary-send-eth",
+      "unchecked-send",
+      "uninitialized-state"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:mishandled_141",
+    "project_id": "proj_v2_086",
+    "rel_path": "dataset/unchecked_low_level_calls/mishandled.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 1.0,
+    "raw_nodes": 7,
+    "sliced_nodes": 7,
+    "raw_edges": 18,
+    "sliced_edges": 18,
+    "fallback_mode": "intersection",
+    "slither_checks": [
+      "unchecked-send"
+    ]
+  },
+  {
+    "contract_id": "smartbugs-curated:unchecked_return_value_142",
+    "project_id": "proj_v2_087",
+    "rel_path": "dataset/unchecked_low_level_calls/unchecked_return_value.sol",
+    "primary_category": "unchecked_low_level_calls",
+    "vulnerable_lines_count": 1,
+    "raw_ir_line_recall": 1.0,
+    "sliced_line_recall": 0.0,
+    "raw_nodes": 3,
+    "sliced_nodes": 1,
+    "raw_edges": 2,
+    "sliced_edges": 0,
+    "fallback_mode": "source0_intersection",
+    "slither_checks": [
+      "unchecked-lowlevel"
+    ]
+  }
+]

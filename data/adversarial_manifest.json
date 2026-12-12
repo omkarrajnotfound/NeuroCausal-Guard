@@ -1,0 +1,110 @@
+{
+  "paired_instances": [
+    {
+      "clean_file": "AccessControl_ArbitraryTransfer.sol",
+      "adversarial_file": "AccessControl_ArbitraryTransfer_adv_renamed.sol",
+      "mutation_type": "IdentifierRenaming",
+      "mutations_count": 37,
+      "semantic_invariance_verified": true
+    },
+    {
+      "clean_file": "AccessControl_ArbitraryTransfer.sol",
+      "adversarial_file": "AccessControl_ArbitraryTransfer_adv_deadcode.sol",
+      "mutation_type": "DeadCodeOpaquePredicate",
+      "mutations_count": 1,
+      "semantic_invariance_verified": true
+    },
+    {
+      "clean_file": "AccessControl_ArbitraryTransfer.sol",
+      "adversarial_file": "AccessControl_ArbitraryTransfer_adv_composite.sol",
+      "mutation_type": "Composite_Rename_DeadCode",
+      "mutations_count": 38,
+      "semantic_invariance_verified": true
+    },
+    {
+      "clean_file": "DeFi_OracleManipulation.sol",
+      "adversarial_file": "DeFi_OracleManipulation_adv_renamed.sol",
+      "mutation_type": "IdentifierRenaming",
+      "mutations_count": 49,
+      "semantic_invariance_verified": true
+    },
+    {
+      "clean_file": "DeFi_OracleManipulation.sol",
+      "adversarial_file": "DeFi_OracleManipulation_adv_deadcode.sol",
+      "mutation_type": "DeadCodeOpaquePredicate",
+      "mutations_count": 1,
+      "semantic_invariance_verified": true
+    },
+    {
+      "clean_file": "DeFi_OracleManipulation.sol",
+      "adversarial_file": "DeFi_OracleManipulation_adv_composite.sol",
+      "mutation_type": "Composite_Rename_DeadCode",
+      "mutations_count": 50,
+      "semantic_invariance_verified": true
+    },
+    {
+      "clean_file": "Reentrancy_CrossFunction.sol",
+      "adversarial_file": "Reentrancy_CrossFunction_adv_renamed.sol",
+      "mutation_type": "IdentifierRenaming",
+      "mutations_count": 34,
+      "semantic_invariance_verified": true
+    },
+    {
+      "clean_file": "Reentrancy_CrossFunction.sol",
+      "adversarial_file": "Reentrancy_CrossFunction_adv_deadcode.sol",
+      "mutation_type": "DeadCodeOpaquePredicate",
+      "mutations_count": 1,
+      "semantic_invariance_verified": true
+    },
+    {
+      "clean_file": "Reentrancy_CrossFunction.sol",
+      "adversarial_file": "Reentrancy_CrossFunction_adv_composite.sol",
+      "mutation_type": "Composite_Rename_DeadCode",
+      "mutations_count": 35,
+      "semantic_invariance_verified": true
+    },
+    {
+      "clean_file": "Reentrancy_SimpleDAO.sol",
+      "adversarial_file": "Reentrancy_SimpleDAO_adv_renamed.sol",
+      "mutation_type": "IdentifierRenaming",
+      "mutations_count": 35,
+      "semantic_invariance_verified": true
+    },
+    {
+      "clean_file": "Reentrancy_SimpleDAO.sol",
+      "adversarial_file": "Reentrancy_SimpleDAO_adv_deadcode.sol",
+      "mutation_type": "DeadCodeOpaquePredicate",
+      "mutations_count": 1,
+      "semantic_invariance_verified": true
+    },
+    {
+      "clean_file": "Reentrancy_SimpleDAO.sol",
+      "adversarial_file": "Reentrancy_SimpleDAO_adv_composite.sol",
+      "mutation_type": "Composite_Rename_DeadCode",
+      "mutations_count": 36,
+      "semantic_invariance_verified": true
+    },
+    {
+      "clean_file": "SafeContract_MutexGuard.sol",
+      "adversarial_file": "SafeContract_MutexGuard_adv_renamed.sol",
+      "mutation_type": "IdentifierRenaming",
+      "mutations_count": 33,
+      "semantic_invariance_verified": true
+    },
+    {
+      "clean_file": "SafeContract_MutexGuard.sol",
+      "adversarial_file": "SafeContract_MutexGuard_adv_deadcode.sol",
+      "mutation_type": "DeadCodeOpaquePredicate",
+      "mutations_count": 1,
+      "semantic_invariance_verified": true
+    },
+    {
+      "clean_file": "SafeContract_MutexGuard.sol",
+      "adversarial_file": "SafeContract_MutexGuard_adv_composite.sol",
+      "mutation_type": "Composite_Rename_DeadCode",
+      "mutations_count": 34,
+      "semantic_invariance_verified": true
+    }
+  ],
+  "total_instances": 15
+}

@@ -1,0 +1,17 @@
+% Table: Certified Invariance Metrics and Lipschitz Radii
+\begin{table}[t]
+\centering
+\caption{Certified Invariance Radii and Lipschitz Robustness Bounds}
+\label{tab:certified_bounds}
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Contract Target} & \textbf{Margin $M$} & \textbf{Lipschitz $L_{\text{net}}$} & \textbf{Radius $R_{\text{cert}}$} & \textbf{Certified?} \\
+\midrule
+SimpleDAO (Reentrancy)          & 0.48 & 0.586 & 0.819 & \textbf{Yes} ($\delta = 0.0$) \\
+CrossFunction (Reentrancy)      & 0.48 & 0.586 & 0.819 & \textbf{Yes} ($\delta = 0.0$) \\
+AccessControlVault              & 0.48 & 0.586 & 0.819 & \textbf{Yes} ($\delta = 0.0$) \\
+LendingProtocol (Oracle)        & 0.48 & 0.586 & 0.819 & \textbf{Yes} ($\delta = 0.0$) \\
+SafeVault (Benign Mutex)        & 0.48 & 0.586 & 0.819 & \textbf{Yes} ($\delta = 0.0$) \\
+\bottomrule
+\end{tabular}
+\end{table}

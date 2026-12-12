@@ -1,0 +1,234 @@
+[
+  {
+    "pair_id": "swc_SWC-100_visibility_not_set",
+    "target_swc": "SWC-100",
+    "in_security_scope": true,
+    "vuln_sliced_nodes": 2,
+    "fixed_sliced_nodes": 1,
+    "sliced_tcpg_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-101_integer_overflow_mapping_sym_1",
+    "target_swc": "SWC-101",
+    "in_security_scope": true,
+    "vuln_sliced_nodes": 4,
+    "fixed_sliced_nodes": 6,
+    "sliced_tcpg_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-101_integer_overflow_minimal",
+    "target_swc": "SWC-101",
+    "in_security_scope": true,
+    "vuln_sliced_nodes": 2,
+    "fixed_sliced_nodes": 3,
+    "sliced_tcpg_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-101_integer_overflow_mul",
+    "target_swc": "SWC-101",
+    "in_security_scope": true,
+    "vuln_sliced_nodes": 2,
+    "fixed_sliced_nodes": 3,
+    "sliced_tcpg_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-101_integer_overflow_multitx_multifunc_feasible",
+    "target_swc": "SWC-101",
+    "in_security_scope": true,
+    "vuln_sliced_nodes": 6,
+    "fixed_sliced_nodes": 7,
+    "sliced_tcpg_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-101_integer_overflow_multitx_onefunc_feasible",
+    "target_swc": "SWC-101",
+    "in_security_scope": true,
+    "vuln_sliced_nodes": 6,
+    "fixed_sliced_nodes": 7,
+    "sliced_tcpg_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-101_overflow_simple_add",
+    "target_swc": "SWC-101",
+    "in_security_scope": true,
+    "vuln_sliced_nodes": 2,
+    "fixed_sliced_nodes": 3,
+    "sliced_tcpg_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-103_floating_pragma",
+    "target_swc": "SWC-103",
+    "in_security_scope": false,
+    "vuln_sliced_nodes": 0,
+    "fixed_sliced_nodes": 0,
+    "sliced_tcpg_changed": false
+  },
+  {
+    "pair_id": "swc_SWC-103_semver_floating_pragma",
+    "target_swc": "SWC-103",
+    "in_security_scope": false,
+    "vuln_sliced_nodes": 0,
+    "fixed_sliced_nodes": 0,
+    "sliced_tcpg_changed": false
+  },
+  {
+    "pair_id": "swc_SWC-107_modifier_reentrancy",
+    "target_swc": "SWC-107",
+    "in_security_scope": true,
+    "vuln_sliced_nodes": 16,
+    "fixed_sliced_nodes": 16,
+    "sliced_tcpg_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-107_simple_dao",
+    "target_swc": "SWC-107",
+    "in_security_scope": true,
+    "vuln_sliced_nodes": 16,
+    "fixed_sliced_nodes": 14,
+    "sliced_tcpg_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-109_crypto_roulette",
+    "target_swc": "SWC-109",
+    "in_security_scope": false,
+    "vuln_sliced_nodes": 40,
+    "fixed_sliced_nodes": 40,
+    "sliced_tcpg_changed": false
+  },
+  {
+    "pair_id": "swc_SWC-110_gas_model",
+    "target_swc": "SWC-110",
+    "in_security_scope": false,
+    "vuln_sliced_nodes": 5,
+    "fixed_sliced_nodes": 5,
+    "sliced_tcpg_changed": false
+  },
+  {
+    "pair_id": "swc_SWC-111_deprecated_simple",
+    "target_swc": "SWC-111",
+    "in_security_scope": false,
+    "vuln_sliced_nodes": 14,
+    "fixed_sliced_nodes": 16,
+    "sliced_tcpg_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-112_proxy",
+    "target_swc": "SWC-112",
+    "in_security_scope": true,
+    "vuln_sliced_nodes": 2,
+    "fixed_sliced_nodes": 8,
+    "sliced_tcpg_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-115_mycontract",
+    "target_swc": "SWC-115",
+    "in_security_scope": true,
+    "vuln_sliced_nodes": 5,
+    "fixed_sliced_nodes": 5,
+    "sliced_tcpg_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-117_transaction_malleablity",
+    "target_swc": "SWC-117",
+    "in_security_scope": false,
+    "vuln_sliced_nodes": 39,
+    "fixed_sliced_nodes": 37,
+    "sliced_tcpg_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-118_incorrect_constructor_name1",
+    "target_swc": "SWC-118",
+    "in_security_scope": true,
+    "vuln_sliced_nodes": 6,
+    "fixed_sliced_nodes": 6,
+    "sliced_tcpg_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-118_incorrect_constructor_name2",
+    "target_swc": "SWC-118",
+    "in_security_scope": true,
+    "vuln_sliced_nodes": 6,
+    "fixed_sliced_nodes": 6,
+    "sliced_tcpg_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-119_TokenSale",
+    "target_swc": "SWC-119",
+    "in_security_scope": true,
+    "vuln_sliced_nodes": 1,
+    "fixed_sliced_nodes": 2,
+    "sliced_tcpg_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-120_guess_the_random_number",
+    "target_swc": "SWC-120",
+    "in_security_scope": true,
+    "vuln_sliced_nodes": 13,
+    "fixed_sliced_nodes": 23,
+    "sliced_tcpg_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-120_old_blockhash",
+    "target_swc": "SWC-120",
+    "in_security_scope": true,
+    "vuln_sliced_nodes": 34,
+    "fixed_sliced_nodes": 40,
+    "sliced_tcpg_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-123_requirement_simple",
+    "target_swc": "SWC-123",
+    "in_security_scope": false,
+    "vuln_sliced_nodes": 3,
+    "fixed_sliced_nodes": 3,
+    "sliced_tcpg_changed": false
+  },
+  {
+    "pair_id": "swc_SWC-124_arbitrary_location_write_simple",
+    "target_swc": "SWC-124",
+    "in_security_scope": true,
+    "vuln_sliced_nodes": 31,
+    "fixed_sliced_nodes": 31,
+    "sliced_tcpg_changed": false
+  },
+  {
+    "pair_id": "swc_SWC-126_relayer",
+    "target_swc": "SWC-126",
+    "in_security_scope": false,
+    "vuln_sliced_nodes": 18,
+    "fixed_sliced_nodes": 18,
+    "sliced_tcpg_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-131_unused_variables",
+    "target_swc": "SWC-131",
+    "in_security_scope": false,
+    "vuln_sliced_nodes": 1,
+    "fixed_sliced_nodes": 1,
+    "sliced_tcpg_changed": false
+  },
+  {
+    "pair_id": "swc_SWC-135_deposit_box",
+    "target_swc": "SWC-135",
+    "in_security_scope": false,
+    "vuln_sliced_nodes": 4,
+    "fixed_sliced_nodes": 5,
+    "sliced_tcpg_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-135_wallet",
+    "target_swc": "SWC-135",
+    "in_security_scope": false,
+    "vuln_sliced_nodes": 15,
+    "fixed_sliced_nodes": 16,
+    "sliced_tcpg_changed": true
+  },
+  {
+    "pair_id": "swc_SWC-136_odd_even",
+    "target_swc": "SWC-136",
+    "in_security_scope": false,
+    "vuln_sliced_nodes": 27,
+    "fixed_sliced_nodes": 97,
+    "sliced_tcpg_changed": true
+  }
+]

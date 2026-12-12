@@ -1,0 +1,172 @@
+[
+  {
+    "a": "DAppSCAN-source/contracts/Blockchain Labs NZ-SynchroLife/synchrocoin-contracts-master/contracts/Migrations.sol",
+    "b": "DAppSCAN-source/contracts/Coinfabrik-EasyPool Smart Contract Security Audit/EasyPool-master/contracts/Migrations.sol",
+    "jaccard": 0.9394
+  },
+  {
+    "a": "DAppSCAN-source/contracts/Blockchain Labs NZ-SynchroLife/synchrocoin-contracts-master/contracts/Migrations.sol",
+    "b": "DAppSCAN-source/contracts/Hacken-Bolide-V1/contracts-9ca0cf09d7707bcbd942f0000f11059c5fb9c026/farming/contracts/libs/Migrations.sol",
+    "jaccard": 0.8182
+  },
+  {
+    "a": "DAppSCAN-source/contracts/Blockchain Labs NZ-SynchroLife/synchrocoin-contracts-master/contracts/Migrations.sol",
+    "b": "DAppSCAN-source/contracts/QuillAudits-Akropolis-Vesting/AkropolisToken-28a415392489a1a88073c3d0fd22b141f4d3170e/contracts/Migrations.sol",
+    "jaccard": 0.8824
+  },
+  {
+    "a": "DAppSCAN-source/contracts/Blockchain Labs NZ-SynchroLife/synchrocoin-contracts-master/contracts/Migrations.sol",
+    "b": "DAppSCAN-source/contracts/QuillAudits-AliumSwap Smart Contract/alium-swap-periphery-6aff4c5ad4695b77358eae0627c98d72621256bc/contracts/Migrations.sol",
+    "jaccard": 0.75
+  },
+  {
+    "a": "DAppSCAN-source/contracts/Callisto_Network-Axiemon Token Security Audit/code/BSCSCAN-0xC512261b8AE70260447A74aC7d94dAee150B90C0.sol",
+    "b": "DAppSCAN-source/contracts/Callisto_Network-Wildfire Token Security Audit/Wildfirebeb20-main/wildfire.sol",
+    "jaccard": 0.8911
+  },
+  {
+    "a": "DAppSCAN-source/contracts/Callisto_Network-Axiemon Token Security Audit/code/BSCSCAN-0xC512261b8AE70260447A74aC7d94dAee150B90C0.sol",
+    "b": "DAppSCAN-source/contracts/Hacken-SpaceDoge/SpaceDoge-b4170e5899e917f7ec6efe463e054068369fcdaa/SpaceDogeCoin.sol",
+    "jaccard": 0.8696
+  },
+  {
+    "a": "DAppSCAN-source/contracts/Callisto_Network-MaxiMine Token (MXM) Security Audit/code/code.sol",
+    "b": "DAppSCAN-source/contracts/QuillAudits-ZortCoin Smart Contract/ZortCoin/ZortCoin.sol",
+    "jaccard": 0.7642
+  },
+  {
+    "a": "DAppSCAN-source/contracts/Chainsecurity-Compound  cToken unredacted/compound-protocol-4a54ec5c55b66ea67d44b76f3056f0ed7229db8c/contracts/Comptroller.sol",
+    "b": "DAppSCAN-source/contracts/QuillAudits-C.R.E.A.M. Finance-Compound Protocol/compound-protocol-23a4ae93adc70334553f5a83429a4e967c1eefaa/contracts/Comptroller.sol",
+    "jaccard": 0.8075
+  },
+  {
+    "a": "DAppSCAN-source/contracts/Chainsulting-GSPI Club-project2/openzeppelin-contracts-3.2.0/contracts/access/AccessControl.sol",
+    "b": "DAppSCAN-source/contracts/Chainsulting-SWAPP Protocol-project1/openzeppelin-contracts-3.3.0/contracts/access/AccessControl.sol",
+    "jaccard": 0.9697
+  },
+  {
+    "a": "DAppSCAN-source/contracts/Cystack-AOC BEP-20 - v1.3/AOC_BEP0x53cB59f3Ee1035daD6b63F88d9150EA70a1f2605/contracts/AOC_BEP.sol",
+    "b": "DAppSCAN-source/contracts/Cystack-AOC ERC-20 V2 - v1.2/AOC_ERC200x41cc978FaE6f34B25553A498D1e245FDF944FF3E/contracts/AOC_ERC20.sol",
+    "jaccard": 0.9549
+  },
+  {
+    "a": "DAppSCAN-source/contracts/Hacken-Arkania Protocol/Code-4fe28aed2e2549ba649ed2edb6a11ef7d2ac73fd/Ania.sol",
+    "b": "DAppSCAN-source/contracts/Inspex-AutoStake, ThorusMaster & Token/contracts-ea34f1b89a39b89ae12ea6a0a5be0cad81cf464e/ThorusToken.sol",
+    "jaccard": 0.7448
+  },
+  {
+    "a": "DAppSCAN-source/contracts/Hacken-Arkania Protocol/Code-4fe28aed2e2549ba649ed2edb6a11ef7d2ac73fd/Ania.sol",
+    "b": "DAppSCAN-source/contracts/QuillAudits-Amplify Smart Contract/contracts-d8af5f11f3b6ab59d09a56ebc229012900dc1cc8/protocol/contracts/ERC20/ERC20.sol",
+    "jaccard": 0.7333
+  },
+  {
+    "a": "DAppSCAN-source/contracts/Hacken-Arkania Protocol/Code-4fe28aed2e2549ba649ed2edb6a11ef7d2ac73fd/Ania.sol",
+    "b": "DAppSCAN-source/contracts/QuillAudits-CoinDogg Smart Contract/code/CoinDogg.sol",
+    "jaccard": 0.7761
+  },
+  {
+    "a": "DAppSCAN-source/contracts/Hacken-Arkania Protocol/Code-4fe28aed2e2549ba649ed2edb6a11ef7d2ac73fd/Ania.sol",
+    "b": "DAppSCAN-source/contracts/QuillAudits-CronosPad Smart Contract/cronospad-1605d38fab314cab399093f756b41093fdbc859f/contracts/cronospad.sol",
+    "jaccard": 0.7465
+  },
+  {
+    "a": "DAppSCAN-source/contracts/Hacken-Galeon/code/code.sol",
+    "b": "DAppSCAN-source/contracts/QuillAudits-CoinDogg Smart Contract/code/CoinDogg.sol",
+    "jaccard": 0.7267
+  },
+  {
+    "a": "DAppSCAN-source/contracts/Hacken-SOAR-V1/code/SOAR.sol",
+    "b": "DAppSCAN-source/contracts/QuillAudits-BitDiamond Smart Contract/code/bitdiamond.sol",
+    "jaccard": 0.7604
+  },
+  {
+    "a": "DAppSCAN-source/contracts/ImmuneBytes-BonFi(Legendary)- Final Audit Report/code/Legendary_v9.sol",
+    "b": "DAppSCAN-source/contracts/ImmuneBytes-BonFi(Liquidity)-Audit Report/code/Liquidity_v9(1).sol",
+    "jaccard": 0.8118
+  },
+  {
+    "a": "DAppSCAN-source/contracts/Inspex-AutoStake, ThorusMaster & Token/contracts-ea34f1b89a39b89ae12ea6a0a5be0cad81cf464e/ThorusToken.sol",
+    "b": "DAppSCAN-source/contracts/QuillAudits-Bridge Network Smart Contract/bridgeToken-9636c155e8fcfff5cda8b609a77c7d4527b5b402/bridgeToken.sol",
+    "jaccard": 0.7195
+  },
+  {
+    "a": "DAppSCAN-source/contracts/Iosiro-CHAINSQUARE Smart Contract Audit/code/Etherscan-0xb41380174d0B06181513A5677b60200b93b5Efb4.sol",
+    "b": "DAppSCAN-source/contracts/Iosiro-FLUX Token Smart Contract Audit/code/Etherscan-0x54735d716995071585A4f6ba341a6Ded79756F09.sol",
+    "jaccard": 0.9439
+  },
+  {
+    "a": "DAppSCAN-source/contracts/Iosiro-CHAINSQUARE Smart Contract Audit/code/Etherscan-0xb41380174d0B06181513A5677b60200b93b5Efb4.sol",
+    "b": "DAppSCAN-source/contracts/Iosiro-KOK Token Smart Contract Audit/ERC-20-55a501fde12e782b99fe9d5756388c0de82f45ba/contract.sol",
+    "jaccard": 0.9266
+  },
+  {
+    "a": "DAppSCAN-source/contracts/Iosiro-CHAINSQUARE Smart Contract Audit/code/Etherscan-0xb41380174d0B06181513A5677b60200b93b5Efb4.sol",
+    "b": "DAppSCAN-source/contracts/Iosiro-TMC Token Smart Contract Audit/ERC20-Contract-b923cde02d2fd928760cc1e810410c2064fe1530/ERC20_Contract.sol",
+    "jaccard": 0.9352
+  },
+  {
+    "a": "DAppSCAN-source/contracts/PeckShield-Atlantis/atlantis-protocol-bsc-766acebba9316eced1c15abf6158b31f470a947f/contracts/AToken.sol",
+    "b": "DAppSCAN-source/contracts/PeckShield-IronLend/iron-lend-f9a669850885895215579e3c2ae8d7124f0ef5c8/src/RToken/RToken.sol",
+    "jaccard": 0.8468
+  },
+  {
+    "a": "DAppSCAN-source/contracts/PeckShield-Atlantis/atlantis-protocol-bsc-766acebba9316eced1c15abf6158b31f470a947f/contracts/AToken.sol",
+    "b": "DAppSCAN-source/contracts/PeckShield-Rikkei/rifi-protocol-b33243fb3a218cc195f0727fe1499cb57f5ea0b2/contracts/RToken.sol",
+    "jaccard": 0.8676
+  },
+  {
+    "a": "DAppSCAN-source/contracts/PeckShield-Atlantis/atlantis-protocol-bsc-766acebba9316eced1c15abf6158b31f470a947f/contracts/AToken.sol",
+    "b": "DAppSCAN-source/contracts/PeckShield-Venus/venus-protocol-48c7400f668116f5e5fa92299e28cf16b49b485c/contracts/VToken.sol",
+    "jaccard": 0.9128
+  },
+  {
+    "a": "DAppSCAN-source/contracts/PeckShield-ERC20_FAT/code/code.sol",
+    "b": "DAppSCAN-source/contracts/QuillAudits-FalconSwap Smart Contract/code/Falcons.sol",
+    "jaccard": 0.9611
+  },
+  {
+    "a": "DAppSCAN-source/contracts/QuillAudits-AVX Smart Contract/code/code.sol",
+    "b": "DAppSCAN-source/contracts/QuillAudits-CryptoGamez Smart Contract/CryptoGamez/CryptoGamez.sol",
+    "jaccard": 0.8767
+  },
+  {
+    "a": "DAppSCAN-source/contracts/QuillAudits-AVX Smart Contract/code/code.sol",
+    "b": "DAppSCAN-source/contracts/QuillAudits-GameZilla Token Smart Contract/code/GameZilla.sol",
+    "jaccard": 0.9275
+  },
+  {
+    "a": "DAppSCAN-source/contracts/QuillAudits-AVX Smart Contract/code/code.sol",
+    "b": "DAppSCAN-source/contracts/QuillAudits-MetaWaferse Smart Contract/code/MetaWaferse.sol",
+    "jaccard": 0.8
+  },
+  {
+    "a": "DAppSCAN-source/contracts/QuillAudits-Akt.io Smart Contract/code/Etherscan-0x70Cbf5E72A85B41808EF20f6EB05A9b8F223F220.sol",
+    "b": "DAppSCAN-source/contracts/QuillAudits-CronosPad Smart Contract/cronospad-1605d38fab314cab399093f756b41093fdbc859f/contracts/cronospad.sol",
+    "jaccard": 0.7633
+  },
+  {
+    "a": "DAppSCAN-source/contracts/QuillAudits-MGPToken Smart Contract/code/TokenDetail.sol",
+    "b": "DAppSCAN-source/contracts/QuillAudits-Magic Cube Smart Contract/code/TokenInfo.sol",
+    "jaccard": 0.8058
+  },
+  {
+    "a": "DAppSCAN-source/contracts/Smartdec-SONM Smart Contracts Security Analysis/core-8b349d25214c6c600f4724e3e9ed3dbc57f9ae63/blockchain/source/contracts/MultiSigWallet.sol",
+    "b": "DAppSCAN-source/contracts/Trail_of_Bits-0x-protocol/0x-monorepo-abd479dc68fa75719647db261130418725fd40d5/contracts/multisig/contracts/src/MultiSigWallet.sol",
+    "jaccard": 0.9643
+  },
+  {
+    "a": "DAppSCAN-source/contracts/Smartdec-SONM Smart Contracts Security Analysis/core-8b349d25214c6c600f4724e3e9ed3dbc57f9ae63/blockchain/source/contracts/MultiSigWallet.sol",
+    "b": "DAppSCAN-source/contracts/openzeppelin-Hubii_Token/ico-142f43f3bec4afd0ffff3fce06946cf67cb0272f/MultiSigWallet.sol",
+    "jaccard": 0.8571
+  },
+  {
+    "a": "DAppSCAN-source/contracts/Trail_of_Bits-0x-protocol/0x-monorepo-abd479dc68fa75719647db261130418725fd40d5/contracts/multisig/contracts/src/MultiSigWalletWithTimeLock.sol",
+    "b": "DAppSCAN-source/contracts/Trail_of_Bits-aztec/AZTEC-c3f49df54849cd2e91a9ba4937d895179e7c283d/packages/protocol/contracts/MultiSig/MultiSigWalletWithTimeLock.sol",
+    "jaccard": 0.8913
+  },
+  {
+    "a": "DAppSCAN-source/contracts/consensys-Gitcoin_Token_Distribution/governance-ee5e45a008d65021831de9f3e83053026f2a4dd2/contracts/GovernorAlpha.sol",
+    "b": "DAppSCAN-source/contracts/openzeppelin-Fei_Protocol/fei-protocol-core-29aeefddd97f31c7f2a598fb3dca3ef24dc0beb4/GovernorAlpha.sol",
+    "jaccard": 0.8725
+  }
+]

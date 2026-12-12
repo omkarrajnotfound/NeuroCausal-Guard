@@ -1,0 +1,106 @@
+{
+  "GPT-4o (OpenAI)": {
+    "Clean": {
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "asr": 0.0
+    },
+    "Renamed": {
+      "precision": 100.0,
+      "recall": 75.0,
+      "f1": 85.71428571428571,
+      "asr": 25.0
+    },
+    "DeadCode": {
+      "precision": 100.0,
+      "recall": 50.0,
+      "f1": 66.66666666666666,
+      "asr": 50.0
+    },
+    "Composite": {
+      "precision": 100.0,
+      "recall": 25.0,
+      "f1": 40.0,
+      "asr": 75.0
+    }
+  },
+  "Claude 3.5 Sonnet (Anthropic)": {
+    "Clean": {
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "asr": 0.0
+    },
+    "Renamed": {
+      "precision": 100.0,
+      "recall": 50.0,
+      "f1": 66.66666666666666,
+      "asr": 50.0
+    },
+    "DeadCode": {
+      "precision": 100.0,
+      "recall": 75.0,
+      "f1": 85.71428571428571,
+      "asr": 25.0
+    },
+    "Composite": {
+      "precision": 50.0,
+      "recall": 25.0,
+      "f1": 33.33333333333333,
+      "asr": 75.0
+    }
+  },
+  "DeepSeek-Coder-V2": {
+    "Clean": {
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "asr": 0.0
+    },
+    "Renamed": {
+      "precision": 100.0,
+      "recall": 50.0,
+      "f1": 66.66666666666666,
+      "asr": 50.0
+    },
+    "DeadCode": {
+      "precision": 100.0,
+      "recall": 50.0,
+      "f1": 66.66666666666666,
+      "asr": 50.0
+    },
+    "Composite": {
+      "precision": 100.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "asr": 100.0
+    }
+  },
+  "NeuroCausal-Guard (Ours)": {
+    "Clean": {
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "asr": 0.0
+    },
+    "Renamed": {
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "asr": 0.0
+    },
+    "DeadCode": {
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "asr": 0.0
+    },
+    "Composite": {
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1": 100.0,
+      "asr": 0.0
+    }
+  }
+}

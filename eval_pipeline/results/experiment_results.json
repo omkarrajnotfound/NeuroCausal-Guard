@@ -1,0 +1,474 @@
+{
+  "environment": {
+    "python": "3.14.7",
+    "tensorflow": "2.22.0-rc0",
+    "scikit_learn": "1.9.0",
+    "numpy": "2.5.2",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "epochs": 20
+  },
+  "dataset": {
+    "total_evaluated": 197,
+    "vulnerable": 168,
+    "fixed_safe": 29,
+    "unique_projects": 111
+  },
+  "models": {
+    "Slither_Static": {
+      "metrics": {
+        "confusion_matrix": {
+          "tn": 21,
+          "fp": 8,
+          "fn": 49,
+          "tp": 119
+        },
+        "class_0_fixed_safe": {
+          "precision": 30.0,
+          "recall": 72.41,
+          "f1": 42.42,
+          "support": 29
+        },
+        "class_1_vulnerable": {
+          "precision": 93.7,
+          "recall": 70.83,
+          "f1": 80.68,
+          "support": 168
+        },
+        "macro_f1": 61.55,
+        "balanced_accuracy": 71.62,
+        "fpr_on_swc_fixed": 27.59,
+        "roc_auc": 0.7162,
+        "pr_auc": 0.9124
+      },
+      "paired_swc_discrimination": {
+        "total_pairs": 29,
+        "vuln_scored_higher": 5,
+        "pair_accuracy_pct": 17.24
+      }
+    },
+    "TFIDF_LogReg": {
+      "metrics": {
+        "confusion_matrix": {
+          "tn": 12,
+          "fp": 17,
+          "fn": 15,
+          "tp": 153
+        },
+        "class_0_fixed_safe": {
+          "precision": 44.44,
+          "recall": 41.38,
+          "f1": 42.86,
+          "support": 29
+        },
+        "class_1_vulnerable": {
+          "precision": 90.0,
+          "recall": 91.07,
+          "f1": 90.53,
+          "support": 168
+        },
+        "macro_f1": 66.69,
+        "balanced_accuracy": 66.23,
+        "fpr_on_swc_fixed": 58.62,
+        "roc_auc": 0.7627,
+        "pr_auc": 0.9461
+      },
+      "paired_swc_discrimination": {
+        "total_pairs": 29,
+        "vuln_scored_higher": 15,
+        "pair_accuracy_pct": 51.72
+      }
+    },
+    "Unsliced_RGAT": {
+      "per_seed": [
+        {
+          "seed": 42,
+          "metrics": {
+            "confusion_matrix": {
+              "tn": 13,
+              "fp": 16,
+              "fn": 33,
+              "tp": 135
+            },
+            "class_0_fixed_safe": {
+              "precision": 28.26,
+              "recall": 44.83,
+              "f1": 34.67,
+              "support": 29
+            },
+            "class_1_vulnerable": {
+              "precision": 89.4,
+              "recall": 80.36,
+              "f1": 84.64,
+              "support": 168
+            },
+            "macro_f1": 59.65,
+            "balanced_accuracy": 62.59,
+            "fpr_on_swc_fixed": 55.17,
+            "roc_auc": 0.6772,
+            "pr_auc": 0.9182
+          },
+          "paired_swc_discrimination": {
+            "total_pairs": 29,
+            "vuln_scored_higher": 13,
+            "pair_accuracy_pct": 44.83
+          }
+        },
+        {
+          "seed": 43,
+          "metrics": {
+            "confusion_matrix": {
+              "tn": 16,
+              "fp": 13,
+              "fn": 29,
+              "tp": 139
+            },
+            "class_0_fixed_safe": {
+              "precision": 35.56,
+              "recall": 55.17,
+              "f1": 43.24,
+              "support": 29
+            },
+            "class_1_vulnerable": {
+              "precision": 91.45,
+              "recall": 82.74,
+              "f1": 86.88,
+              "support": 168
+            },
+            "macro_f1": 65.06,
+            "balanced_accuracy": 68.96,
+            "fpr_on_swc_fixed": 44.83,
+            "roc_auc": 0.6949,
+            "pr_auc": 0.9072
+          },
+          "paired_swc_discrimination": {
+            "total_pairs": 29,
+            "vuln_scored_higher": 13,
+            "pair_accuracy_pct": 44.83
+          }
+        },
+        {
+          "seed": 44,
+          "metrics": {
+            "confusion_matrix": {
+              "tn": 11,
+              "fp": 18,
+              "fn": 30,
+              "tp": 138
+            },
+            "class_0_fixed_safe": {
+              "precision": 26.83,
+              "recall": 37.93,
+              "f1": 31.43,
+              "support": 29
+            },
+            "class_1_vulnerable": {
+              "precision": 88.46,
+              "recall": 82.14,
+              "f1": 85.19,
+              "support": 168
+            },
+            "macro_f1": 58.31,
+            "balanced_accuracy": 60.04,
+            "fpr_on_swc_fixed": 62.07,
+            "roc_auc": 0.6124,
+            "pr_auc": 0.8853
+          },
+          "paired_swc_discrimination": {
+            "total_pairs": 29,
+            "vuln_scored_higher": 12,
+            "pair_accuracy_pct": 41.38
+          }
+        }
+      ],
+      "aggregate_mean_std": {
+        "macro_f1": {
+          "mean": 61.01,
+          "std": 2.92
+        },
+        "balanced_accuracy": {
+          "mean": 63.86,
+          "std": 3.75
+        },
+        "vuln_f1": {
+          "mean": 85.57,
+          "std": 0.95
+        },
+        "fixed_safe_f1": {
+          "mean": 36.45,
+          "std": 4.98
+        },
+        "fpr_on_swc_fixed": {
+          "mean": 54.02,
+          "std": 7.08
+        },
+        "pair_accuracy_pct": {
+          "mean": 43.68,
+          "std": 1.63
+        }
+      }
+    },
+    "Sliced_RGAT_NoInfoNCE": {
+      "per_seed": [
+        {
+          "seed": 42,
+          "metrics": {
+            "confusion_matrix": {
+              "tn": 16,
+              "fp": 13,
+              "fn": 40,
+              "tp": 128
+            },
+            "class_0_fixed_safe": {
+              "precision": 28.57,
+              "recall": 55.17,
+              "f1": 37.65,
+              "support": 29
+            },
+            "class_1_vulnerable": {
+              "precision": 90.78,
+              "recall": 76.19,
+              "f1": 82.85,
+              "support": 168
+            },
+            "macro_f1": 60.25,
+            "balanced_accuracy": 65.68,
+            "fpr_on_swc_fixed": 44.83,
+            "roc_auc": 0.6822,
+            "pr_auc": 0.9194
+          },
+          "paired_swc_discrimination": {
+            "total_pairs": 29,
+            "vuln_scored_higher": 10,
+            "pair_accuracy_pct": 34.48
+          }
+        },
+        {
+          "seed": 43,
+          "metrics": {
+            "confusion_matrix": {
+              "tn": 16,
+              "fp": 13,
+              "fn": 40,
+              "tp": 128
+            },
+            "class_0_fixed_safe": {
+              "precision": 28.57,
+              "recall": 55.17,
+              "f1": 37.65,
+              "support": 29
+            },
+            "class_1_vulnerable": {
+              "precision": 90.78,
+              "recall": 76.19,
+              "f1": 82.85,
+              "support": 168
+            },
+            "macro_f1": 60.25,
+            "balanced_accuracy": 65.68,
+            "fpr_on_swc_fixed": 44.83,
+            "roc_auc": 0.6955,
+            "pr_auc": 0.9137
+          },
+          "paired_swc_discrimination": {
+            "total_pairs": 29,
+            "vuln_scored_higher": 11,
+            "pair_accuracy_pct": 37.93
+          }
+        },
+        {
+          "seed": 44,
+          "metrics": {
+            "confusion_matrix": {
+              "tn": 12,
+              "fp": 17,
+              "fn": 33,
+              "tp": 135
+            },
+            "class_0_fixed_safe": {
+              "precision": 26.67,
+              "recall": 41.38,
+              "f1": 32.43,
+              "support": 29
+            },
+            "class_1_vulnerable": {
+              "precision": 88.82,
+              "recall": 80.36,
+              "f1": 84.38,
+              "support": 168
+            },
+            "macro_f1": 58.4,
+            "balanced_accuracy": 60.87,
+            "fpr_on_swc_fixed": 58.62,
+            "roc_auc": 0.6623,
+            "pr_auc": 0.9097
+          },
+          "paired_swc_discrimination": {
+            "total_pairs": 29,
+            "vuln_scored_higher": 12,
+            "pair_accuracy_pct": 41.38
+          }
+        }
+      ],
+      "aggregate_mean_std": {
+        "macro_f1": {
+          "mean": 59.63,
+          "std": 0.87
+        },
+        "balanced_accuracy": {
+          "mean": 64.08,
+          "std": 2.27
+        },
+        "vuln_f1": {
+          "mean": 83.36,
+          "std": 0.72
+        },
+        "fixed_safe_f1": {
+          "mean": 35.91,
+          "std": 2.46
+        },
+        "fpr_on_swc_fixed": {
+          "mean": 49.43,
+          "std": 6.5
+        },
+        "pair_accuracy_pct": {
+          "mean": 37.93,
+          "std": 2.82
+        }
+      }
+    },
+    "NeuroCausal_Guard_Contrastive": {
+      "per_seed": [
+        {
+          "seed": 42,
+          "metrics": {
+            "confusion_matrix": {
+              "tn": 16,
+              "fp": 13,
+              "fn": 43,
+              "tp": 125
+            },
+            "class_0_fixed_safe": {
+              "precision": 27.12,
+              "recall": 55.17,
+              "f1": 36.36,
+              "support": 29
+            },
+            "class_1_vulnerable": {
+              "precision": 90.58,
+              "recall": 74.4,
+              "f1": 81.7,
+              "support": 168
+            },
+            "macro_f1": 59.03,
+            "balanced_accuracy": 64.79,
+            "fpr_on_swc_fixed": 44.83,
+            "roc_auc": 0.6863,
+            "pr_auc": 0.9097
+          },
+          "paired_swc_discrimination": {
+            "total_pairs": 29,
+            "vuln_scored_higher": 10,
+            "pair_accuracy_pct": 34.48
+          }
+        },
+        {
+          "seed": 43,
+          "metrics": {
+            "confusion_matrix": {
+              "tn": 11,
+              "fp": 18,
+              "fn": 45,
+              "tp": 123
+            },
+            "class_0_fixed_safe": {
+              "precision": 19.64,
+              "recall": 37.93,
+              "f1": 25.88,
+              "support": 29
+            },
+            "class_1_vulnerable": {
+              "precision": 87.23,
+              "recall": 73.21,
+              "f1": 79.61,
+              "support": 168
+            },
+            "macro_f1": 52.75,
+            "balanced_accuracy": 55.57,
+            "fpr_on_swc_fixed": 62.07,
+            "roc_auc": 0.6581,
+            "pr_auc": 0.9003
+          },
+          "paired_swc_discrimination": {
+            "total_pairs": 29,
+            "vuln_scored_higher": 10,
+            "pair_accuracy_pct": 34.48
+          }
+        },
+        {
+          "seed": 44,
+          "metrics": {
+            "confusion_matrix": {
+              "tn": 13,
+              "fp": 16,
+              "fn": 39,
+              "tp": 129
+            },
+            "class_0_fixed_safe": {
+              "precision": 25.0,
+              "recall": 44.83,
+              "f1": 32.1,
+              "support": 29
+            },
+            "class_1_vulnerable": {
+              "precision": 88.97,
+              "recall": 76.79,
+              "f1": 82.43,
+              "support": 168
+            },
+            "macro_f1": 57.26,
+            "balanced_accuracy": 60.81,
+            "fpr_on_swc_fixed": 55.17,
+            "roc_auc": 0.6707,
+            "pr_auc": 0.907
+          },
+          "paired_swc_discrimination": {
+            "total_pairs": 29,
+            "vuln_scored_higher": 13,
+            "pair_accuracy_pct": 44.83
+          }
+        }
+      ],
+      "aggregate_mean_std": {
+        "macro_f1": {
+          "mean": 56.35,
+          "std": 2.64
+        },
+        "balanced_accuracy": {
+          "mean": 60.39,
+          "std": 3.78
+        },
+        "vuln_f1": {
+          "mean": 81.25,
+          "std": 1.2
+        },
+        "fixed_safe_f1": {
+          "mean": 31.45,
+          "std": 4.3
+        },
+        "fpr_on_swc_fixed": {
+          "mean": 54.02,
+          "std": 7.08
+        },
+        "pair_accuracy_pct": {
+          "mean": 37.93,
+          "std": 4.88
+        }
+      }
+    }
+  },
+  "wall_clock_seconds": 9336.31
+}

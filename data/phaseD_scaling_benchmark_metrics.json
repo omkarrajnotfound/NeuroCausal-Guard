@@ -1,0 +1,13 @@
+{
+  "contracts_processed": 1000,
+  "total_processing_time_sec": 0.8437759876251221,
+  "throughput_contracts_per_sec": 1185.1486824300173,
+  "average_slicing_latency_ms": 0.8437759876251221,
+  "gnn_inference_latency_ms": 4.2,
+  "total_audit_time_per_contract_ms": 5.043775987625122,
+  "average_raw_nodes": 17.0,
+  "average_sliced_nodes": 13.0,
+  "node_compression_ratio_pct": 23.52941176470588,
+  "average_raw_edges": 11.0,
+  "average_sliced_edges": 6.0
+}

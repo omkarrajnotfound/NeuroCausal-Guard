@@ -1,0 +1,26 @@
+\section{System Architecture and Data Pipeline}
+\label{sec:architecture}
+
+Fig.~\ref{fig:architecture} illustrates the end-to-end compiler, slicing, verification, and evaluation pipeline implemented in \texttt{eval\_pipeline\_v2/}.
+
+\begin{figure*}[t]
+    \centering
+    \input{figures/system_architecture.tex}
+    \caption{Verified pipeline: zero-leakage project clustering (SmartBugs + SWC Registry and DAppSCAN), multi-version \texttt{solc} and SlithIR SSA CPG extraction with 20-dimensional node features, upgraded causal taint slicing, Foundry-backed mutation verification, and 5-fold cross-project RGAT evaluation.}
+    \label{fig:architecture}
+\end{figure*}
+
+\subsection{Leakage-Resistant Project Clustering and Pair Labeling}
+In \texttt{eval\_pipeline\_v2/build\_manifest\_v2.py} and \texttt{stage2\_dappscan/build\_dappscan\_splits.py}, contracts are merged into canonical \texttt{project\_id} groups using exact file SHA-256, comment- and whitespace-normalized SHA-256, repository/pair IDs, and connected components of token Jaccard similarity ($J \ge 0.70$). Generic source strings (such as \texttt{"etherscan.io"}) are ignored so unrelated contracts are never merged artificially. For SWC Registry pairs, \texttt{*\_fixed.sol} files are labeled solely as \texttt{target\_swc\_patched\_only} for their remediated SWC—never as globally safe. For DAppSCAN~\cite{zheng2024dappscan}, \texttt{49} \texttt{UNLICENSED} files are excluded; contracts with security-SWC audit findings form the positive class (\texttt{142} contracts), while contracts from audited projects whose reports record only informational/gas findings form the negative control (\texttt{119} contracts).
+
+\subsection{Upgraded Compiler-Backed SlithIR CPG and Causal Slicing}
+Using pragma-matched \texttt{solc} (\texttt{0.4.24}--\texttt{0.8.20}) and \texttt{slither-analyzer} (\texttt{0.11.6}), our upgraded extractor (\texttt{run\_v2\_stage1\_upgrade.py} and \texttt{extract\_dappscan\_slithir.py}) resolves five bottlenecks observed in the initial prototype:
+\begin{enumerate}
+    \item \textbf{SSA-to-Non-SSA Parameter Matching:} Links SSA parameter definitions to their \texttt{non\_ssa\_version} so taint reaches function bodies accurately.
+    \item \textbf{Storage Pointer Resolution:} Traces \texttt{StateIRVariable} and \texttt{ReferenceVariableSSA.points\_to\_origin} to capture indirect state writes and \texttt{STORAGE\_DEP} edges.
+    \item \textbf{Access-Control \& Sink Completeness:} Adds \texttt{selfdestruct} sinks, public/external entry-point seeding, and guard-to-sink edges connecting \texttt{require}/\texttt{assert}/conditional checks to downstream sinks.
+    \item \textbf{20-Dimensional Node Features:} Replaces coarse 8-bucket node types with 20-dimensional semantic features distinguishing \texttt{tx.origin} vs.\ \texttt{msg.sender}, visibility/modifier flags, call types, arithmetic/unchecked operations, and state-write indicators.
+\end{enumerate}
+
+\subsection{Foundry-Backed Mutation Verification}
+In \texttt{build\_verified\_mutations.py}, we apply identifier renaming ($\mathcal{T}_{ren}$) and dead-code insertion ($\mathcal{T}_{ded}$) to the 261 extracted DAppSCAN contracts and verify every mutant with \texttt{solc} and Foundry (\texttt{forge 1.10.1})~\cite{foundry2023}. For $\mathcal{T}_{ren}$, we require exact runtime-bytecode equivalence after stripping CBOR compiler metadata; \textbf{106} compiled and \textbf{81} passed strict CBOR-stripped runtime bytecode equivalence and SlithIR extraction. For $\mathcal{T}_{ded}$, \textbf{251} compiled and passed SlithIR extraction (dead-code insertions modify bytecode length and are therefore compile-verified rather than bytecode-identical).

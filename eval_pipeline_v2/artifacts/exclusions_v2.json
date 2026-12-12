@@ -1,0 +1,27 @@
+[
+  {
+    "path": "dataset/access_control/parity_wallet_bug_1.sol",
+    "source_dataset": "smartbugs-curated",
+    "project_id": "proj_v2_007",
+    "pragma": "0.4.9",
+    "reason": "unsupported_or_uninstalled_exact_pragma"
+  },
+  {
+    "path": "extracted_swc/SWC-131/unused_state_variables.sol",
+    "source_dataset": "swc-registry-pairs",
+    "project_id": "proj_v2_097",
+    "pragma": ">=0.5.0",
+    "solc_version": "0.5.17",
+    "reason": "solc_compilation_failed",
+    "detail": "D:/bc research paper/eval_pipeline/extracted_swc/SWC-131/unused_state_variables.sol:4:1: Error: Source \"D:/bc research paper/eval_pipeline/extracted_swc/SWC-131/base.sol\" not found: File not found. | import \"./base.sol\"; | "
+  },
+  {
+    "path": "extracted_swc/SWC-131/unused_state_variables_fixed.sol",
+    "source_dataset": "swc-registry-pairs",
+    "project_id": "proj_v2_097",
+    "pragma": ">=0.5.0",
+    "solc_version": "0.5.17",
+    "reason": "solc_compilation_failed",
+    "detail": "D:/bc research paper/eval_pipeline/extracted_swc/SWC-131/unused_state_variables_fixed.sol:4:1: Error: Source \"D:/bc research paper/eval_pipeline/extracted_swc/SWC-131/base_fixed.sol\" not found: File not found. | import \"./base_fixed.sol\"; | "
+  }
+]
